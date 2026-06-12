@@ -231,9 +231,6 @@ jupyter notebook 03_Sentiment_Analysis.ipynb
 
 This project was developed as part of a portfolio demonstrating end-to-end data analysis capabilities across SQL, Python, and Power BI.
 
-**Data Analyst:** [Your Name]
-**LinkedIn:** [Your LinkedIn]
-**Email:** [Your Email]
 
 ---
 
