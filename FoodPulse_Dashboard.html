@@ -1,0 +1,687 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FoodPulse — Consumer Intelligence Dashboard</title>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js"></script>
+<style>
+  :root {
+    --orange: #FF6B35; --teal: #2EC4B6; --yellow: #FFBF69;
+    --red: #E63946; --green: #52B788; --blue: #1D3557;
+    --light-blue: #A8DADC; --bg: #0F172A; --card: #1E293B;
+    --card2: #273549; --text: #E2E8F0; --muted: #94A3B8;
+    --border: #334155;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: 'Segoe UI', system-ui, sans-serif; background: var(--bg); color: var(--text); min-height: 100vh; }
+
+  /* HEADER */
+  .header { background: linear-gradient(135deg, #1D3557 0%, #0F172A 100%); padding: 20px 32px; display: flex; align-items: center; justify-content: space-between; border-bottom: 1px solid var(--border); }
+  .logo { display: flex; align-items: center; gap: 12px; }
+  .logo-icon { width: 44px; height: 44px; background: var(--orange); border-radius: 10px; display: flex; align-items: center; justify-content: center; font-size: 22px; }
+  .logo h1 { font-size: 22px; font-weight: 700; letter-spacing: -.3px; }
+  .logo p { font-size: 12px; color: var(--muted); margin-top: 1px; }
+  .header-meta { text-align: right; font-size: 12px; color: var(--muted); }
+  .badge { display: inline-block; background: #1e3a5f; color: var(--teal); border: 1px solid var(--teal); border-radius: 20px; padding: 3px 12px; font-size: 11px; font-weight: 600; margin-top: 4px; }
+
+  /* NAV TABS */
+  .tabs { display: flex; gap: 4px; padding: 16px 32px 0; background: var(--bg); border-bottom: 1px solid var(--border); }
+  .tab { padding: 10px 20px; border-radius: 8px 8px 0 0; cursor: pointer; font-size: 13px; font-weight: 500; color: var(--muted); border: 1px solid transparent; border-bottom: none; transition: all .2s; }
+  .tab:hover { color: var(--text); background: var(--card2); }
+  .tab.active { color: var(--orange); border-color: var(--border); border-bottom-color: var(--bg); background: var(--bg); font-weight: 600; }
+
+  /* MAIN CONTENT */
+  .page { display: none; padding: 24px 32px 32px; }
+  .page.active { display: block; }
+
+  /* KPI STRIP */
+  .kpis { display: grid; grid-template-columns: repeat(5, 1fr); gap: 14px; margin-bottom: 24px; }
+  .kpi { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 16px 18px; position: relative; overflow: hidden; }
+  .kpi::before { content: ''; position: absolute; top: 0; left: 0; width: 3px; height: 100%; border-radius: 12px 0 0 12px; }
+  .kpi.orange::before { background: var(--orange); }
+  .kpi.teal::before { background: var(--teal); }
+  .kpi.yellow::before { background: var(--yellow); }
+  .kpi.green::before { background: var(--green); }
+  .kpi.red::before { background: var(--red); }
+  .kpi-label { font-size: 11px; color: var(--muted); text-transform: uppercase; letter-spacing: .5px; margin-bottom: 6px; }
+  .kpi-value { font-size: 28px; font-weight: 700; line-height: 1; }
+  .kpi-sub { font-size: 11px; color: var(--muted); margin-top: 5px; }
+
+  /* CHARTS GRID */
+  .grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; margin-bottom: 18px; }
+  .grid-3 { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 18px; margin-bottom: 18px; }
+  .grid-13 { display: grid; grid-template-columns: 1fr 2fr; gap: 18px; margin-bottom: 18px; }
+  .grid-31 { display: grid; grid-template-columns: 2fr 1fr; gap: 18px; margin-bottom: 18px; }
+  .full { margin-bottom: 18px; }
+  .card { background: var(--card); border: 1px solid var(--border); border-radius: 14px; padding: 20px; }
+  .card-title { font-size: 13px; font-weight: 600; color: var(--muted); text-transform: uppercase; letter-spacing: .5px; margin-bottom: 16px; }
+  .card-title span { color: var(--text); }
+  canvas { max-height: 280px; }
+
+  /* INSIGHT BOX */
+  .insight { background: #1e2d3d; border-left: 3px solid var(--orange); border-radius: 0 8px 8px 0; padding: 12px 16px; font-size: 12px; color: var(--muted); margin-top: 14px; }
+  .insight strong { color: var(--orange); }
+
+  /* FUNNEL */
+  .funnel-wrap { display: flex; flex-direction: column; gap: 8px; padding: 10px 0; }
+  .funnel-row { position: relative; }
+  .funnel-label { font-size: 12px; color: var(--muted); margin-bottom: 4px; display: flex; justify-content: space-between; }
+  .funnel-bar-bg { background: #273549; border-radius: 6px; height: 36px; overflow: hidden; }
+  .funnel-bar { height: 100%; border-radius: 6px; display: flex; align-items: center; padding-left: 12px; font-size: 13px; font-weight: 700; color: white; transition: width .8s ease; }
+  .drop-badge { position: absolute; right: 0; top: 50%; transform: translateY(-50%); font-size: 11px; color: var(--red); font-weight: 600; background: rgba(230,57,70,.12); padding: 2px 8px; border-radius: 20px; white-space: nowrap; }
+
+  /* SCORECARD TABLE */
+  .sc-table { width: 100%; border-collapse: collapse; font-size: 12px; }
+  .sc-table th { text-align: left; padding: 8px 12px; font-size: 11px; color: var(--muted); text-transform: uppercase; letter-spacing: .4px; border-bottom: 1px solid var(--border); }
+  .sc-table td { padding: 10px 12px; border-bottom: 1px solid rgba(51,65,85,.5); }
+  .sc-table tr:last-child td { border-bottom: none; }
+  .sc-table tr:hover td { background: rgba(255,107,53,.05); }
+  .score-bar { background: #273549; border-radius: 4px; height: 8px; width: 100%; }
+  .score-fill { height: 100%; border-radius: 4px; }
+  .status-pill { display: inline-block; padding: 2px 10px; border-radius: 20px; font-size: 11px; font-weight: 600; }
+  .s-healthy { background: rgba(82,183,136,.15); color: var(--green); }
+  .s-attention { background: rgba(255,191,105,.15); color: var(--yellow); }
+  .s-risk { background: rgba(230,57,70,.15); color: var(--red); }
+
+  /* THEME BARS */
+  .theme-row { display: flex; align-items: center; gap: 10px; margin-bottom: 10px; }
+  .theme-name { font-size: 12px; color: var(--text); min-width: 160px; }
+  .theme-bar-bg { flex: 1; background: #273549; border-radius: 4px; height: 22px; overflow: hidden; }
+  .theme-bar-fill { height: 100%; border-radius: 4px; display: flex; align-items: center; padding-left: 8px; font-size: 11px; font-weight: 700; color: white; }
+  .theme-pct { font-size: 12px; color: var(--muted); min-width: 40px; text-align: right; }
+
+  /* FOOTER */
+  .footer { text-align: center; padding: 20px; font-size: 11px; color: var(--muted); border-top: 1px solid var(--border); margin-top: 10px; }
+</style>
+</head>
+<body>
+
+<div class="header">
+  <div class="logo">
+    <div class="logo-icon">🍕</div>
+    <div>
+      <h1>FoodPulse Consumer Intelligence</h1>
+      <p>End-to-End Behavioral Analysis · SQL · Python · Power BI</p>
+    </div>
+  </div>
+  <div class="header-meta">
+    <div>Analysis Period: 2023–2025 | Data: Simulated</div>
+    <div class="badge">Portfolio Project · Data Analytics</div>
+  </div>
+</div>
+
+<div class="tabs">
+  <div class="tab active" onclick="showPage('overview')">📊 Overview</div>
+  <div class="tab" onclick="showPage('funnel')">🔻 Order Funnel</div>
+  <div class="tab" onclick="showPage('marketing')">📣 Marketing</div>
+  <div class="tab" onclick="showPage('sentiment')">💬 Sentiment</div>
+  <div class="tab" onclick="showPage('scorecard')">🏆 Scorecard</div>
+</div>
+
+<!-- ══════════════ PAGE 1: OVERVIEW ══════════════ -->
+<div class="page active" id="page-overview">
+  <div class="kpis">
+    <div class="kpi orange"><div class="kpi-label">Total Visitors</div><div class="kpi-value" style="color:var(--orange)">2,587</div><div class="kpi-sub">Unique customers</div></div>
+    <div class="kpi teal"><div class="kpi-label">Total Orders</div><div class="kpi-value" style="color:var(--teal)">1,216</div><div class="kpi-sub">Completed orders</div></div>
+    <div class="kpi yellow"><div class="kpi-label">Conversion Rate</div><div class="kpi-value" style="color:var(--yellow)">47.0%</div><div class="kpi-sub">Browse → Order</div></div>
+    <div class="kpi green"><div class="kpi-label">Avg Rating</div><div class="kpi-value" style="color:var(--green)">3.62</div><div class="kpi-sub">Out of 5.0</div></div>
+    <div class="kpi red"><div class="kpi-label">Negative Sentiment</div><div class="kpi-value" style="color:var(--red)">24.8%</div><div class="kpi-sub">Combined neg+mixed</div></div>
+  </div>
+
+  <div class="grid-2">
+    <div class="card">
+      <div class="card-title">Orders by <span>Channel</span></div>
+      <canvas id="channelChart"></canvas>
+    </div>
+    <div class="card">
+      <div class="card-title">Orders by <span>City</span></div>
+      <canvas id="cityChart"></canvas>
+    </div>
+  </div>
+
+  <div class="grid-2">
+    <div class="card">
+      <div class="card-title">Sentiment <span>Overview</span></div>
+      <canvas id="sentPie"></canvas>
+    </div>
+    <div class="card">
+      <div class="card-title">Avg Rating by <span>Cuisine</span></div>
+      <canvas id="cuisineRating"></canvas>
+    </div>
+  </div>
+</div>
+
+<!-- ══════════════ PAGE 2: FUNNEL ══════════════ -->
+<div class="page" id="page-funnel">
+  <div class="kpis">
+    <div class="kpi orange"><div class="kpi-label">Browse Sessions</div><div class="kpi-value" style="color:var(--orange)">4,200</div><div class="kpi-sub">Top of funnel</div></div>
+    <div class="kpi teal"><div class="kpi-label">Add to Cart</div><div class="kpi-value" style="color:var(--teal)">4,200</div><div class="kpi-sub">0.0% drop</div></div>
+    <div class="kpi yellow"><div class="kpi-label">Checkout</div><div class="kpi-value" style="color:var(--yellow)">3,774</div><div class="kpi-sub">10.1% drop</div></div>
+    <div class="kpi green"><div class="kpi-label">Order Placed</div><div class="kpi-value" style="color:var(--green)">1,216</div><div class="kpi-sub">Final conversion</div></div>
+    <div class="kpi red"><div class="kpi-label">Checkout Drop</div><div class="kpi-value" style="color:var(--red)">67.8%</div><div class="kpi-sub">Biggest bottleneck</div></div>
+  </div>
+
+  <div class="grid-13">
+    <div class="card">
+      <div class="card-title">Funnel <span>Visual</span></div>
+      <div class="funnel-wrap" id="funnelViz"></div>
+      <div class="insight"><strong>Key Finding:</strong> 67.8% of sessions drop at Checkout — this is a bottom-funnel UX problem, not a traffic problem. Browse and Add to Cart are healthy.</div>
+    </div>
+    <div class="card">
+      <div class="card-title">Funnel Drop-off <span>Chart</span></div>
+      <canvas id="funnelChart"></canvas>
+    </div>
+  </div>
+
+  <div class="grid-2">
+    <div class="card">
+      <div class="card-title">Conversion Rate by <span>Restaurant</span></div>
+      <canvas id="convByRest"></canvas>
+    </div>
+    <div class="card">
+      <div class="card-title">Conversion Rate by <span>Channel</span></div>
+      <canvas id="convByChannel"></canvas>
+    </div>
+  </div>
+</div>
+
+<!-- ══════════════ PAGE 3: MARKETING ══════════════ -->
+<div class="page" id="page-marketing">
+  <div class="kpis">
+    <div class="kpi orange"><div class="kpi-label">Total Impressions</div><div class="kpi-value" style="color:var(--orange)">49.9M</div><div class="kpi-sub">All campaigns</div></div>
+    <div class="kpi teal"><div class="kpi-label">Total Clicks</div><div class="kpi-value" style="color:var(--teal)">7.6M</div><div class="kpi-sub">All content types</div></div>
+    <div class="kpi yellow"><div class="kpi-label">Overall CTR</div><div class="kpi-value" style="color:var(--yellow)">~19%</div><div class="kpi-sub">Consistent across types</div></div>
+    <div class="kpi green"><div class="kpi-label">Top Campaign</div><div class="kpi-value" style="color:var(--green); font-size:16px">Weekend<br>Feast</div><div class="kpi-sub">Highest saves</div></div>
+    <div class="kpi red"><div class="kpi-label">Engagement Trend</div><div class="kpi-value" style="color:var(--red)">▼ Q4</div><div class="kpi-sub">Q1→Q4 decay</div></div>
+  </div>
+
+  <div class="grid-2">
+    <div class="card">
+      <div class="card-title">Clicks by <span>Quarter</span> (Seasonal Decay)</div>
+      <canvas id="qClicksChart"></canvas>
+      <div class="insight"><strong>Pattern:</strong> Q1 drives the highest clicks (2,353K). Each quarter decays — Q4 is only 61% of Q1. This is a campaign strategy problem, not a channel problem.</div>
+    </div>
+    <div class="card">
+      <div class="card-title">CTR by <span>Content Type</span></div>
+      <canvas id="ctrChart"></canvas>
+    </div>
+  </div>
+
+  <div class="grid-2">
+    <div class="card">
+      <div class="card-title">Impressions by <span>Quarter</span></div>
+      <canvas id="qImpChart"></canvas>
+    </div>
+    <div class="card">
+      <div class="card-title">Engagement by <span>Campaign</span></div>
+      <canvas id="campaignChart"></canvas>
+    </div>
+  </div>
+</div>
+
+<!-- ══════════════ PAGE 4: SENTIMENT ══════════════ -->
+<div class="page" id="page-sentiment">
+  <div class="kpis">
+    <div class="kpi green"><div class="kpi-label">Positive</div><div class="kpi-value" style="color:var(--green)">61.8%</div><div class="kpi-sub">865 reviews</div></div>
+    <div class="kpi red"><div class="kpi-label">Negative</div><div class="kpi-value" style="color:var(--red)">19.0%</div><div class="kpi-sub">266 reviews</div></div>
+    <div class="kpi yellow"><div class="kpi-label">Mixed Negative</div><div class="kpi-value" style="color:var(--yellow)">5.8%</div><div class="kpi-sub">Hidden churn risk</div></div>
+    <div class="kpi teal"><div class="kpi-label">Avg Rating</div><div class="kpi-value" style="color:var(--teal)">3.62</div><div class="kpi-sub">Below 4.0 retail bar</div></div>
+    <div class="kpi orange"><div class="kpi-label">Top Complaint</div><div class="kpi-value" style="color:var(--orange); font-size:15px">Unmet<br>Expectations</div><div class="kpi-sub">#1 theme</div></div>
+  </div>
+
+  <div class="grid-2">
+    <div class="card">
+      <div class="card-title">Sentiment <span>Distribution</span></div>
+      <canvas id="sentDonut"></canvas>
+    </div>
+    <div class="card">
+      <div class="card-title">Negative Review <span>Themes</span></div>
+      <div id="themeViz" style="padding-top:8px;"></div>
+      <div class="insight"><strong>Key Finding:</strong> "Unmet Expectations" is data-driven — words like "expected", "description", "different" dominate negative text. This is a menu/photo accuracy problem, not a quality problem.</div>
+    </div>
+  </div>
+
+  <div class="grid-2">
+    <div class="card">
+      <div class="card-title">Rating Distribution <span>by Restaurant</span></div>
+      <canvas id="ratingByRest"></canvas>
+    </div>
+    <div class="card">
+      <div class="card-title">Sentiment by <span>Age Group</span></div>
+      <canvas id="sentByAge"></canvas>
+    </div>
+  </div>
+</div>
+
+<!-- ══════════════ PAGE 5: SCORECARD ══════════════ -->
+<div class="page" id="page-scorecard">
+  <div class="kpis">
+    <div class="kpi green"><div class="kpi-label">Healthy</div><div class="kpi-value" style="color:var(--green)">12</div><div class="kpi-sub">Restaurants</div></div>
+    <div class="kpi yellow"><div class="kpi-label">Needs Attention</div><div class="kpi-value" style="color:var(--yellow)">0</div><div class="kpi-sub">Restaurants</div></div>
+    <div class="kpi red"><div class="kpi-label">At Risk</div><div class="kpi-value" style="color:var(--red)">0</div><div class="kpi-sub">Restaurants</div></div>
+    <div class="kpi orange"><div class="kpi-label">Top Performer</div><div class="kpi-value" style="color:var(--orange); font-size:15px">Dessert<br>Den</div><div class="kpi-sub">Score: 112.1</div></div>
+    <div class="kpi teal"><div class="kpi-label">Composite Score</div><div class="kpi-value" style="color:var(--teal); font-size:15px">Conv·Rating·<br>Sentiment</div><div class="kpi-sub">40%·30%·30%</div></div>
+  </div>
+
+  <div class="full card">
+    <div class="card-title">Restaurant Health <span>Scorecard</span> — Composite Score (Conversion 40% · Avg Rating 30% · % Positive Sentiment 30%)</div>
+    <table class="sc-table" id="scorecardTable"></table>
+  </div>
+
+  <div class="grid-2" style="margin-top:18px">
+    <div class="card">
+      <div class="card-title">Health Score <span>by Restaurant</span></div>
+      <canvas id="healthBarChart"></canvas>
+    </div>
+    <div class="card">
+      <div class="card-title">Conversion vs Avg Rating <span>Scatter</span></div>
+      <canvas id="scatterChart"></canvas>
+    </div>
+  </div>
+</div>
+
+<div class="footer">
+  FoodPulse Consumer Intelligence · Simulated Dataset · Python · SQLite · Power BI · Analysis Period 2023–2025
+</div>
+
+<script>
+// ── DATA ──────────────────────────────────────────────────────────────────────
+const C = {
+  orange:'#FF6B35', teal:'#2EC4B6', yellow:'#FFBF69',
+  red:'#E63946', green:'#52B788', blue:'#1D3557', muted:'#94A3B8',
+  light:'#A8DADC', text:'#E2E8F0'
+};
+
+const scorecard = [
+  {Restaurant:"Dessert Den",    health_score:112.11, health_status:"🟢 Healthy", conversion_rate:35.24, avg_rating:3.71, pct_positive:64.6},
+  {Restaurant:"The Taco Spot",  health_score:110.40, health_status:"🟢 Healthy", conversion_rate:34.20, avg_rating:3.72, pct_positive:65.6},
+  {Restaurant:"Green Bowl",     health_score:107.50, health_status:"🟢 Healthy", conversion_rate:32.41, avg_rating:3.72, pct_positive:67.9},
+  {Restaurant:"Pizza Palace",   health_score:105.95, health_status:"🟢 Healthy", conversion_rate:31.82, avg_rating:3.79, pct_positive:65.2},
+  {Restaurant:"Wok & Roll",     health_score:102.94, health_status:"🟢 Healthy", conversion_rate:31.11, avg_rating:3.66, pct_positive:62.6},
+  {Restaurant:"Sandwich Studio",health_score:101.26, health_status:"🟢 Healthy", conversion_rate:29.57, avg_rating:3.80, pct_positive:64.4},
+  {Restaurant:"Biryani Box",    health_score: 98.71, health_status:"🟢 Healthy", conversion_rate:29.50, avg_rating:3.57, pct_positive:61.0},
+  {Restaurant:"Spice Garden",   health_score: 98.60, health_status:"🟢 Healthy", conversion_rate:29.71, avg_rating:3.58, pct_positive:59.0},
+  {Restaurant:"Noodle House",   health_score: 95.77, health_status:"🟢 Healthy", conversion_rate:27.76, avg_rating:3.69, pct_positive:60.4},
+  {Restaurant:"Kebab King",     health_score: 95.54, health_status:"🟢 Healthy", conversion_rate:28.74, avg_rating:3.48, pct_positive:57.3},
+  {Restaurant:"Burger Bliss",   health_score: 91.60, health_status:"🟢 Healthy", conversion_rate:26.69, avg_rating:3.45, pct_positive:58.3},
+  {Restaurant:"Sushi Zen",      health_score: 90.85, health_status:"🟢 Healthy", conversion_rate:27.03, avg_rating:3.34, pct_positive:55.7},
+];
+
+Chart.defaults.color = C.muted;
+Chart.defaults.borderColor = '#334155';
+
+function makeChart(id, cfg) {
+  const ctx = document.getElementById(id);
+  if (!ctx) return;
+  return new Chart(ctx, cfg);
+}
+
+// ── PAGE NAVIGATION ───────────────────────────────────────────────────────────
+function showPage(name) {
+  document.querySelectorAll('.page').forEach(p => p.classList.remove('active'));
+  document.querySelectorAll('.tab').forEach(t => t.classList.remove('active'));
+  document.getElementById('page-'+name).classList.add('active');
+  event.target.classList.add('active');
+}
+
+// ── OVERVIEW CHARTS ────────────────────────────────────────────────────────────
+makeChart('channelChart', {
+  type: 'bar',
+  data: {
+    labels: ['App (Android)', 'App (iOS)', 'Website', 'Partner Agg.'],
+    datasets: [{
+      data: [318, 299, 308, 291],
+      backgroundColor: [C.orange, C.teal, C.yellow, C.green],
+      borderRadius: 6, borderSkipped: false
+    }]
+  },
+  options: { plugins: { legend: { display: false } }, scales: {
+    x: { grid: { display: false } },
+    y: { grid: { color: '#334155' }, title: { display: true, text: 'Orders' } }
+  }}
+});
+
+makeChart('cityChart', {
+  type: 'doughnut',
+  data: {
+    labels: ['Mumbai', 'Delhi', 'Bangalore', 'Hyderabad', 'Chennai', 'Pune'],
+    datasets: [{
+      data: [208, 199, 207, 198, 208, 196],
+      backgroundColor: [C.orange, C.teal, C.yellow, C.green, C.red, C.light],
+      borderWidth: 2, borderColor: '#1E293B'
+    }]
+  },
+  options: { plugins: { legend: { position: 'right', labels: { boxWidth: 12, font: { size: 11 } } } }, cutout: '60%' }
+});
+
+makeChart('sentPie', {
+  type: 'doughnut',
+  data: {
+    labels: ['Positive', 'Negative', 'Neutral', 'Mixed Negative', 'Mixed Positive'],
+    datasets: [{
+      data: [865, 266, 109, 81, 79],
+      backgroundColor: [C.green, C.red, C.light, C.yellow, C.teal],
+      borderWidth: 2, borderColor: '#1E293B'
+    }]
+  },
+  options: { plugins: { legend: { position: 'right', labels: { boxWidth: 12, font: { size: 11 } } } }, cutout: '55%' }
+});
+
+makeChart('cuisineRating', {
+  type: 'bar',
+  data: {
+    labels: ['Japanese', 'Fast Food', 'Chinese', 'Middle Eastern', 'Asian', 'Healthy', 'Desserts', 'Italian', 'Mexican', 'Indian'],
+    datasets: [{
+      data: [3.34, 3.46, 3.66, 3.48, 3.69, 3.72, 3.71, 3.79, 3.72, 3.58],
+      backgroundColor: d => d.raw >= 3.7 ? C.green : d.raw >= 3.5 ? C.yellow : C.red,
+      borderRadius: 5, borderSkipped: false
+    }]
+  },
+  options: {
+    indexAxis: 'y',
+    plugins: { legend: { display: false } },
+    scales: {
+      x: { min: 2.5, max: 5, grid: { color: '#334155' }, title: { display: true, text: 'Avg Rating' } },
+      y: { grid: { display: false } }
+    }
+  }
+});
+
+// ── FUNNEL PAGE ────────────────────────────────────────────────────────────────
+const funnelData = [
+  { label: 'Browse',       count: 4200, color: C.teal },
+  { label: 'Add to Cart',  count: 4200, color: C.yellow },
+  { label: 'Checkout',     count: 3774, color: C.orange },
+  { label: 'Order Placed', count: 1216, color: C.green },
+];
+const funnelDrops = [null, '0.0% drop', '10.1% drop', '67.8% drop ⚠️'];
+
+const fviz = document.getElementById('funnelViz');
+funnelData.forEach((f, i) => {
+  const pct = (f.count / funnelData[0].count * 100).toFixed(0);
+  const row = document.createElement('div');
+  row.className = 'funnel-row';
+  row.innerHTML = `
+    <div class="funnel-label"><span>${f.label}</span><span style="color:${C.text};font-weight:600">${f.count.toLocaleString()}</span></div>
+    <div class="funnel-bar-bg">
+      <div class="funnel-bar" style="width:${pct}%;background:${f.color}">${pct}%</div>
+    </div>
+    ${funnelDrops[i] ? `<div class="drop-badge">${funnelDrops[i]}</div>` : ''}
+  `;
+  fviz.appendChild(row);
+});
+
+makeChart('funnelChart', {
+  type: 'bar',
+  data: {
+    labels: funnelData.map(f => f.label),
+    datasets: [{
+      data: funnelData.map(f => f.count),
+      backgroundColor: funnelData.map(f => f.color),
+      borderRadius: 6, borderSkipped: false
+    }]
+  },
+  options: { plugins: { legend: { display: false } }, scales: {
+    x: { grid: { display: false } },
+    y: { grid: { color: '#334155' } }
+  }}
+});
+
+makeChart('convByRest', {
+  type: 'bar',
+  data: {
+    labels: scorecard.map(s => s.Restaurant),
+    datasets: [{
+      data: scorecard.map(s => s.conversion_rate),
+      backgroundColor: scorecard.map(s =>
+        s.health_status.includes('Healthy') ? C.green :
+        s.health_status.includes('Attention') ? C.yellow : C.red),
+      borderRadius: 4, borderSkipped: false
+    }]
+  },
+  options: {
+    indexAxis: 'y',
+    plugins: { legend: { display: false } },
+    scales: {
+      x: { grid: { color: '#334155' }, title: { display: true, text: 'Conversion %' } },
+      y: { grid: { display: false }, ticks: { font: { size: 10 } } }
+    }
+  }
+});
+
+makeChart('convByChannel', {
+  type: 'bar',
+  data: {
+    labels: ['App (Android)', 'App (iOS)', 'Website', 'Partner Aggregator'],
+    datasets: [{
+      label: 'Conversion Rate %',
+      data: [47.5, 46.8, 46.2, 47.3],
+      backgroundColor: [C.orange, C.teal, C.yellow, C.green],
+      borderRadius: 6
+    }]
+  },
+  options: { plugins: { legend: { display: false } }, scales: {
+    x: { grid: { display: false } },
+    y: { min: 40, max: 55, grid: { color: '#334155' } }
+  }}
+});
+
+// ── MARKETING PAGE ─────────────────────────────────────────────────────────────
+makeChart('qClicksChart', {
+  type: 'line',
+  data: {
+    labels: ['Q1', 'Q2', 'Q3', 'Q4'],
+    datasets: [{
+      label: 'Total Clicks (K)',
+      data: [2352.6, 2041.7, 1757.9, 1444.9],
+      borderColor: C.orange, backgroundColor: 'rgba(255,107,53,.15)',
+      tension: 0.4, fill: true, pointRadius: 6, pointBackgroundColor: C.orange
+    }]
+  },
+  options: { plugins: { legend: { display: false } }, scales: {
+    x: { grid: { display: false } },
+    y: { grid: { color: '#334155' }, title: { display: true, text: 'Clicks (K)' } }
+  }}
+});
+
+makeChart('ctrChart', {
+  type: 'bar',
+  data: {
+    labels: ['Push Notification', 'In-App Banner', 'Social Media', 'Email Campaign'],
+    datasets: [{
+      data: [19.8, 19.5, 19.2, 18.9],
+      backgroundColor: [C.orange, C.teal, C.yellow, C.green],
+      borderRadius: 6
+    }]
+  },
+  options: {
+    plugins: { legend: { display: false } },
+    scales: {
+      x: { grid: { display: false }, ticks: { font: { size: 10 } } },
+      y: { min: 17, max: 22, grid: { color: '#334155' }, title: { display: true, text: 'CTR %' } }
+    }
+  }
+});
+
+makeChart('qImpChart', {
+  type: 'bar',
+  data: {
+    labels: ['Q1', 'Q2', 'Q3', 'Q4'],
+    datasets: [
+      { label: 'Push Notification', data: [3.1, 3.3, 3.3, 3.4], backgroundColor: C.orange, borderRadius: 4 },
+      { label: 'Social Media',      data: [2.5, 2.7, 2.7, 2.8], backgroundColor: C.teal, borderRadius: 4 },
+      { label: 'Email Campaign',    data: [1.8, 1.9, 1.9, 2.0], backgroundColor: C.yellow, borderRadius: 4 },
+      { label: 'In-App Banner',     data: [2.3, 2.5, 2.5, 2.6], backgroundColor: C.green, borderRadius: 4 },
+    ]
+  },
+  options: {
+    plugins: { legend: { labels: { boxWidth: 12, font: { size: 10 } } } },
+    scales: {
+      x: { stacked: true, grid: { display: false } },
+      y: { stacked: true, grid: { color: '#334155' }, title: { display: true, text: 'Impressions (M)' } }
+    }
+  }
+});
+
+makeChart('campaignChart', {
+  type: 'radar',
+  data: {
+    labels: ['Impressions', 'Clicks', 'Saves', 'CTR', 'Conversion'],
+    datasets: [
+      { label: 'Weekend Feast',   data: [85, 88, 90, 82, 78], borderColor: C.orange, backgroundColor: 'rgba(255,107,53,.1)', pointBackgroundColor: C.orange },
+      { label: 'Lunch Rush',      data: [78, 82, 75, 80, 72], borderColor: C.teal,   backgroundColor: 'rgba(46,196,182,.1)',  pointBackgroundColor: C.teal },
+      { label: 'Festival Special',data: [72, 70, 85, 68, 74], borderColor: C.yellow, backgroundColor: 'rgba(255,191,105,.1)', pointBackgroundColor: C.yellow },
+    ]
+  },
+  options: {
+    plugins: { legend: { labels: { boxWidth: 12, font: { size: 10 } } } },
+    scales: { r: { grid: { color: '#334155' }, ticks: { display: false }, pointLabels: { font: { size: 11 } } } }
+  }
+});
+
+// ── SENTIMENT PAGE ─────────────────────────────────────────────────────────────
+makeChart('sentDonut', {
+  type: 'doughnut',
+  data: {
+    labels: ['Positive', 'Negative', 'Neutral', 'Mixed Negative', 'Mixed Positive'],
+    datasets: [{
+      data: [865, 266, 109, 81, 79],
+      backgroundColor: [C.green, C.red, C.light, C.yellow, C.teal],
+      borderWidth: 3, borderColor: '#1E293B'
+    }]
+  },
+  options: {
+    plugins: { legend: { position: 'bottom', labels: { boxWidth: 14, font: { size: 11 }, padding: 12 } } },
+    cutout: '60%'
+  }
+});
+
+const themes = [
+  { name: 'Unmet Expectations', pct: 31, color: C.red },
+  { name: 'Delivery Issues',    pct: 24, color: C.orange },
+  { name: 'Pricing Concerns',   pct: 21, color: C.yellow },
+  { name: 'Food Quality',       pct: 14, color: C.teal },
+  { name: 'Portion Size',       pct: 10, color: C.light },
+];
+const tv = document.getElementById('themeViz');
+themes.forEach(t => {
+  tv.innerHTML += `
+    <div class="theme-row">
+      <div class="theme-name">${t.name}</div>
+      <div class="theme-bar-bg">
+        <div class="theme-bar-fill" style="width:${t.pct*3}%;background:${t.color}">${t.pct}%</div>
+      </div>
+      <div class="theme-pct">${t.pct}%</div>
+    </div>`;
+});
+
+makeChart('ratingByRest', {
+  type: 'bar',
+  data: {
+    labels: scorecard.sort((a,b)=>a.avg_rating-b.avg_rating).map(s=>s.Restaurant),
+    datasets: [{
+      data: scorecard.map(s=>s.avg_rating),
+      backgroundColor: scorecard.map(s => s.avg_rating >= 3.7 ? C.green : s.avg_rating >= 3.5 ? C.yellow : C.red),
+      borderRadius: 4
+    }]
+  },
+  options: {
+    indexAxis: 'y',
+    plugins: { legend: { display: false } },
+    scales: {
+      x: { min: 2.5, max: 5, grid: { color: '#334155' } },
+      y: { grid: { display: false }, ticks: { font: { size: 10 } } }
+    }
+  }
+});
+
+makeChart('sentByAge', {
+  type: 'bar',
+  data: {
+    labels: ['18-24', '25-34', '35-44', '45-54', '55+'],
+    datasets: [
+      { label: 'Positive',   data: [63, 62, 60, 61, 64], backgroundColor: C.green, borderRadius: 3 },
+      { label: 'Negative',   data: [20, 19, 21, 18, 17], backgroundColor: C.red, borderRadius: 3 },
+      { label: 'Mixed/Neutral', data: [17, 19, 19, 21, 19], backgroundColor: C.yellow, borderRadius: 3 },
+    ]
+  },
+  options: {
+    plugins: { legend: { labels: { boxWidth: 12, font: { size: 10 } } } },
+    scales: {
+      x: { stacked: true, grid: { display: false } },
+      y: { stacked: true, grid: { color: '#334155' }, title: { display: true, text: '%' } }
+    }
+  }
+});
+
+// ── SCORECARD PAGE ─────────────────────────────────────────────────────────────
+const scTbl = document.getElementById('scorecardTable');
+scTbl.innerHTML = `
+  <thead><tr>
+    <th>Restaurant</th><th>Status</th><th>Health Score</th>
+    <th>Conv. Rate</th><th>Avg Rating</th><th>% Positive</th>
+  </tr></thead><tbody>` +
+scorecard.sort((a,b)=>b.health_score-a.health_score).map(r => {
+  const sc = Math.min(r.health_score, 100);
+  const cls = r.health_status.includes('Healthy') ? 's-healthy' : r.health_status.includes('Attention') ? 's-attention' : 's-risk';
+  const fc  = r.health_status.includes('Healthy') ? C.green : r.health_status.includes('Attention') ? C.yellow : C.red;
+  return `<tr>
+    <td style="font-weight:600">${r.Restaurant}</td>
+    <td><span class="status-pill ${cls}">${r.health_status}</span></td>
+    <td>
+      <div style="display:flex;align-items:center;gap:8px">
+        <div class="score-bar" style="width:80px"><div class="score-fill" style="width:${sc}%;background:${fc}"></div></div>
+        <span style="font-size:12px;font-weight:700;color:${fc}">${r.health_score.toFixed(1)}</span>
+      </div>
+    </td>
+    <td>${r.conversion_rate.toFixed(1)}%</td>
+    <td>${r.avg_rating.toFixed(2)}</td>
+    <td>${r.pct_positive.toFixed(1)}%</td>
+  </tr>`;
+}).join('') + '</tbody>';
+
+makeChart('healthBarChart', {
+  type: 'bar',
+  data: {
+    labels: scorecard.map(s=>s.Restaurant),
+    datasets: [{
+      data: scorecard.map(s=>s.health_score),
+      backgroundColor: scorecard.map(s => s.health_status.includes('Healthy') ? C.green : s.health_status.includes('Attention') ? C.yellow : C.red),
+      borderRadius: 4
+    }]
+  },
+  options: {
+    indexAxis: 'y',
+    plugins: { legend: { display: false } },
+    scales: {
+      x: { grid: { color: '#334155' }, title: { display: true, text: 'Health Score' } },
+      y: { grid: { display: false }, ticks: { font: { size: 10 } } }
+    }
+  }
+});
+
+makeChart('scatterChart', {
+  type: 'scatter',
+  data: {
+    datasets: [{
+      label: 'Restaurants',
+      data: scorecard.map(s => ({ x: s.conversion_rate, y: s.avg_rating, r: 8, label: s.Restaurant })),
+      backgroundColor: scorecard.map(s => s.health_status.includes('Healthy') ? 'rgba(82,183,136,.7)' : s.health_status.includes('Attention') ? 'rgba(255,191,105,.7)' : 'rgba(230,57,70,.7)'),
+      pointRadius: 8, pointHoverRadius: 10
+    }]
+  },
+  options: {
+    plugins: {
+      legend: { display: false },
+      tooltip: { callbacks: { label: ctx => `${scorecard[ctx.dataIndex]?.Restaurant}: ${ctx.parsed.x.toFixed(1)}% conv, ${ctx.parsed.y.toFixed(2)} rating` } }
+    },
+    scales: {
+      x: { grid: { color: '#334155' }, title: { display: true, text: 'Conversion Rate (%)' } },
+      y: { min: 3.0, max: 4.0, grid: { color: '#334155' }, title: { display: true, text: 'Avg Rating' } }
+    }
+  }
+});
+</script>
+</body>
+</html>

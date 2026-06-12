@@ -1,0 +1,1401 @@
+ReviewID,CustomerID,Restaurant,Cuisine,AgeGroup,ReviewText,Rating,ReviewDate,SentimentCategory,CompoundScore
+1,2367,Noodle House,Asian,25-34,The delivery took over an hour and food was cold on arrival.,1,2025-05-06,Negative,0.0
+2,1297,Kebab King,Middle Eastern,25-34,Delivery was extremely late and customer support was unhelpful.,1,2023-01-14,Mixed Positive,0.4019
+3,2716,Noodle House,Asian,55+,Loved the freshness of ingredients. Great value for money.,5,2024-09-21,Positive,0.886
+4,4583,Spice Garden,Indian,35-44,Amazing taste and great packaging. Five stars!,5,2024-09-28,Positive,0.8478
+5,2195,Noodle House,Asian,55+,Amazing taste and great packaging. Five stars!,5,2024-12-03,Positive,0.8478
+6,3938,Pizza Palace,Italian,35-44,Loved the freshness of ingredients. Great value for money.,5,2024-03-28,Positive,0.886
+7,1139,Biryani Box,Indian,55+,Loved the freshness of ingredients. Great value for money.,5,2023-11-26,Positive,0.886
+8,1408,Biryani Box,Indian,25-34,Edible but nothing special. I expected more based on ratings.,3,2023-02-04,Neutral,-0.438
+9,4260,Dessert Den,Desserts,35-44,Food tasted okay but the delivery was really slow today.,4,2023-06-07,Positive,0.1154
+10,1576,The Taco Spot,Mexican,18-24,The food was alright but items were missing from my order.,3,2024-09-20,Neutral,-0.3182
+11,1308,Kebab King,Middle Eastern,45-54,Outstanding service and taste. My new go-to place.,5,2025-01-10,Positive,0.6124
+12,1942,Biryani Box,Indian,55+,The menu description didn't match what I received at all.,1,2025-10-31,Negative,0.0
+13,2779,Wok & Roll,Chinese,18-24,Outstanding service and taste. My new go-to place.,4,2025-11-08,Positive,0.6124
+14,2628,Spice Garden,Indian,35-44,Edible but nothing special. I expected more based on ratings.,4,2024-01-31,Mixed Negative,-0.438
+15,3616,Burger Bliss,Fast Food,55+,Excellent quality! The restaurant really delivered on their promise.,4,2024-06-22,Positive,0.7424
+16,2022,Sushi Zen,Japanese,35-44,Portion size was way smaller than what was shown online.,2,2025-12-16,Negative,0.0
+17,2164,Burger Bliss,Fast Food,55+,Outstanding service and taste. My new go-to place.,4,2024-08-26,Positive,0.6124
+18,2587,Sandwich Studio,Fast Food,35-44,Loved the freshness of ingredients. Great value for money.,5,2025-10-02,Positive,0.886
+19,2171,Sandwich Studio,Fast Food,35-44,Outstanding service and taste. My new go-to place.,5,2023-09-25,Positive,0.6124
+20,3987,Dessert Den,Desserts,25-34,Perfectly seasoned and arrived on time. Highly recommend.,4,2025-09-16,Positive,0.7902
+21,3390,Burger Bliss,Fast Food,55+,Edible but nothing special. I expected more based on ratings.,3,2023-08-02,Neutral,-0.438
+22,3279,Noodle House,Asian,25-34,Outstanding service and taste. My new go-to place.,4,2024-06-26,Positive,0.6124
+23,4710,Green Bowl,Healthy,25-34,"Fantastic food, prompt delivery, very happy with this order.",5,2023-07-29,Positive,0.8221
+24,2611,Pizza Palace,Italian,35-44,Super fast delivery and the portions were generous.,5,2024-04-01,Positive,0.802
+25,4992,Wok & Roll,Chinese,18-24,Best biryani in the city. Will definitely order again.,5,2024-05-31,Positive,0.7845
+26,2242,Wok & Roll,Chinese,45-54,Super fast delivery and the portions were generous.,4,2025-04-01,Positive,0.802
+27,3427,Green Bowl,Healthy,35-44,Expected much better quality based on the description. Not worth it.,2,2025-09-03,Mixed Positive,0.3036
+28,3816,The Taco Spot,Mexican,18-24,Amazing taste and great packaging. Five stars!,5,2024-08-31,Positive,0.8478
+29,1029,The Taco Spot,Mexican,35-44,Food tasted okay but the delivery was really slow today.,4,2024-12-26,Positive,0.1154
+30,2985,Kebab King,Middle Eastern,35-44,Edible but nothing special. I expected more based on ratings.,3,2024-10-01,Neutral,-0.438
+31,3234,Green Bowl,Healthy,45-54,Best biryani in the city. Will definitely order again.,4,2023-09-01,Positive,0.7845
+32,1804,Pizza Palace,Italian,45-54,"Fantastic food, prompt delivery, very happy with this order.",4,2024-08-09,Positive,0.8221
+33,2484,Green Bowl,Healthy,25-34,Good taste but the packaging was damaged when it arrived.,4,2023-09-01,Mixed Negative,-0.4404
+34,2266,Noodle House,Asian,18-24,Decent flavour but expected more for the price I paid.,3,2025-05-18,Neutral,0.0
+35,1404,Sandwich Studio,Fast Food,35-44,Best biryani in the city. Will definitely order again.,5,2023-08-12,Positive,0.7845
+36,3327,Burger Bliss,Fast Food,18-24,"Fantastic food, prompt delivery, very happy with this order.",4,2023-06-12,Positive,0.8221
+37,4852,Biryani Box,Indian,25-34,The dish looked nothing like the pictures. Misleading descriptions.,1,2025-11-30,Negative,-0.5873
+38,1551,Wok & Roll,Chinese,35-44,Absolutely loved it! Food arrived hot and fresh.,4,2023-05-31,Positive,0.7773
+39,4745,Pizza Palace,Italian,45-54,Average food at best. The price doesn't justify the quality.,1,2025-10-24,Mixed Positive,0.6369
+40,4412,The Taco Spot,Mexican,25-34,Not what I expected at all. Waste of money.,1,2025-07-12,Negative,-0.4215
+41,4736,Wok & Roll,Chinese,35-44,The app experience was seamless and the food was delicious.,4,2024-01-29,Positive,0.5719
+42,3319,Burger Bliss,Fast Food,55+,Super fast delivery and the portions were generous.,4,2025-04-04,Positive,0.802
+43,3276,Wok & Roll,Chinese,18-24,Loved the freshness of ingredients. Great value for money.,5,2023-03-09,Positive,0.886
+44,2318,Pizza Palace,Italian,55+,Loved the freshness of ingredients. Great value for money.,5,2025-05-01,Positive,0.886
+45,4804,Biryani Box,Indian,35-44,Super fast delivery and the portions were generous.,4,2025-02-27,Positive,0.802
+46,1054,The Taco Spot,Mexican,45-54,Loved the freshness of ingredients. Great value for money.,4,2025-01-17,Positive,0.886
+47,1028,Dessert Den,Desserts,55+,Best biryani in the city. Will definitely order again.,4,2023-01-01,Positive,0.7845
+48,3237,Burger Bliss,Fast Food,35-44,Delivery was extremely late and customer support was unhelpful.,1,2025-12-08,Mixed Positive,0.4019
+49,1209,Sandwich Studio,Fast Food,45-54,Edible but nothing special. I expected more based on ratings.,3,2024-01-26,Neutral,-0.438
+50,4684,Burger Bliss,Fast Food,45-54,Perfectly seasoned and arrived on time. Highly recommend.,4,2023-12-15,Positive,0.7902
+51,2550,Pizza Palace,Italian,25-34,Not what I expected at all. Waste of money.,2,2025-03-12,Negative,-0.4215
+52,4486,Pizza Palace,Italian,18-24,Best biryani in the city. Will definitely order again.,5,2023-05-19,Positive,0.7845
+53,2860,Dessert Den,Desserts,55+,Absolutely loved it! Food arrived hot and fresh.,4,2023-12-08,Positive,0.7773
+54,1887,Sandwich Studio,Fast Food,55+,Super fast delivery and the portions were generous.,5,2024-05-01,Positive,0.802
+55,3291,Wok & Roll,Chinese,55+,Loved the freshness of ingredients. Great value for money.,4,2025-09-25,Positive,0.886
+56,1217,Biryani Box,Indian,35-44,Decent flavour but expected more for the price I paid.,3,2024-04-15,Neutral,0.0
+57,2865,Sushi Zen,Japanese,35-44,Perfectly seasoned and arrived on time. Highly recommend.,5,2023-11-01,Positive,0.7902
+58,4635,Green Bowl,Healthy,25-34,Amazing taste and great packaging. Five stars!,4,2023-02-24,Positive,0.8478
+59,2497,The Taco Spot,Mexican,35-44,The dish looked nothing like the pictures. Misleading descriptions.,2,2023-11-03,Negative,-0.5873
+60,4233,Dessert Den,Desserts,45-54,Outstanding service and taste. My new go-to place.,4,2024-09-01,Positive,0.6124
+61,3670,Spice Garden,Indian,45-54,Excellent quality! The restaurant really delivered on their promise.,4,2025-08-08,Positive,0.7424
+62,2125,Dessert Den,Desserts,55+,Edible but nothing special. I expected more based on ratings.,3,2024-06-23,Neutral,-0.438
+63,2938,Green Bowl,Healthy,18-24,The dish looked nothing like the pictures. Misleading descriptions.,1,2025-11-17,Negative,-0.5873
+64,2107,Wok & Roll,Chinese,35-44,Paid premium price but got average quality food.,2,2023-03-29,Negative,0.0
+65,3263,Burger Bliss,Fast Food,55+,Too expensive for the quality. Will not order again.,1,2025-11-24,Negative,0.0
+66,3690,Noodle House,Asian,35-44,Food tasted okay but the delivery was really slow today.,4,2023-02-13,Positive,0.1154
+67,2871,Burger Bliss,Fast Food,55+,Food tasted okay but the delivery was really slow today.,4,2023-06-14,Positive,0.1154
+68,2828,Dessert Den,Desserts,45-54,Amazing taste and great packaging. Five stars!,5,2023-10-28,Positive,0.8478
+69,4576,Biryani Box,Indian,55+,Excellent quality! The restaurant really delivered on their promise.,5,2025-10-21,Positive,0.7424
+70,1005,Burger Bliss,Fast Food,55+,Outstanding service and taste. My new go-to place.,4,2023-08-16,Positive,0.6124
+71,3882,Pizza Palace,Italian,25-34,Super fast delivery and the portions were generous.,5,2024-08-07,Positive,0.802
+72,3343,Kebab King,Middle Eastern,18-24,Excellent quality! The restaurant really delivered on their promise.,4,2025-03-16,Positive,0.7424
+73,4199,Biryani Box,Indian,45-54,Paid premium price but got average quality food.,2,2025-01-06,Negative,0.0
+74,2984,Kebab King,Middle Eastern,45-54,Paid premium price but got average quality food.,2,2025-03-02,Negative,0.0
+75,2365,Sushi Zen,Japanese,18-24,The dish looked nothing like the pictures. Misleading descriptions.,1,2023-03-02,Negative,-0.5873
+76,1151,Dessert Den,Desserts,18-24,Food quality has deteriorated. Portion sizes have shrunk considerably.,1,2025-05-05,Negative,0.0
+77,3068,Sushi Zen,Japanese,35-44,Decent flavour but expected more for the price I paid.,3,2024-06-24,Neutral,0.0
+78,1063,Pizza Palace,Italian,18-24,Good taste but the packaging was damaged when it arrived.,3,2025-09-03,Neutral,-0.4404
+79,4812,The Taco Spot,Mexican,45-54,Loved the freshness of ingredients. Great value for money.,4,2025-09-10,Positive,0.886
+80,2421,Noodle House,Asian,35-44,The menu description didn't match what I received at all.,2,2025-11-08,Negative,0.0
+81,1100,Noodle House,Asian,55+,Loved the freshness of ingredients. Great value for money.,5,2025-05-22,Positive,0.886
+82,3150,Noodle House,Asian,35-44,The dish looked nothing like the pictures. Misleading descriptions.,2,2025-03-31,Negative,-0.5873
+83,1210,Wok & Roll,Chinese,55+,Amazing taste and great packaging. Five stars!,4,2024-12-04,Positive,0.8478
+84,4475,The Taco Spot,Mexican,35-44,The app experience was seamless and the food was delicious.,5,2024-08-08,Positive,0.5719
+85,3602,Kebab King,Middle Eastern,55+,Super fast delivery and the portions were generous.,5,2025-11-07,Positive,0.802
+86,3823,Wok & Roll,Chinese,35-44,The app experience was seamless and the food was delicious.,4,2025-01-31,Positive,0.5719
+87,4134,Burger Bliss,Fast Food,35-44,The food was alright but items were missing from my order.,3,2023-03-24,Neutral,-0.3182
+88,4492,Noodle House,Asian,55+,Food quality has deteriorated. Portion sizes have shrunk considerably.,1,2023-08-02,Negative,0.0
+89,4504,Dessert Den,Desserts,45-54,Good taste but the packaging was damaged when it arrived.,4,2024-12-14,Mixed Negative,-0.4404
+90,3724,The Taco Spot,Mexican,55+,Super fast delivery and the portions were generous.,4,2023-11-07,Positive,0.802
+91,4469,Wok & Roll,Chinese,18-24,Reasonable taste but not consistent with my last order.,4,2025-08-04,Mixed Negative,0.0
+92,3923,Sandwich Studio,Fast Food,18-24,Absolutely loved it! Food arrived hot and fresh.,4,2025-06-23,Positive,0.7773
+93,1211,Sandwich Studio,Fast Food,45-54,Amazing taste and great packaging. Five stars!,5,2023-01-06,Positive,0.8478
+94,1406,Dessert Den,Desserts,55+,Super fast delivery and the portions were generous.,5,2024-04-02,Positive,0.802
+95,2035,Biryani Box,Indian,45-54,The app experience was seamless and the food was delicious.,5,2024-02-25,Positive,0.5719
+96,3929,Biryani Box,Indian,35-44,Too expensive for the quality. Will not order again.,1,2023-06-16,Negative,0.0
+97,4297,Noodle House,Asian,18-24,Reasonable taste but not consistent with my last order.,4,2024-09-20,Mixed Negative,0.0
+98,1774,Sandwich Studio,Fast Food,35-44,Absolutely loved it! Food arrived hot and fresh.,5,2025-04-28,Positive,0.7773
+99,4429,Biryani Box,Indian,35-44,Best biryani in the city. Will definitely order again.,5,2023-03-16,Positive,0.7845
+100,1549,Biryani Box,Indian,18-24,Portion size was way smaller than what was shown online.,1,2023-02-10,Negative,0.0
+101,1254,The Taco Spot,Mexican,35-44,The food was alright but items were missing from my order.,4,2025-12-24,Mixed Negative,-0.3182
+102,2734,Wok & Roll,Chinese,35-44,Reasonable taste but not consistent with my last order.,4,2025-02-05,Mixed Negative,0.0
+103,1930,Dessert Den,Desserts,18-24,The food was alright but items were missing from my order.,3,2025-11-27,Neutral,-0.3182
+104,2427,Sushi Zen,Japanese,45-54,Expected much better quality based on the description. Not worth it.,1,2024-09-20,Mixed Positive,0.3036
+105,2342,Spice Garden,Indian,25-34,Edible but nothing special. I expected more based on ratings.,4,2023-12-20,Mixed Negative,-0.438
+106,4951,Sushi Zen,Japanese,25-34,Average food at best. The price doesn't justify the quality.,1,2024-08-14,Mixed Positive,0.6369
+107,4136,The Taco Spot,Mexican,35-44,Expected much better quality based on the description. Not worth it.,1,2024-01-02,Mixed Positive,0.3036
+108,1420,Sandwich Studio,Fast Food,45-54,Amazing taste and great packaging. Five stars!,5,2024-08-02,Positive,0.8478
+109,1548,Dessert Den,Desserts,25-34,Loved the freshness of ingredients. Great value for money.,4,2023-04-23,Positive,0.886
+110,1531,Pizza Palace,Italian,25-34,The app experience was seamless and the food was delicious.,4,2023-06-02,Positive,0.5719
+111,1951,Burger Bliss,Fast Food,45-54,"Fantastic food, prompt delivery, very happy with this order.",5,2024-07-14,Positive,0.8221
+112,1743,Sushi Zen,Japanese,25-34,Loved the freshness of ingredients. Great value for money.,4,2025-02-07,Positive,0.886
+113,1302,Sushi Zen,Japanese,25-34,The food was alright but items were missing from my order.,4,2024-01-03,Mixed Negative,-0.3182
+114,4324,Dessert Den,Desserts,55+,The food was alright but items were missing from my order.,3,2023-11-05,Neutral,-0.3182
+115,3777,Spice Garden,Indian,35-44,Food tasted okay but the delivery was really slow today.,4,2024-04-11,Positive,0.1154
+116,4780,The Taco Spot,Mexican,18-24,Amazing taste and great packaging. Five stars!,5,2023-03-31,Positive,0.8478
+117,1210,Wok & Roll,Chinese,35-44,Super fast delivery and the portions were generous.,5,2023-10-18,Positive,0.802
+118,4593,Sandwich Studio,Fast Food,25-34,"Fantastic food, prompt delivery, very happy with this order.",4,2023-03-14,Positive,0.8221
+119,4128,The Taco Spot,Mexican,35-44,Portion size was way smaller than what was shown online.,1,2023-06-07,Negative,0.0
+120,2497,Spice Garden,Indian,25-34,Food tasted okay but the delivery was really slow today.,4,2023-10-04,Positive,0.1154
+121,2097,Kebab King,Middle Eastern,35-44,The delivery took over an hour and food was cold on arrival.,1,2025-10-04,Negative,0.0
+122,2369,Burger Bliss,Fast Food,35-44,Amazing taste and great packaging. Five stars!,4,2025-01-02,Positive,0.8478
+123,3153,Noodle House,Asian,25-34,Outstanding service and taste. My new go-to place.,4,2024-06-17,Positive,0.6124
+124,3170,Sushi Zen,Japanese,55+,"Fantastic food, prompt delivery, very happy with this order.",5,2023-03-28,Positive,0.8221
+125,4381,Burger Bliss,Fast Food,35-44,The food was alright but items were missing from my order.,3,2024-02-19,Neutral,-0.3182
+126,3579,Green Bowl,Healthy,18-24,Super fast delivery and the portions were generous.,5,2024-08-14,Positive,0.802
+127,1420,Burger Bliss,Fast Food,35-44,Excellent quality! The restaurant really delivered on their promise.,4,2024-10-06,Positive,0.7424
+128,4202,Burger Bliss,Fast Food,35-44,Loved the freshness of ingredients. Great value for money.,5,2023-03-21,Positive,0.886
+129,4544,Biryani Box,Indian,45-54,Loved the freshness of ingredients. Great value for money.,5,2023-09-30,Positive,0.886
+130,2032,Pizza Palace,Italian,25-34,Super fast delivery and the portions were generous.,4,2023-05-06,Positive,0.802
+131,4552,Noodle House,Asian,25-34,Reasonable taste but not consistent with my last order.,3,2025-05-29,Neutral,0.0
+132,2563,Dessert Den,Desserts,45-54,Expected much better quality based on the description. Not worth it.,1,2024-11-27,Mixed Positive,0.3036
+133,3943,Dessert Den,Desserts,18-24,Expected much better quality based on the description. Not worth it.,2,2023-04-12,Mixed Positive,0.3036
+134,1885,Pizza Palace,Italian,55+,Super fast delivery and the portions were generous.,4,2025-04-22,Positive,0.802
+135,4808,Biryani Box,Indian,18-24,Super fast delivery and the portions were generous.,5,2023-10-07,Positive,0.802
+136,2176,Pizza Palace,Italian,35-44,Good taste but the packaging was damaged when it arrived.,3,2023-11-01,Neutral,-0.4404
+137,1111,Sushi Zen,Japanese,25-34,Food was completely different from the photos. Very disappointing.,1,2023-09-23,Negative,-0.5413
+138,2084,Kebab King,Middle Eastern,55+,The delivery took over an hour and food was cold on arrival.,1,2024-11-12,Negative,0.0
+139,3925,Burger Bliss,Fast Food,55+,Not what I expected at all. Waste of money.,1,2024-11-18,Negative,-0.4215
+140,3605,Sushi Zen,Japanese,25-34,Loved the freshness of ingredients. Great value for money.,4,2025-04-21,Positive,0.886
+141,2670,Pizza Palace,Italian,55+,Perfectly seasoned and arrived on time. Highly recommend.,5,2025-02-08,Positive,0.7902
+142,2877,Wok & Roll,Chinese,18-24,The dish looked nothing like the pictures. Misleading descriptions.,2,2025-01-13,Negative,-0.5873
+143,3260,Sushi Zen,Japanese,45-54,The app experience was seamless and the food was delicious.,4,2025-08-10,Positive,0.5719
+144,2543,Burger Bliss,Fast Food,55+,Amazing taste and great packaging. Five stars!,4,2025-09-20,Positive,0.8478
+145,2924,Sushi Zen,Japanese,18-24,Decent flavour but expected more for the price I paid.,4,2023-12-02,Mixed Negative,0.0
+146,1766,Noodle House,Asian,18-24,Amazing taste and great packaging. Five stars!,5,2024-08-19,Positive,0.8478
+147,3898,The Taco Spot,Mexican,55+,Reasonable taste but not consistent with my last order.,4,2025-07-20,Mixed Negative,0.0
+148,1795,Sushi Zen,Japanese,55+,Good taste but the packaging was damaged when it arrived.,4,2023-11-16,Mixed Negative,-0.4404
+149,1678,Spice Garden,Indian,35-44,Outstanding service and taste. My new go-to place.,4,2023-11-25,Positive,0.6124
+150,3048,Green Bowl,Healthy,25-34,Best biryani in the city. Will definitely order again.,4,2024-10-28,Positive,0.7845
+151,2576,Pizza Palace,Italian,25-34,Outstanding service and taste. My new go-to place.,4,2023-02-26,Positive,0.6124
+152,2138,Dessert Den,Desserts,35-44,Food was completely different from the photos. Very disappointing.,1,2023-12-18,Negative,-0.5413
+153,2030,Wok & Roll,Chinese,35-44,The delivery took over an hour and food was cold on arrival.,1,2025-03-05,Negative,0.0
+154,3356,Kebab King,Middle Eastern,18-24,Outstanding service and taste. My new go-to place.,4,2024-12-14,Positive,0.6124
+155,1805,Burger Bliss,Fast Food,35-44,Super fast delivery and the portions were generous.,4,2025-07-29,Positive,0.802
+156,3264,Wok & Roll,Chinese,18-24,Amazing taste and great packaging. Five stars!,5,2024-04-24,Positive,0.8478
+157,4226,Sushi Zen,Japanese,55+,Outstanding service and taste. My new go-to place.,5,2023-02-14,Positive,0.6124
+158,2393,The Taco Spot,Mexican,25-34,Not what I expected at all. Waste of money.,2,2025-01-10,Negative,-0.4215
+159,4312,Dessert Den,Desserts,35-44,Super fast delivery and the portions were generous.,5,2023-09-22,Positive,0.802
+160,1057,Sushi Zen,Japanese,25-34,Edible but nothing special. I expected more based on ratings.,3,2023-01-10,Neutral,-0.438
+161,3469,Green Bowl,Healthy,45-54,Expected much better quality based on the description. Not worth it.,2,2025-10-27,Mixed Positive,0.3036
+162,3945,Wok & Roll,Chinese,45-54,Decent flavour but expected more for the price I paid.,4,2024-12-17,Mixed Negative,0.0
+163,4030,Pizza Palace,Italian,55+,Perfectly seasoned and arrived on time. Highly recommend.,4,2025-02-18,Positive,0.7902
+164,3722,The Taco Spot,Mexican,18-24,Loved the freshness of ingredients. Great value for money.,4,2025-07-27,Positive,0.886
+165,3774,Biryani Box,Indian,18-24,Decent flavour but expected more for the price I paid.,3,2024-06-25,Neutral,0.0
+166,4654,Biryani Box,Indian,18-24,Average food at best. The price doesn't justify the quality.,1,2025-01-23,Mixed Positive,0.6369
+167,1585,The Taco Spot,Mexican,45-54,The app experience was seamless and the food was delicious.,4,2025-04-15,Positive,0.5719
+168,4219,Kebab King,Middle Eastern,45-54,The dish looked nothing like the pictures. Misleading descriptions.,1,2024-06-27,Negative,-0.5873
+169,1145,Burger Bliss,Fast Food,35-44,The app experience was seamless and the food was delicious.,5,2025-05-18,Positive,0.5719
+170,3929,Wok & Roll,Chinese,25-34,The menu description didn't match what I received at all.,1,2025-05-30,Negative,0.0
+171,1574,The Taco Spot,Mexican,35-44,Average food at best. The price doesn't justify the quality.,1,2023-05-18,Mixed Positive,0.6369
+172,2959,Wok & Roll,Chinese,25-34,Absolutely loved it! Food arrived hot and fresh.,4,2023-11-02,Positive,0.7773
+173,3493,Sandwich Studio,Fast Food,35-44,Best biryani in the city. Will definitely order again.,4,2025-04-22,Positive,0.7845
+174,1986,Green Bowl,Healthy,25-34,Food tasted okay but the delivery was really slow today.,4,2023-06-09,Positive,0.1154
+175,4021,Sandwich Studio,Fast Food,25-34,Excellent quality! The restaurant really delivered on their promise.,4,2025-04-02,Positive,0.7424
+176,1252,Wok & Roll,Chinese,55+,"Fantastic food, prompt delivery, very happy with this order.",5,2025-02-19,Positive,0.8221
+177,1151,Wok & Roll,Chinese,35-44,Loved the freshness of ingredients. Great value for money.,4,2023-03-03,Positive,0.886
+178,4003,Kebab King,Middle Eastern,55+,Absolutely loved it! Food arrived hot and fresh.,4,2023-10-04,Positive,0.7773
+179,2604,Wok & Roll,Chinese,35-44,Absolutely loved it! Food arrived hot and fresh.,5,2024-08-31,Positive,0.7773
+180,2259,Pizza Palace,Italian,18-24,Perfectly seasoned and arrived on time. Highly recommend.,5,2023-02-10,Positive,0.7902
+181,3694,Burger Bliss,Fast Food,35-44,Best biryani in the city. Will definitely order again.,4,2023-05-07,Positive,0.7845
+182,3998,Kebab King,Middle Eastern,25-34,Edible but nothing special. I expected more based on ratings.,3,2024-08-23,Neutral,-0.438
+183,1066,Dessert Den,Desserts,25-34,Paid premium price but got average quality food.,1,2025-04-28,Negative,0.0
+184,1300,Wok & Roll,Chinese,18-24,Expected much better quality based on the description. Not worth it.,1,2023-03-24,Mixed Positive,0.3036
+185,1119,Biryani Box,Indian,35-44,Good taste but the packaging was damaged when it arrived.,3,2025-01-28,Neutral,-0.4404
+186,3251,Burger Bliss,Fast Food,25-34,Perfectly seasoned and arrived on time. Highly recommend.,5,2025-03-03,Positive,0.7902
+187,3652,Noodle House,Asian,18-24,Delivery was extremely late and customer support was unhelpful.,2,2023-08-26,Mixed Positive,0.4019
+188,2651,Wok & Roll,Chinese,55+,Best biryani in the city. Will definitely order again.,5,2024-12-20,Positive,0.7845
+189,1211,Spice Garden,Indian,35-44,The food was alright but items were missing from my order.,4,2023-05-14,Mixed Negative,-0.3182
+190,4951,The Taco Spot,Mexican,25-34,Best biryani in the city. Will definitely order again.,4,2023-08-29,Positive,0.7845
+191,2048,Spice Garden,Indian,45-54,"Fantastic food, prompt delivery, very happy with this order.",4,2025-01-27,Positive,0.8221
+192,1430,Dessert Den,Desserts,25-34,Absolutely loved it! Food arrived hot and fresh.,5,2025-05-13,Positive,0.7773
+193,1765,The Taco Spot,Mexican,18-24,Edible but nothing special. I expected more based on ratings.,4,2024-12-13,Mixed Negative,-0.438
+194,1819,Sushi Zen,Japanese,18-24,Food was completely different from the photos. Very disappointing.,2,2023-06-02,Negative,-0.5413
+195,4005,Pizza Palace,Italian,25-34,Super fast delivery and the portions were generous.,5,2024-09-19,Positive,0.802
+196,3945,The Taco Spot,Mexican,25-34,Absolutely loved it! Food arrived hot and fresh.,5,2025-05-27,Positive,0.7773
+197,2669,Biryani Box,Indian,55+,Amazing taste and great packaging. Five stars!,4,2023-01-31,Positive,0.8478
+198,4866,Dessert Den,Desserts,55+,Best biryani in the city. Will definitely order again.,4,2024-07-04,Positive,0.7845
+199,1674,Burger Bliss,Fast Food,18-24,Not what I expected at all. Waste of money.,1,2025-07-14,Negative,-0.4215
+200,3710,Sandwich Studio,Fast Food,18-24,Not what I expected at all. Waste of money.,1,2024-01-14,Negative,-0.4215
+201,2373,Green Bowl,Healthy,55+,The app experience was seamless and the food was delicious.,4,2024-06-10,Positive,0.5719
+202,2220,Dessert Den,Desserts,25-34,Paid premium price but got average quality food.,1,2023-04-01,Negative,0.0
+203,1994,Pizza Palace,Italian,45-54,Super fast delivery and the portions were generous.,5,2025-06-06,Positive,0.802
+204,3247,Biryani Box,Indian,55+,Too expensive for the quality. Will not order again.,2,2023-06-20,Negative,0.0
+205,3862,Burger Bliss,Fast Food,35-44,Super fast delivery and the portions were generous.,4,2023-10-31,Positive,0.802
+206,2928,Wok & Roll,Chinese,25-34,Loved the freshness of ingredients. Great value for money.,5,2025-11-24,Positive,0.886
+207,1047,Sushi Zen,Japanese,45-54,Perfectly seasoned and arrived on time. Highly recommend.,4,2025-11-11,Positive,0.7902
+208,3592,Sandwich Studio,Fast Food,25-34,Absolutely loved it! Food arrived hot and fresh.,4,2024-03-24,Positive,0.7773
+209,1224,Sushi Zen,Japanese,18-24,Delivery was extremely late and customer support was unhelpful.,1,2024-05-24,Mixed Positive,0.4019
+210,1066,Noodle House,Asian,45-54,Loved the freshness of ingredients. Great value for money.,4,2023-11-06,Positive,0.886
+211,2562,Dessert Den,Desserts,35-44,Edible but nothing special. I expected more based on ratings.,3,2025-04-01,Neutral,-0.438
+212,4178,Burger Bliss,Fast Food,55+,Too expensive for the quality. Will not order again.,2,2023-06-29,Negative,0.0
+213,4040,Burger Bliss,Fast Food,55+,Amazing taste and great packaging. Five stars!,4,2025-09-04,Positive,0.8478
+214,4172,Noodle House,Asian,45-54,Loved the freshness of ingredients. Great value for money.,4,2024-04-13,Positive,0.886
+215,1180,Sushi Zen,Japanese,25-34,Not what I expected at all. Waste of money.,2,2025-04-08,Negative,-0.4215
+216,1081,Biryani Box,Indian,45-54,Excellent quality! The restaurant really delivered on their promise.,5,2023-02-24,Positive,0.7424
+217,3246,Biryani Box,Indian,18-24,Absolutely loved it! Food arrived hot and fresh.,4,2025-05-02,Positive,0.7773
+218,2439,Biryani Box,Indian,55+,Absolutely loved it! Food arrived hot and fresh.,4,2025-01-29,Positive,0.7773
+219,4173,Noodle House,Asian,35-44,Best biryani in the city. Will definitely order again.,5,2023-09-17,Positive,0.7845
+220,2522,Wok & Roll,Chinese,25-34,Loved the freshness of ingredients. Great value for money.,4,2024-01-04,Positive,0.886
+221,2634,Dessert Den,Desserts,55+,Food tasted okay but the delivery was really slow today.,4,2023-08-29,Positive,0.1154
+222,2691,Biryani Box,Indian,55+,The app experience was seamless and the food was delicious.,4,2024-06-23,Positive,0.5719
+223,2812,Dessert Den,Desserts,18-24,Best biryani in the city. Will definitely order again.,5,2023-07-11,Positive,0.7845
+224,1095,Spice Garden,Indian,45-54,Excellent quality! The restaurant really delivered on their promise.,5,2023-03-25,Positive,0.7424
+225,4022,Wok & Roll,Chinese,25-34,The menu description didn't match what I received at all.,1,2024-11-11,Negative,0.0
+226,4658,Kebab King,Middle Eastern,35-44,Edible but nothing special. I expected more based on ratings.,3,2024-10-21,Neutral,-0.438
+227,1146,Burger Bliss,Fast Food,55+,Perfectly seasoned and arrived on time. Highly recommend.,5,2023-05-01,Positive,0.7902
+228,2810,Sushi Zen,Japanese,45-54,Perfectly seasoned and arrived on time. Highly recommend.,5,2025-03-21,Positive,0.7902
+229,4639,Kebab King,Middle Eastern,35-44,The menu description didn't match what I received at all.,1,2024-06-13,Negative,0.0
+230,3033,Biryani Box,Indian,45-54,Outstanding service and taste. My new go-to place.,4,2023-08-03,Positive,0.6124
+231,1849,Pizza Palace,Italian,18-24,Absolutely loved it! Food arrived hot and fresh.,4,2023-07-02,Positive,0.7773
+232,3059,Burger Bliss,Fast Food,18-24,Super fast delivery and the portions were generous.,4,2024-05-05,Positive,0.802
+233,3446,Wok & Roll,Chinese,18-24,Too expensive for the quality. Will not order again.,1,2023-02-20,Negative,0.0
+234,1466,Dessert Den,Desserts,45-54,Perfectly seasoned and arrived on time. Highly recommend.,5,2025-03-27,Positive,0.7902
+235,2279,Spice Garden,Indian,55+,Loved the freshness of ingredients. Great value for money.,5,2023-04-09,Positive,0.886
+236,3938,Wok & Roll,Chinese,25-34,Paid premium price but got average quality food.,2,2023-10-17,Negative,0.0
+237,1541,Pizza Palace,Italian,25-34,Average food at best. The price doesn't justify the quality.,2,2023-02-08,Mixed Positive,0.6369
+238,3966,The Taco Spot,Mexican,35-44,Food was completely different from the photos. Very disappointing.,1,2024-01-04,Negative,-0.5413
+239,3953,Green Bowl,Healthy,35-44,Too expensive for the quality. Will not order again.,2,2023-10-19,Negative,0.0
+240,4699,Spice Garden,Indian,55+,Loved the freshness of ingredients. Great value for money.,5,2024-03-20,Positive,0.886
+241,1779,Sushi Zen,Japanese,55+,The app experience was seamless and the food was delicious.,5,2023-05-10,Positive,0.5719
+242,3279,Green Bowl,Healthy,18-24,Perfectly seasoned and arrived on time. Highly recommend.,5,2023-06-22,Positive,0.7902
+243,3742,Biryani Box,Indian,35-44,Amazing taste and great packaging. Five stars!,4,2025-06-22,Positive,0.8478
+244,3541,Sushi Zen,Japanese,45-54,Food quality has deteriorated. Portion sizes have shrunk considerably.,1,2023-05-07,Negative,0.0
+245,3469,Green Bowl,Healthy,35-44,Amazing taste and great packaging. Five stars!,5,2025-03-14,Positive,0.8478
+246,1736,Sushi Zen,Japanese,18-24,Amazing taste and great packaging. Five stars!,5,2023-02-02,Positive,0.8478
+247,3630,Burger Bliss,Fast Food,25-34,Outstanding service and taste. My new go-to place.,4,2024-12-01,Positive,0.6124
+248,1284,Pizza Palace,Italian,25-34,Best biryani in the city. Will definitely order again.,5,2023-11-23,Positive,0.7845
+249,1181,Spice Garden,Indian,45-54,Absolutely loved it! Food arrived hot and fresh.,5,2025-02-13,Positive,0.7773
+250,3056,Noodle House,Asian,35-44,Outstanding service and taste. My new go-to place.,5,2024-09-27,Positive,0.6124
+251,4094,Pizza Palace,Italian,35-44,The menu description didn't match what I received at all.,1,2024-11-06,Negative,0.0
+252,3564,Wok & Roll,Chinese,18-24,Decent flavour but expected more for the price I paid.,4,2024-04-21,Mixed Negative,0.0
+253,4057,Dessert Den,Desserts,55+,Perfectly seasoned and arrived on time. Highly recommend.,4,2025-03-09,Positive,0.7902
+254,3486,Dessert Den,Desserts,18-24,The app experience was seamless and the food was delicious.,5,2023-03-31,Positive,0.5719
+255,1750,Pizza Palace,Italian,55+,Decent flavour but expected more for the price I paid.,3,2024-04-01,Neutral,0.0
+256,2963,Spice Garden,Indian,35-44,Good taste but the packaging was damaged when it arrived.,3,2023-08-02,Neutral,-0.4404
+257,3115,Dessert Den,Desserts,18-24,Average food at best. The price doesn't justify the quality.,2,2023-02-16,Mixed Positive,0.6369
+258,4808,Spice Garden,Indian,35-44,Amazing taste and great packaging. Five stars!,4,2024-10-14,Positive,0.8478
+259,2421,Spice Garden,Indian,25-34,Super fast delivery and the portions were generous.,5,2023-06-28,Positive,0.802
+260,2246,Green Bowl,Healthy,25-34,"Fantastic food, prompt delivery, very happy with this order.",4,2024-09-21,Positive,0.8221
+261,3155,Pizza Palace,Italian,35-44,The app experience was seamless and the food was delicious.,4,2023-04-04,Positive,0.5719
+262,2815,Sushi Zen,Japanese,55+,Absolutely loved it! Food arrived hot and fresh.,4,2025-07-04,Positive,0.7773
+263,1778,Kebab King,Middle Eastern,35-44,Absolutely loved it! Food arrived hot and fresh.,5,2024-10-14,Positive,0.7773
+264,2607,Kebab King,Middle Eastern,45-54,Edible but nothing special. I expected more based on ratings.,3,2024-03-03,Neutral,-0.438
+265,2932,Sushi Zen,Japanese,45-54,Super fast delivery and the portions were generous.,5,2024-12-30,Positive,0.802
+266,2788,Spice Garden,Indian,45-54,Good taste but the packaging was damaged when it arrived.,4,2023-05-12,Mixed Negative,-0.4404
+267,3672,Biryani Box,Indian,35-44,Super fast delivery and the portions were generous.,5,2024-09-09,Positive,0.802
+268,3848,Green Bowl,Healthy,35-44,Perfectly seasoned and arrived on time. Highly recommend.,4,2025-01-10,Positive,0.7902
+269,1279,Sandwich Studio,Fast Food,45-54,Absolutely loved it! Food arrived hot and fresh.,5,2025-03-11,Positive,0.7773
+270,3439,Burger Bliss,Fast Food,18-24,The app experience was seamless and the food was delicious.,4,2023-02-22,Positive,0.5719
+271,2341,Sandwich Studio,Fast Food,18-24,Outstanding service and taste. My new go-to place.,4,2025-11-12,Positive,0.6124
+272,4395,Sushi Zen,Japanese,35-44,Food quality has deteriorated. Portion sizes have shrunk considerably.,2,2025-12-01,Negative,0.0
+273,2345,Sushi Zen,Japanese,55+,"Fantastic food, prompt delivery, very happy with this order.",5,2023-10-02,Positive,0.8221
+274,2159,Sushi Zen,Japanese,35-44,Delivery was extremely late and customer support was unhelpful.,1,2024-01-31,Mixed Positive,0.4019
+275,3177,Kebab King,Middle Eastern,35-44,Food tasted okay but the delivery was really slow today.,3,2023-12-01,Mixed Positive,0.1154
+276,4949,Noodle House,Asian,35-44,Food quality has deteriorated. Portion sizes have shrunk considerably.,2,2024-04-01,Negative,0.0
+277,2860,Biryani Box,Indian,45-54,Loved the freshness of ingredients. Great value for money.,4,2024-05-30,Positive,0.886
+278,3478,The Taco Spot,Mexican,35-44,The app experience was seamless and the food was delicious.,4,2025-01-03,Positive,0.5719
+279,1742,The Taco Spot,Mexican,25-34,The app experience was seamless and the food was delicious.,4,2024-06-20,Positive,0.5719
+280,4545,Kebab King,Middle Eastern,18-24,The app experience was seamless and the food was delicious.,5,2025-10-29,Positive,0.5719
+281,1278,Sandwich Studio,Fast Food,25-34,Edible but nothing special. I expected more based on ratings.,3,2025-08-17,Neutral,-0.438
+282,2116,Noodle House,Asian,55+,"Fantastic food, prompt delivery, very happy with this order.",4,2025-11-13,Positive,0.8221
+283,1257,Green Bowl,Healthy,35-44,The delivery took over an hour and food was cold on arrival.,2,2024-12-24,Negative,0.0
+284,1100,Sandwich Studio,Fast Food,55+,The app experience was seamless and the food was delicious.,4,2025-08-12,Positive,0.5719
+285,4575,Sandwich Studio,Fast Food,25-34,The app experience was seamless and the food was delicious.,5,2024-07-28,Positive,0.5719
+286,2235,Burger Bliss,Fast Food,25-34,Decent flavour but expected more for the price I paid.,3,2025-11-21,Neutral,0.0
+287,3208,Green Bowl,Healthy,45-54,Edible but nothing special. I expected more based on ratings.,3,2025-03-31,Neutral,-0.438
+288,1678,Sushi Zen,Japanese,35-44,The delivery took over an hour and food was cold on arrival.,2,2025-08-11,Negative,0.0
+289,1792,Spice Garden,Indian,18-24,Perfectly seasoned and arrived on time. Highly recommend.,5,2023-06-24,Positive,0.7902
+290,1266,The Taco Spot,Mexican,45-54,Loved the freshness of ingredients. Great value for money.,4,2024-03-09,Positive,0.886
+291,1808,Noodle House,Asian,45-54,Portion size was way smaller than what was shown online.,2,2023-02-11,Negative,0.0
+292,2629,Sandwich Studio,Fast Food,25-34,Not what I expected at all. Waste of money.,1,2023-09-04,Negative,-0.4215
+293,2964,Noodle House,Asian,25-34,Loved the freshness of ingredients. Great value for money.,5,2025-03-16,Positive,0.886
+294,2902,Pizza Palace,Italian,18-24,Super fast delivery and the portions were generous.,5,2024-01-07,Positive,0.802
+295,2802,Pizza Palace,Italian,35-44,Perfectly seasoned and arrived on time. Highly recommend.,5,2025-07-22,Positive,0.7902
+296,3125,Spice Garden,Indian,45-54,Expected much better quality based on the description. Not worth it.,2,2025-01-05,Mixed Positive,0.3036
+297,3833,Kebab King,Middle Eastern,55+,"Fantastic food, prompt delivery, very happy with this order.",5,2024-10-08,Positive,0.8221
+298,2197,Pizza Palace,Italian,55+,Absolutely loved it! Food arrived hot and fresh.,4,2024-04-01,Positive,0.7773
+299,2171,Kebab King,Middle Eastern,25-34,The app experience was seamless and the food was delicious.,4,2023-07-16,Positive,0.5719
+300,4512,Spice Garden,Indian,35-44,The dish looked nothing like the pictures. Misleading descriptions.,1,2023-05-16,Negative,-0.5873
+301,2821,Green Bowl,Healthy,18-24,The menu description didn't match what I received at all.,1,2023-01-04,Negative,0.0
+302,4994,Kebab King,Middle Eastern,18-24,"Fantastic food, prompt delivery, very happy with this order.",5,2024-02-09,Positive,0.8221
+303,2280,Spice Garden,Indian,25-34,Loved the freshness of ingredients. Great value for money.,5,2024-02-07,Positive,0.886
+304,2320,Sushi Zen,Japanese,45-54,The delivery took over an hour and food was cold on arrival.,2,2024-04-01,Negative,0.0
+305,1135,The Taco Spot,Mexican,25-34,Super fast delivery and the portions were generous.,4,2024-11-21,Positive,0.802
+306,2196,Wok & Roll,Chinese,45-54,Outstanding service and taste. My new go-to place.,4,2025-01-03,Positive,0.6124
+307,3879,Dessert Den,Desserts,45-54,Amazing taste and great packaging. Five stars!,4,2023-01-04,Positive,0.8478
+308,3260,The Taco Spot,Mexican,45-54,Super fast delivery and the portions were generous.,5,2023-03-26,Positive,0.802
+309,2255,Spice Garden,Indian,35-44,Portion size was way smaller than what was shown online.,2,2024-01-31,Negative,0.0
+310,2789,Noodle House,Asian,45-54,Reasonable taste but not consistent with my last order.,3,2024-04-26,Neutral,0.0
+311,4677,Noodle House,Asian,35-44,Paid premium price but got average quality food.,2,2023-08-28,Negative,0.0
+312,4211,Burger Bliss,Fast Food,45-54,Portion size was way smaller than what was shown online.,1,2025-07-07,Negative,0.0
+313,4361,Sushi Zen,Japanese,55+,Absolutely loved it! Food arrived hot and fresh.,5,2023-02-17,Positive,0.7773
+314,1601,Wok & Roll,Chinese,25-34,Not what I expected at all. Waste of money.,2,2023-10-15,Negative,-0.4215
+315,2830,Spice Garden,Indian,18-24,Good taste but the packaging was damaged when it arrived.,4,2024-03-11,Mixed Negative,-0.4404
+316,3217,Biryani Box,Indian,35-44,Outstanding service and taste. My new go-to place.,5,2023-05-03,Positive,0.6124
+317,1550,Dessert Den,Desserts,55+,Reasonable taste but not consistent with my last order.,4,2023-07-13,Mixed Negative,0.0
+318,3406,Pizza Palace,Italian,18-24,Super fast delivery and the portions were generous.,4,2023-03-25,Positive,0.802
+319,3546,Spice Garden,Indian,35-44,Food quality has deteriorated. Portion sizes have shrunk considerably.,2,2024-09-02,Negative,0.0
+320,3961,Kebab King,Middle Eastern,45-54,Perfectly seasoned and arrived on time. Highly recommend.,4,2025-03-06,Positive,0.7902
+321,3979,Green Bowl,Healthy,18-24,Food was completely different from the photos. Very disappointing.,2,2023-03-05,Negative,-0.5413
+322,4564,Burger Bliss,Fast Food,35-44,Edible but nothing special. I expected more based on ratings.,4,2023-02-04,Mixed Negative,-0.438
+323,4758,Spice Garden,Indian,25-34,The app experience was seamless and the food was delicious.,4,2023-01-02,Positive,0.5719
+324,4012,The Taco Spot,Mexican,45-54,Super fast delivery and the portions were generous.,4,2023-09-03,Positive,0.802
+325,3367,The Taco Spot,Mexican,35-44,Outstanding service and taste. My new go-to place.,4,2025-08-28,Positive,0.6124
+326,3466,Dessert Den,Desserts,18-24,Outstanding service and taste. My new go-to place.,4,2024-04-26,Positive,0.6124
+327,4908,Noodle House,Asian,35-44,Loved the freshness of ingredients. Great value for money.,5,2023-09-21,Positive,0.886
+328,4220,Burger Bliss,Fast Food,35-44,Paid premium price but got average quality food.,1,2023-02-25,Negative,0.0
+329,4097,Spice Garden,Indian,45-54,Food was completely different from the photos. Very disappointing.,1,2024-03-19,Negative,-0.5413
+330,1861,Sandwich Studio,Fast Food,45-54,Loved the freshness of ingredients. Great value for money.,5,2025-01-15,Positive,0.886
+331,1850,Biryani Box,Indian,25-34,Reasonable taste but not consistent with my last order.,4,2023-01-07,Mixed Negative,0.0
+332,1804,Dessert Den,Desserts,45-54,Best biryani in the city. Will definitely order again.,5,2023-03-01,Positive,0.7845
+333,4051,The Taco Spot,Mexican,25-34,Excellent quality! The restaurant really delivered on their promise.,5,2024-09-23,Positive,0.7424
+334,4539,Biryani Box,Indian,55+,Perfectly seasoned and arrived on time. Highly recommend.,4,2025-10-11,Positive,0.7902
+335,2321,Burger Bliss,Fast Food,35-44,Perfectly seasoned and arrived on time. Highly recommend.,5,2023-07-19,Positive,0.7902
+336,3938,Biryani Box,Indian,45-54,Amazing taste and great packaging. Five stars!,4,2024-11-12,Positive,0.8478
+337,1408,Biryani Box,Indian,45-54,Food quality has deteriorated. Portion sizes have shrunk considerably.,2,2024-02-24,Negative,0.0
+338,3101,The Taco Spot,Mexican,25-34,Absolutely loved it! Food arrived hot and fresh.,4,2023-05-31,Positive,0.7773
+339,2804,Sandwich Studio,Fast Food,45-54,Too expensive for the quality. Will not order again.,2,2025-01-07,Negative,0.0
+340,3173,Pizza Palace,Italian,18-24,The menu description didn't match what I received at all.,2,2023-03-29,Negative,0.0
+341,1133,Wok & Roll,Chinese,25-34,Super fast delivery and the portions were generous.,4,2025-11-20,Positive,0.802
+342,4168,Biryani Box,Indian,55+,Super fast delivery and the portions were generous.,5,2024-10-26,Positive,0.802
+343,1785,Kebab King,Middle Eastern,55+,Not what I expected at all. Waste of money.,1,2024-03-14,Negative,-0.4215
+344,1211,Kebab King,Middle Eastern,45-54,Best biryani in the city. Will definitely order again.,4,2025-04-18,Positive,0.7845
+345,2871,Dessert Den,Desserts,35-44,Amazing taste and great packaging. Five stars!,4,2025-07-28,Positive,0.8478
+346,3960,Green Bowl,Healthy,18-24,Paid premium price but got average quality food.,1,2023-08-29,Negative,0.0
+347,1994,Wok & Roll,Chinese,18-24,Best biryani in the city. Will definitely order again.,4,2025-03-02,Positive,0.7845
+348,4966,Spice Garden,Indian,45-54,Food was completely different from the photos. Very disappointing.,1,2025-01-02,Negative,-0.5413
+349,3793,Wok & Roll,Chinese,18-24,Edible but nothing special. I expected more based on ratings.,3,2024-05-28,Neutral,-0.438
+350,3778,Green Bowl,Healthy,18-24,Outstanding service and taste. My new go-to place.,5,2024-10-13,Positive,0.6124
+351,2323,The Taco Spot,Mexican,25-34,The food was alright but items were missing from my order.,3,2025-06-02,Neutral,-0.3182
+352,1250,Spice Garden,Indian,35-44,Super fast delivery and the portions were generous.,5,2023-04-30,Positive,0.802
+353,1596,Dessert Den,Desserts,25-34,Food tasted okay but the delivery was really slow today.,4,2023-08-09,Positive,0.1154
+354,3109,Kebab King,Middle Eastern,45-54,Best biryani in the city. Will definitely order again.,5,2023-11-19,Positive,0.7845
+355,4815,Wok & Roll,Chinese,18-24,Excellent quality! The restaurant really delivered on their promise.,4,2023-06-06,Positive,0.7424
+356,3114,Pizza Palace,Italian,18-24,Loved the freshness of ingredients. Great value for money.,5,2023-05-04,Positive,0.886
+357,3850,Burger Bliss,Fast Food,18-24,Amazing taste and great packaging. Five stars!,4,2025-05-09,Positive,0.8478
+358,3562,Kebab King,Middle Eastern,55+,The menu description didn't match what I received at all.,2,2025-08-09,Negative,0.0
+359,3068,Sushi Zen,Japanese,25-34,Amazing taste and great packaging. Five stars!,5,2024-08-23,Positive,0.8478
+360,4284,Sushi Zen,Japanese,35-44,Super fast delivery and the portions were generous.,4,2025-09-23,Positive,0.802
+361,3098,Wok & Roll,Chinese,55+,Decent flavour but expected more for the price I paid.,3,2023-01-28,Neutral,0.0
+362,1662,The Taco Spot,Mexican,55+,Outstanding service and taste. My new go-to place.,5,2023-05-21,Positive,0.6124
+363,4901,Noodle House,Asian,55+,Super fast delivery and the portions were generous.,5,2024-01-02,Positive,0.802
+364,2912,Spice Garden,Indian,18-24,The food was alright but items were missing from my order.,3,2023-09-08,Neutral,-0.3182
+365,4707,Burger Bliss,Fast Food,35-44,Excellent quality! The restaurant really delivered on their promise.,5,2025-11-08,Positive,0.7424
+366,3260,Sandwich Studio,Fast Food,18-24,Excellent quality! The restaurant really delivered on their promise.,4,2025-01-01,Positive,0.7424
+367,2010,Sandwich Studio,Fast Food,35-44,Loved the freshness of ingredients. Great value for money.,5,2023-10-15,Positive,0.886
+368,1579,Pizza Palace,Italian,18-24,Super fast delivery and the portions were generous.,5,2025-12-10,Positive,0.802
+369,1092,Kebab King,Middle Eastern,25-34,Absolutely loved it! Food arrived hot and fresh.,4,2023-06-05,Positive,0.7773
+370,4174,Biryani Box,Indian,45-54,Too expensive for the quality. Will not order again.,2,2024-05-14,Negative,0.0
+371,4444,Sandwich Studio,Fast Food,35-44,The app experience was seamless and the food was delicious.,5,2023-08-16,Positive,0.5719
+372,3955,Sushi Zen,Japanese,18-24,Loved the freshness of ingredients. Great value for money.,4,2023-05-05,Positive,0.886
+373,1899,Sushi Zen,Japanese,18-24,Paid premium price but got average quality food.,1,2023-08-25,Negative,0.0
+374,4411,Spice Garden,Indian,25-34,Loved the freshness of ingredients. Great value for money.,5,2023-06-21,Positive,0.886
+375,4950,Wok & Roll,Chinese,25-34,"Fantastic food, prompt delivery, very happy with this order.",4,2024-11-18,Positive,0.8221
+376,4955,Biryani Box,Indian,55+,Super fast delivery and the portions were generous.,5,2023-09-17,Positive,0.802
+377,2636,Noodle House,Asian,18-24,Reasonable taste but not consistent with my last order.,4,2025-08-26,Mixed Negative,0.0
+378,3850,Dessert Den,Desserts,55+,Reasonable taste but not consistent with my last order.,4,2025-04-05,Mixed Negative,0.0
+379,1260,Biryani Box,Indian,55+,The app experience was seamless and the food was delicious.,4,2023-02-01,Positive,0.5719
+380,2850,Kebab King,Middle Eastern,45-54,Not what I expected at all. Waste of money.,2,2025-07-04,Negative,-0.4215
+381,3072,Sandwich Studio,Fast Food,45-54,Outstanding service and taste. My new go-to place.,5,2023-03-24,Positive,0.6124
+382,3044,Kebab King,Middle Eastern,18-24,Not what I expected at all. Waste of money.,2,2024-12-30,Negative,-0.4215
+383,1589,Biryani Box,Indian,25-34,Best biryani in the city. Will definitely order again.,4,2025-09-17,Positive,0.7845
+384,1964,Burger Bliss,Fast Food,35-44,Excellent quality! The restaurant really delivered on their promise.,4,2023-10-11,Positive,0.7424
+385,1869,Sushi Zen,Japanese,55+,The app experience was seamless and the food was delicious.,4,2023-06-02,Positive,0.5719
+386,2259,Noodle House,Asian,45-54,Reasonable taste but not consistent with my last order.,4,2025-04-26,Mixed Negative,0.0
+387,3472,Dessert Den,Desserts,45-54,Best biryani in the city. Will definitely order again.,4,2024-11-07,Positive,0.7845
+388,1525,Spice Garden,Indian,18-24,"Fantastic food, prompt delivery, very happy with this order.",5,2023-05-03,Positive,0.8221
+389,1042,Sushi Zen,Japanese,45-54,Excellent quality! The restaurant really delivered on their promise.,5,2024-09-09,Positive,0.7424
+390,2388,Pizza Palace,Italian,25-34,Super fast delivery and the portions were generous.,5,2024-08-07,Positive,0.802
+391,1283,Sandwich Studio,Fast Food,45-54,Good taste but the packaging was damaged when it arrived.,4,2025-08-03,Mixed Negative,-0.4404
+392,2462,Biryani Box,Indian,55+,Absolutely loved it! Food arrived hot and fresh.,4,2025-07-30,Positive,0.7773
+393,3589,Biryani Box,Indian,18-24,"Fantastic food, prompt delivery, very happy with this order.",5,2023-04-11,Positive,0.8221
+394,1696,Burger Bliss,Fast Food,25-34,Decent flavour but expected more for the price I paid.,4,2024-04-18,Mixed Negative,0.0
+395,2752,Kebab King,Middle Eastern,55+,Too expensive for the quality. Will not order again.,2,2024-08-09,Negative,0.0
+396,1478,Wok & Roll,Chinese,55+,Average food at best. The price doesn't justify the quality.,2,2025-12-09,Mixed Positive,0.6369
+397,3936,Spice Garden,Indian,45-54,Super fast delivery and the portions were generous.,5,2024-03-27,Positive,0.802
+398,2794,Wok & Roll,Chinese,45-54,Outstanding service and taste. My new go-to place.,5,2024-08-20,Positive,0.6124
+399,3630,The Taco Spot,Mexican,25-34,Amazing taste and great packaging. Five stars!,4,2023-07-29,Positive,0.8478
+400,2301,Biryani Box,Indian,55+,The dish looked nothing like the pictures. Misleading descriptions.,1,2024-10-31,Negative,-0.5873
+401,3571,Wok & Roll,Chinese,18-24,The menu description didn't match what I received at all.,2,2024-12-21,Negative,0.0
+402,3462,The Taco Spot,Mexican,45-54,Absolutely loved it! Food arrived hot and fresh.,5,2023-05-05,Positive,0.7773
+403,2381,Kebab King,Middle Eastern,45-54,Decent flavour but expected more for the price I paid.,4,2023-02-24,Mixed Negative,0.0
+404,1427,Burger Bliss,Fast Food,18-24,Best biryani in the city. Will definitely order again.,5,2023-12-19,Positive,0.7845
+405,2564,The Taco Spot,Mexican,55+,Super fast delivery and the portions were generous.,5,2023-09-18,Positive,0.802
+406,2337,Wok & Roll,Chinese,18-24,Excellent quality! The restaurant really delivered on their promise.,4,2023-08-03,Positive,0.7424
+407,2765,Kebab King,Middle Eastern,45-54,Perfectly seasoned and arrived on time. Highly recommend.,5,2025-04-06,Positive,0.7902
+408,1884,Wok & Roll,Chinese,25-34,Average food at best. The price doesn't justify the quality.,2,2023-11-13,Mixed Positive,0.6369
+409,1520,Green Bowl,Healthy,25-34,Food was completely different from the photos. Very disappointing.,1,2023-05-30,Negative,-0.5413
+410,1171,Burger Bliss,Fast Food,45-54,Outstanding service and taste. My new go-to place.,5,2025-02-09,Positive,0.6124
+411,3966,The Taco Spot,Mexican,25-34,Edible but nothing special. I expected more based on ratings.,3,2025-08-02,Neutral,-0.438
+412,2798,Noodle House,Asian,18-24,The food was alright but items were missing from my order.,3,2023-03-10,Neutral,-0.3182
+413,4009,Burger Bliss,Fast Food,55+,Super fast delivery and the portions were generous.,4,2025-03-09,Positive,0.802
+414,2533,Sandwich Studio,Fast Food,55+,Super fast delivery and the portions were generous.,4,2025-05-15,Positive,0.802
+415,4729,Sandwich Studio,Fast Food,35-44,Outstanding service and taste. My new go-to place.,5,2024-11-18,Positive,0.6124
+416,1890,Green Bowl,Healthy,55+,Excellent quality! The restaurant really delivered on their promise.,4,2024-06-25,Positive,0.7424
+417,4255,Spice Garden,Indian,18-24,Food was completely different from the photos. Very disappointing.,1,2023-12-16,Negative,-0.5413
+418,4058,Burger Bliss,Fast Food,55+,"Fantastic food, prompt delivery, very happy with this order.",5,2023-04-30,Positive,0.8221
+419,4426,Noodle House,Asian,25-34,Super fast delivery and the portions were generous.,4,2025-08-12,Positive,0.802
+420,4647,The Taco Spot,Mexican,18-24,"Fantastic food, prompt delivery, very happy with this order.",4,2023-02-26,Positive,0.8221
+421,4888,The Taco Spot,Mexican,55+,Amazing taste and great packaging. Five stars!,4,2024-03-09,Positive,0.8478
+422,4694,Wok & Roll,Chinese,25-34,"Fantastic food, prompt delivery, very happy with this order.",4,2023-06-11,Positive,0.8221
+423,1679,Biryani Box,Indian,18-24,Delivery was extremely late and customer support was unhelpful.,1,2025-08-13,Mixed Positive,0.4019
+424,4737,Wok & Roll,Chinese,55+,Not what I expected at all. Waste of money.,2,2024-01-30,Negative,-0.4215
+425,3214,Sandwich Studio,Fast Food,45-54,The app experience was seamless and the food was delicious.,4,2023-03-09,Positive,0.5719
+426,3734,Spice Garden,Indian,45-54,Average food at best. The price doesn't justify the quality.,2,2025-07-11,Mixed Positive,0.6369
+427,1483,Sushi Zen,Japanese,55+,The dish looked nothing like the pictures. Misleading descriptions.,1,2024-02-28,Negative,-0.5873
+428,4870,Burger Bliss,Fast Food,35-44,Outstanding service and taste. My new go-to place.,4,2024-03-31,Positive,0.6124
+429,2373,The Taco Spot,Mexican,25-34,"Fantastic food, prompt delivery, very happy with this order.",5,2024-08-09,Positive,0.8221
+430,2081,Green Bowl,Healthy,18-24,Amazing taste and great packaging. Five stars!,4,2025-03-28,Positive,0.8478
+431,4793,Green Bowl,Healthy,35-44,The app experience was seamless and the food was delicious.,4,2023-12-13,Positive,0.5719
+432,3584,Noodle House,Asian,18-24,Excellent quality! The restaurant really delivered on their promise.,5,2025-08-14,Positive,0.7424
+433,1228,Dessert Den,Desserts,25-34,Outstanding service and taste. My new go-to place.,5,2024-09-01,Positive,0.6124
+434,2277,Biryani Box,Indian,45-54,Loved the freshness of ingredients. Great value for money.,4,2025-02-17,Positive,0.886
+435,3711,Spice Garden,Indian,18-24,Outstanding service and taste. My new go-to place.,5,2025-01-21,Positive,0.6124
+436,1812,Wok & Roll,Chinese,35-44,Absolutely loved it! Food arrived hot and fresh.,5,2023-03-09,Positive,0.7773
+437,2352,Pizza Palace,Italian,55+,The food was alright but items were missing from my order.,3,2024-10-20,Neutral,-0.3182
+438,4084,Noodle House,Asian,25-34,"Fantastic food, prompt delivery, very happy with this order.",4,2024-07-03,Positive,0.8221
+439,4573,The Taco Spot,Mexican,45-54,Perfectly seasoned and arrived on time. Highly recommend.,5,2023-03-06,Positive,0.7902
+440,1720,Noodle House,Asian,35-44,Edible but nothing special. I expected more based on ratings.,3,2025-04-07,Neutral,-0.438
+441,4335,Kebab King,Middle Eastern,55+,Best biryani in the city. Will definitely order again.,4,2024-11-20,Positive,0.7845
+442,1731,Spice Garden,Indian,25-34,Super fast delivery and the portions were generous.,5,2023-06-08,Positive,0.802
+443,1535,Noodle House,Asian,55+,Super fast delivery and the portions were generous.,4,2023-10-18,Positive,0.802
+444,2353,The Taco Spot,Mexican,25-34,Best biryani in the city. Will definitely order again.,5,2025-09-06,Positive,0.7845
+445,1662,Noodle House,Asian,18-24,Excellent quality! The restaurant really delivered on their promise.,5,2024-06-13,Positive,0.7424
+446,2785,The Taco Spot,Mexican,55+,The dish looked nothing like the pictures. Misleading descriptions.,1,2025-10-20,Negative,-0.5873
+447,3104,Dessert Den,Desserts,55+,The app experience was seamless and the food was delicious.,4,2024-02-03,Positive,0.5719
+448,4412,Kebab King,Middle Eastern,55+,Best biryani in the city. Will definitely order again.,5,2024-01-09,Positive,0.7845
+449,3220,Noodle House,Asian,45-54,Loved the freshness of ingredients. Great value for money.,4,2025-09-12,Positive,0.886
+450,1103,Dessert Den,Desserts,35-44,Amazing taste and great packaging. Five stars!,4,2023-10-21,Positive,0.8478
+451,3699,Kebab King,Middle Eastern,35-44,Amazing taste and great packaging. Five stars!,5,2024-07-29,Positive,0.8478
+452,1961,Kebab King,Middle Eastern,18-24,Reasonable taste but not consistent with my last order.,3,2025-07-15,Neutral,0.0
+453,4295,Spice Garden,Indian,35-44,Best biryani in the city. Will definitely order again.,4,2025-07-09,Positive,0.7845
+454,3584,Pizza Palace,Italian,45-54,Portion size was way smaller than what was shown online.,1,2025-04-14,Negative,0.0
+455,2065,Sandwich Studio,Fast Food,55+,Reasonable taste but not consistent with my last order.,4,2025-05-03,Mixed Negative,0.0
+456,4849,Sandwich Studio,Fast Food,25-34,Edible but nothing special. I expected more based on ratings.,3,2025-11-12,Neutral,-0.438
+457,1712,Sushi Zen,Japanese,25-34,Food tasted okay but the delivery was really slow today.,4,2025-11-20,Positive,0.1154
+458,3583,Spice Garden,Indian,55+,Not what I expected at all. Waste of money.,1,2025-05-02,Negative,-0.4215
+459,3456,Spice Garden,Indian,55+,Perfectly seasoned and arrived on time. Highly recommend.,4,2023-05-08,Positive,0.7902
+460,3962,Wok & Roll,Chinese,18-24,Good taste but the packaging was damaged when it arrived.,4,2023-10-28,Mixed Negative,-0.4404
+461,2982,Wok & Roll,Chinese,35-44,Super fast delivery and the portions were generous.,4,2024-06-14,Positive,0.802
+462,1735,Pizza Palace,Italian,45-54,Super fast delivery and the portions were generous.,5,2023-10-30,Positive,0.802
+463,2311,Spice Garden,Indian,35-44,Portion size was way smaller than what was shown online.,1,2023-07-17,Negative,0.0
+464,3321,Noodle House,Asian,55+,Portion size was way smaller than what was shown online.,1,2025-06-25,Negative,0.0
+465,4337,Wok & Roll,Chinese,35-44,Loved the freshness of ingredients. Great value for money.,5,2023-05-21,Positive,0.886
+466,4412,Noodle House,Asian,18-24,Super fast delivery and the portions were generous.,5,2024-10-27,Positive,0.802
+467,4331,Spice Garden,Indian,25-34,Loved the freshness of ingredients. Great value for money.,5,2024-11-29,Positive,0.886
+468,2618,Kebab King,Middle Eastern,35-44,Food quality has deteriorated. Portion sizes have shrunk considerably.,2,2025-09-07,Negative,0.0
+469,3696,Spice Garden,Indian,18-24,Amazing taste and great packaging. Five stars!,4,2023-11-14,Positive,0.8478
+470,4986,Sushi Zen,Japanese,55+,Best biryani in the city. Will definitely order again.,5,2025-01-17,Positive,0.7845
+471,4709,Burger Bliss,Fast Food,45-54,Too expensive for the quality. Will not order again.,2,2025-02-13,Negative,0.0
+472,3539,Kebab King,Middle Eastern,45-54,Decent flavour but expected more for the price I paid.,4,2023-06-04,Mixed Negative,0.0
+473,2662,Dessert Den,Desserts,45-54,Too expensive for the quality. Will not order again.,2,2024-01-12,Negative,0.0
+474,3811,Pizza Palace,Italian,25-34,The app experience was seamless and the food was delicious.,5,2024-08-15,Positive,0.5719
+475,1807,Sushi Zen,Japanese,45-54,Edible but nothing special. I expected more based on ratings.,4,2024-05-30,Mixed Negative,-0.438
+476,2760,Pizza Palace,Italian,35-44,Loved the freshness of ingredients. Great value for money.,4,2025-10-15,Positive,0.886
+477,1605,Kebab King,Middle Eastern,45-54,Average food at best. The price doesn't justify the quality.,2,2023-07-22,Mixed Positive,0.6369
+478,1785,Pizza Palace,Italian,35-44,Best biryani in the city. Will definitely order again.,5,2023-07-09,Positive,0.7845
+479,2817,Biryani Box,Indian,55+,Amazing taste and great packaging. Five stars!,5,2025-07-18,Positive,0.8478
+480,3213,The Taco Spot,Mexican,18-24,Super fast delivery and the portions were generous.,5,2024-10-31,Positive,0.802
+481,2941,Burger Bliss,Fast Food,55+,Good taste but the packaging was damaged when it arrived.,3,2024-09-03,Neutral,-0.4404
+482,4953,The Taco Spot,Mexican,25-34,Decent flavour but expected more for the price I paid.,3,2025-05-23,Neutral,0.0
+483,1922,Sandwich Studio,Fast Food,25-34,Average food at best. The price doesn't justify the quality.,2,2025-06-19,Mixed Positive,0.6369
+484,4661,Spice Garden,Indian,55+,Edible but nothing special. I expected more based on ratings.,3,2024-04-16,Neutral,-0.438
+485,4570,Sushi Zen,Japanese,35-44,Best biryani in the city. Will definitely order again.,5,2024-03-08,Positive,0.7845
+486,2239,Sushi Zen,Japanese,55+,The delivery took over an hour and food was cold on arrival.,2,2025-04-20,Negative,0.0
+487,1133,Green Bowl,Healthy,55+,Average food at best. The price doesn't justify the quality.,1,2023-09-30,Mixed Positive,0.6369
+488,4164,Dessert Den,Desserts,55+,Paid premium price but got average quality food.,2,2023-03-27,Negative,0.0
+489,1485,Pizza Palace,Italian,55+,The menu description didn't match what I received at all.,2,2025-05-05,Negative,0.0
+490,2749,Dessert Den,Desserts,18-24,Food quality has deteriorated. Portion sizes have shrunk considerably.,1,2025-01-26,Negative,0.0
+491,2319,Wok & Roll,Chinese,55+,Best biryani in the city. Will definitely order again.,5,2025-05-06,Positive,0.7845
+492,1454,The Taco Spot,Mexican,18-24,Perfectly seasoned and arrived on time. Highly recommend.,5,2025-04-28,Positive,0.7902
+493,1411,Kebab King,Middle Eastern,35-44,Expected much better quality based on the description. Not worth it.,2,2023-01-23,Mixed Positive,0.3036
+494,2982,The Taco Spot,Mexican,35-44,"Fantastic food, prompt delivery, very happy with this order.",4,2024-04-30,Positive,0.8221
+495,2981,Noodle House,Asian,45-54,"Fantastic food, prompt delivery, very happy with this order.",5,2025-02-06,Positive,0.8221
+496,4507,Sushi Zen,Japanese,18-24,"Fantastic food, prompt delivery, very happy with this order.",5,2025-03-05,Positive,0.8221
+497,2828,Dessert Den,Desserts,45-54,Outstanding service and taste. My new go-to place.,5,2023-04-18,Positive,0.6124
+498,1266,Wok & Roll,Chinese,18-24,Super fast delivery and the portions were generous.,4,2023-08-05,Positive,0.802
+499,2284,Biryani Box,Indian,45-54,The dish looked nothing like the pictures. Misleading descriptions.,2,2025-02-27,Negative,-0.5873
+500,4639,Sandwich Studio,Fast Food,35-44,The app experience was seamless and the food was delicious.,4,2023-08-28,Positive,0.5719
+501,4592,Dessert Den,Desserts,25-34,Decent flavour but expected more for the price I paid.,3,2024-11-16,Neutral,0.0
+502,1459,The Taco Spot,Mexican,18-24,Best biryani in the city. Will definitely order again.,5,2024-04-24,Positive,0.7845
+503,1514,Green Bowl,Healthy,35-44,Outstanding service and taste. My new go-to place.,5,2025-09-03,Positive,0.6124
+504,3383,The Taco Spot,Mexican,35-44,Loved the freshness of ingredients. Great value for money.,4,2024-06-12,Positive,0.886
+505,2606,Pizza Palace,Italian,35-44,Food was completely different from the photos. Very disappointing.,2,2023-04-26,Negative,-0.5413
+506,3077,Sushi Zen,Japanese,55+,Excellent quality! The restaurant really delivered on their promise.,4,2024-01-17,Positive,0.7424
+507,2991,Sushi Zen,Japanese,18-24,The delivery took over an hour and food was cold on arrival.,2,2024-09-24,Negative,0.0
+508,4569,Sushi Zen,Japanese,35-44,Excellent quality! The restaurant really delivered on their promise.,4,2025-08-12,Positive,0.7424
+509,3881,Noodle House,Asian,25-34,Perfectly seasoned and arrived on time. Highly recommend.,5,2023-10-31,Positive,0.7902
+510,1928,Pizza Palace,Italian,35-44,Edible but nothing special. I expected more based on ratings.,4,2025-04-13,Mixed Negative,-0.438
+511,1397,Sushi Zen,Japanese,45-54,Perfectly seasoned and arrived on time. Highly recommend.,5,2023-08-26,Positive,0.7902
+512,3445,Noodle House,Asian,35-44,Food quality has deteriorated. Portion sizes have shrunk considerably.,2,2024-12-11,Negative,0.0
+513,2740,Sushi Zen,Japanese,55+,Excellent quality! The restaurant really delivered on their promise.,4,2025-12-03,Positive,0.7424
+514,3204,Dessert Den,Desserts,35-44,Super fast delivery and the portions were generous.,5,2023-05-06,Positive,0.802
+515,3132,Dessert Den,Desserts,55+,Edible but nothing special. I expected more based on ratings.,3,2024-07-20,Neutral,-0.438
+516,4737,Spice Garden,Indian,45-54,Outstanding service and taste. My new go-to place.,5,2024-10-01,Positive,0.6124
+517,2033,Dessert Den,Desserts,18-24,Best biryani in the city. Will definitely order again.,5,2023-03-09,Positive,0.7845
+518,2275,Dessert Den,Desserts,45-54,Loved the freshness of ingredients. Great value for money.,4,2025-01-08,Positive,0.886
+519,1650,Kebab King,Middle Eastern,35-44,Absolutely loved it! Food arrived hot and fresh.,5,2025-09-20,Positive,0.7773
+520,2508,Biryani Box,Indian,45-54,Food was completely different from the photos. Very disappointing.,1,2025-08-03,Negative,-0.5413
+521,4951,Noodle House,Asian,45-54,Portion size was way smaller than what was shown online.,1,2025-06-23,Negative,0.0
+522,3387,Dessert Den,Desserts,55+,Best biryani in the city. Will definitely order again.,4,2024-12-25,Positive,0.7845
+523,1694,Spice Garden,Indian,55+,Food was completely different from the photos. Very disappointing.,2,2024-04-12,Negative,-0.5413
+524,1484,Wok & Roll,Chinese,45-54,Absolutely loved it! Food arrived hot and fresh.,5,2023-05-09,Positive,0.7773
+525,1569,Kebab King,Middle Eastern,18-24,Outstanding service and taste. My new go-to place.,4,2023-10-21,Positive,0.6124
+526,1017,The Taco Spot,Mexican,18-24,Portion size was way smaller than what was shown online.,1,2024-12-29,Negative,0.0
+527,2807,Burger Bliss,Fast Food,18-24,Expected much better quality based on the description. Not worth it.,2,2025-07-01,Mixed Positive,0.3036
+528,2318,Pizza Palace,Italian,55+,Excellent quality! The restaurant really delivered on their promise.,5,2025-09-13,Positive,0.7424
+529,3511,Green Bowl,Healthy,25-34,Food tasted okay but the delivery was really slow today.,4,2025-10-09,Positive,0.1154
+530,2543,The Taco Spot,Mexican,45-54,Decent flavour but expected more for the price I paid.,4,2024-08-02,Mixed Negative,0.0
+531,1863,Wok & Roll,Chinese,25-34,Portion size was way smaller than what was shown online.,1,2024-05-18,Negative,0.0
+532,2403,Biryani Box,Indian,55+,The app experience was seamless and the food was delicious.,5,2023-03-28,Positive,0.5719
+533,2206,Sushi Zen,Japanese,35-44,Absolutely loved it! Food arrived hot and fresh.,4,2023-03-26,Positive,0.7773
+534,3709,Spice Garden,Indian,45-54,Too expensive for the quality. Will not order again.,2,2024-06-22,Negative,0.0
+535,4581,Dessert Den,Desserts,18-24,Outstanding service and taste. My new go-to place.,4,2023-09-01,Positive,0.6124
+536,1835,Kebab King,Middle Eastern,45-54,Edible but nothing special. I expected more based on ratings.,3,2024-04-23,Neutral,-0.438
+537,1454,Sandwich Studio,Fast Food,18-24,Average food at best. The price doesn't justify the quality.,2,2023-11-08,Mixed Positive,0.6369
+538,4623,Spice Garden,Indian,55+,Loved the freshness of ingredients. Great value for money.,4,2024-01-21,Positive,0.886
+539,2889,Dessert Den,Desserts,25-34,Expected much better quality based on the description. Not worth it.,2,2025-12-03,Mixed Positive,0.3036
+540,1631,Spice Garden,Indian,18-24,Food tasted okay but the delivery was really slow today.,3,2024-04-27,Mixed Positive,0.1154
+541,4726,Green Bowl,Healthy,55+,Loved the freshness of ingredients. Great value for money.,5,2023-10-15,Positive,0.886
+542,4204,Biryani Box,Indian,35-44,Excellent quality! The restaurant really delivered on their promise.,4,2024-09-26,Positive,0.7424
+543,2428,Wok & Roll,Chinese,18-24,Not what I expected at all. Waste of money.,1,2025-07-13,Negative,-0.4215
+544,1665,Sandwich Studio,Fast Food,25-34,Amazing taste and great packaging. Five stars!,5,2023-02-04,Positive,0.8478
+545,1235,Biryani Box,Indian,25-34,The app experience was seamless and the food was delicious.,4,2025-08-30,Positive,0.5719
+546,1041,Biryani Box,Indian,35-44,Decent flavour but expected more for the price I paid.,4,2023-02-18,Mixed Negative,0.0
+547,1567,Biryani Box,Indian,25-34,Decent flavour but expected more for the price I paid.,4,2025-02-09,Mixed Negative,0.0
+548,1100,Dessert Den,Desserts,25-34,Good taste but the packaging was damaged when it arrived.,3,2025-09-11,Neutral,-0.4404
+549,2821,Sushi Zen,Japanese,25-34,Perfectly seasoned and arrived on time. Highly recommend.,4,2024-10-17,Positive,0.7902
+550,3835,Sushi Zen,Japanese,35-44,Absolutely loved it! Food arrived hot and fresh.,4,2025-03-08,Positive,0.7773
+551,1964,Noodle House,Asian,55+,Edible but nothing special. I expected more based on ratings.,3,2025-01-11,Neutral,-0.438
+552,1111,Green Bowl,Healthy,35-44,Edible but nothing special. I expected more based on ratings.,3,2023-08-18,Neutral,-0.438
+553,3255,Biryani Box,Indian,35-44,Decent flavour but expected more for the price I paid.,4,2025-10-03,Mixed Negative,0.0
+554,2500,Dessert Den,Desserts,25-34,The app experience was seamless and the food was delicious.,4,2025-08-12,Positive,0.5719
+555,3959,Burger Bliss,Fast Food,25-34,Good taste but the packaging was damaged when it arrived.,3,2025-07-23,Neutral,-0.4404
+556,4184,The Taco Spot,Mexican,55+,Good taste but the packaging was damaged when it arrived.,4,2025-12-20,Mixed Negative,-0.4404
+557,1025,Sushi Zen,Japanese,55+,Amazing taste and great packaging. Five stars!,4,2023-08-05,Positive,0.8478
+558,3081,Sandwich Studio,Fast Food,18-24,"Fantastic food, prompt delivery, very happy with this order.",4,2023-04-23,Positive,0.8221
+559,4348,Pizza Palace,Italian,55+,Outstanding service and taste. My new go-to place.,5,2024-10-31,Positive,0.6124
+560,1228,The Taco Spot,Mexican,18-24,Amazing taste and great packaging. Five stars!,5,2025-10-08,Positive,0.8478
+561,1851,Dessert Den,Desserts,45-54,Food quality has deteriorated. Portion sizes have shrunk considerably.,1,2024-01-06,Negative,0.0
+562,2789,Pizza Palace,Italian,35-44,Loved the freshness of ingredients. Great value for money.,5,2023-12-23,Positive,0.886
+563,1404,Spice Garden,Indian,25-34,Loved the freshness of ingredients. Great value for money.,4,2024-03-14,Positive,0.886
+564,3617,Wok & Roll,Chinese,35-44,Excellent quality! The restaurant really delivered on their promise.,4,2025-01-22,Positive,0.7424
+565,3449,Noodle House,Asian,35-44,Best biryani in the city. Will definitely order again.,4,2024-10-29,Positive,0.7845
+566,4583,Dessert Den,Desserts,18-24,Outstanding service and taste. My new go-to place.,5,2024-09-03,Positive,0.6124
+567,4465,Kebab King,Middle Eastern,35-44,Delivery was extremely late and customer support was unhelpful.,2,2025-07-14,Mixed Positive,0.4019
+568,4152,Green Bowl,Healthy,25-34,Loved the freshness of ingredients. Great value for money.,5,2025-05-27,Positive,0.886
+569,4680,Wok & Roll,Chinese,45-54,Outstanding service and taste. My new go-to place.,5,2025-10-14,Positive,0.6124
+570,4528,Kebab King,Middle Eastern,18-24,Perfectly seasoned and arrived on time. Highly recommend.,5,2023-04-18,Positive,0.7902
+571,4782,Noodle House,Asian,45-54,Outstanding service and taste. My new go-to place.,5,2024-11-21,Positive,0.6124
+572,3524,Spice Garden,Indian,18-24,Absolutely loved it! Food arrived hot and fresh.,5,2024-11-09,Positive,0.7773
+573,2739,Noodle House,Asian,55+,The app experience was seamless and the food was delicious.,4,2025-10-20,Positive,0.5719
+574,4216,Dessert Den,Desserts,35-44,Perfectly seasoned and arrived on time. Highly recommend.,4,2025-03-24,Positive,0.7902
+575,1902,Noodle House,Asian,18-24,Edible but nothing special. I expected more based on ratings.,4,2024-01-11,Mixed Negative,-0.438
+576,2710,Green Bowl,Healthy,35-44,The app experience was seamless and the food was delicious.,4,2025-08-09,Positive,0.5719
+577,1113,The Taco Spot,Mexican,18-24,Food quality has deteriorated. Portion sizes have shrunk considerably.,1,2023-11-20,Negative,0.0
+578,3298,Pizza Palace,Italian,35-44,Super fast delivery and the portions were generous.,4,2024-07-30,Positive,0.802
+579,2548,Wok & Roll,Chinese,45-54,The delivery took over an hour and food was cold on arrival.,2,2023-07-16,Negative,0.0
+580,3580,Wok & Roll,Chinese,55+,Outstanding service and taste. My new go-to place.,5,2023-07-19,Positive,0.6124
+581,4087,Pizza Palace,Italian,55+,Paid premium price but got average quality food.,2,2024-05-07,Negative,0.0
+582,3048,Sandwich Studio,Fast Food,55+,Amazing taste and great packaging. Five stars!,5,2024-08-23,Positive,0.8478
+583,2774,Dessert Den,Desserts,55+,Reasonable taste but not consistent with my last order.,3,2024-04-01,Neutral,0.0
+584,3253,The Taco Spot,Mexican,55+,Good taste but the packaging was damaged when it arrived.,3,2024-10-20,Neutral,-0.4404
+585,1269,Spice Garden,Indian,25-34,Not what I expected at all. Waste of money.,1,2025-10-13,Negative,-0.4215
+586,4138,Biryani Box,Indian,35-44,The food was alright but items were missing from my order.,3,2023-06-12,Neutral,-0.3182
+587,4484,Wok & Roll,Chinese,55+,Amazing taste and great packaging. Five stars!,5,2023-07-17,Positive,0.8478
+588,3478,Burger Bliss,Fast Food,35-44,Decent flavour but expected more for the price I paid.,4,2023-07-28,Mixed Negative,0.0
+589,1114,Dessert Den,Desserts,45-54,Paid premium price but got average quality food.,1,2025-01-11,Negative,0.0
+590,2072,Dessert Den,Desserts,45-54,Perfectly seasoned and arrived on time. Highly recommend.,4,2024-08-18,Positive,0.7902
+591,1067,The Taco Spot,Mexican,55+,Good taste but the packaging was damaged when it arrived.,3,2023-11-30,Neutral,-0.4404
+592,3233,Burger Bliss,Fast Food,55+,Expected much better quality based on the description. Not worth it.,1,2025-04-13,Mixed Positive,0.3036
+593,1712,The Taco Spot,Mexican,35-44,"Fantastic food, prompt delivery, very happy with this order.",5,2023-03-13,Positive,0.8221
+594,3483,Sandwich Studio,Fast Food,35-44,Excellent quality! The restaurant really delivered on their promise.,4,2024-02-24,Positive,0.7424
+595,4424,Kebab King,Middle Eastern,35-44,Delivery was extremely late and customer support was unhelpful.,1,2025-02-15,Mixed Positive,0.4019
+596,1379,Biryani Box,Indian,18-24,Food quality has deteriorated. Portion sizes have shrunk considerably.,2,2025-05-17,Negative,0.0
+597,1703,Dessert Den,Desserts,35-44,Excellent quality! The restaurant really delivered on their promise.,4,2024-06-21,Positive,0.7424
+598,4180,Green Bowl,Healthy,25-34,Outstanding service and taste. My new go-to place.,5,2025-01-16,Positive,0.6124
+599,3388,Green Bowl,Healthy,25-34,Absolutely loved it! Food arrived hot and fresh.,5,2023-09-27,Positive,0.7773
+600,2591,Pizza Palace,Italian,45-54,Best biryani in the city. Will definitely order again.,5,2024-05-30,Positive,0.7845
+601,3037,Dessert Den,Desserts,18-24,Absolutely loved it! Food arrived hot and fresh.,4,2023-02-09,Positive,0.7773
+602,3695,Burger Bliss,Fast Food,25-34,Decent flavour but expected more for the price I paid.,3,2024-06-14,Neutral,0.0
+603,2369,The Taco Spot,Mexican,55+,The food was alright but items were missing from my order.,3,2025-08-19,Neutral,-0.3182
+604,4798,Sushi Zen,Japanese,35-44,Amazing taste and great packaging. Five stars!,5,2025-05-16,Positive,0.8478
+605,3425,Sushi Zen,Japanese,25-34,Outstanding service and taste. My new go-to place.,5,2024-05-12,Positive,0.6124
+606,4566,Sandwich Studio,Fast Food,55+,Edible but nothing special. I expected more based on ratings.,4,2025-11-22,Mixed Negative,-0.438
+607,4261,Spice Garden,Indian,18-24,Amazing taste and great packaging. Five stars!,4,2024-10-29,Positive,0.8478
+608,1963,Biryani Box,Indian,25-34,Best biryani in the city. Will definitely order again.,5,2023-06-16,Positive,0.7845
+609,1592,Biryani Box,Indian,45-54,"Fantastic food, prompt delivery, very happy with this order.",4,2025-09-20,Positive,0.8221
+610,4110,Dessert Den,Desserts,45-54,Perfectly seasoned and arrived on time. Highly recommend.,5,2023-03-25,Positive,0.7902
+611,4016,Green Bowl,Healthy,18-24,Super fast delivery and the portions were generous.,4,2025-11-05,Positive,0.802
+612,3126,Pizza Palace,Italian,25-34,Paid premium price but got average quality food.,2,2024-05-04,Negative,0.0
+613,2701,The Taco Spot,Mexican,18-24,Perfectly seasoned and arrived on time. Highly recommend.,4,2024-12-24,Positive,0.7902
+614,4982,Kebab King,Middle Eastern,18-24,Food was completely different from the photos. Very disappointing.,2,2024-11-28,Negative,-0.5413
+615,1672,Dessert Den,Desserts,55+,Super fast delivery and the portions were generous.,5,2023-07-19,Positive,0.802
+616,4489,Kebab King,Middle Eastern,18-24,Reasonable taste but not consistent with my last order.,3,2023-07-15,Neutral,0.0
+617,2054,Sushi Zen,Japanese,45-54,The app experience was seamless and the food was delicious.,4,2023-05-02,Positive,0.5719
+618,3039,The Taco Spot,Mexican,45-54,Excellent quality! The restaurant really delivered on their promise.,4,2024-05-18,Positive,0.7424
+619,4113,The Taco Spot,Mexican,55+,Loved the freshness of ingredients. Great value for money.,4,2023-06-17,Positive,0.886
+620,3524,Biryani Box,Indian,35-44,Not what I expected at all. Waste of money.,2,2025-01-23,Negative,-0.4215
+621,4903,Wok & Roll,Chinese,45-54,Best biryani in the city. Will definitely order again.,5,2023-04-20,Positive,0.7845
+622,4372,Noodle House,Asian,25-34,Super fast delivery and the portions were generous.,4,2023-01-21,Positive,0.802
+623,2592,Kebab King,Middle Eastern,45-54,Excellent quality! The restaurant really delivered on their promise.,4,2023-09-19,Positive,0.7424
+624,3592,Spice Garden,Indian,25-34,The menu description didn't match what I received at all.,1,2023-08-03,Negative,0.0
+625,3219,Sushi Zen,Japanese,35-44,Outstanding service and taste. My new go-to place.,5,2024-10-30,Positive,0.6124
+626,4448,Burger Bliss,Fast Food,55+,Outstanding service and taste. My new go-to place.,4,2024-08-07,Positive,0.6124
+627,2112,Green Bowl,Healthy,55+,Paid premium price but got average quality food.,2,2024-07-23,Negative,0.0
+628,2909,Sandwich Studio,Fast Food,55+,Excellent quality! The restaurant really delivered on their promise.,5,2023-04-23,Positive,0.7424
+629,3780,Wok & Roll,Chinese,45-54,The app experience was seamless and the food was delicious.,4,2025-01-08,Positive,0.5719
+630,4855,Noodle House,Asian,25-34,Outstanding service and taste. My new go-to place.,4,2025-02-25,Positive,0.6124
+631,2249,The Taco Spot,Mexican,18-24,Paid premium price but got average quality food.,2,2025-01-13,Negative,0.0
+632,1655,Kebab King,Middle Eastern,35-44,The app experience was seamless and the food was delicious.,5,2025-11-13,Positive,0.5719
+633,2552,Green Bowl,Healthy,55+,The food was alright but items were missing from my order.,4,2023-02-05,Mixed Negative,-0.3182
+634,1975,Green Bowl,Healthy,55+,Absolutely loved it! Food arrived hot and fresh.,5,2025-09-01,Positive,0.7773
+635,1916,Green Bowl,Healthy,35-44,Amazing taste and great packaging. Five stars!,4,2025-10-19,Positive,0.8478
+636,2997,The Taco Spot,Mexican,35-44,Outstanding service and taste. My new go-to place.,4,2023-09-29,Positive,0.6124
+637,4423,Sandwich Studio,Fast Food,45-54,Decent flavour but expected more for the price I paid.,4,2024-06-11,Mixed Negative,0.0
+638,4489,Spice Garden,Indian,25-34,Food was completely different from the photos. Very disappointing.,1,2024-03-07,Negative,-0.5413
+639,1739,Wok & Roll,Chinese,18-24,"Fantastic food, prompt delivery, very happy with this order.",4,2025-07-21,Positive,0.8221
+640,2415,Pizza Palace,Italian,18-24,Best biryani in the city. Will definitely order again.,5,2025-09-04,Positive,0.7845
+641,1961,Burger Bliss,Fast Food,18-24,Portion size was way smaller than what was shown online.,1,2025-09-29,Negative,0.0
+642,1397,Kebab King,Middle Eastern,25-34,Excellent quality! The restaurant really delivered on their promise.,4,2025-12-23,Positive,0.7424
+643,2459,The Taco Spot,Mexican,55+,"Fantastic food, prompt delivery, very happy with this order.",5,2024-01-03,Positive,0.8221
+644,4277,Noodle House,Asian,25-34,Best biryani in the city. Will definitely order again.,5,2025-01-26,Positive,0.7845
+645,3161,Spice Garden,Indian,18-24,Excellent quality! The restaurant really delivered on their promise.,4,2023-07-24,Positive,0.7424
+646,3035,Dessert Den,Desserts,55+,Perfectly seasoned and arrived on time. Highly recommend.,4,2024-04-26,Positive,0.7902
+647,2045,Wok & Roll,Chinese,25-34,Food was completely different from the photos. Very disappointing.,2,2024-10-15,Negative,-0.5413
+648,2162,The Taco Spot,Mexican,25-34,Portion size was way smaller than what was shown online.,1,2025-07-18,Negative,0.0
+649,3561,Sandwich Studio,Fast Food,18-24,Delivery was extremely late and customer support was unhelpful.,1,2023-04-14,Mixed Positive,0.4019
+650,4175,Dessert Den,Desserts,25-34,Super fast delivery and the portions were generous.,5,2023-03-07,Positive,0.802
+651,1921,Burger Bliss,Fast Food,55+,Edible but nothing special. I expected more based on ratings.,4,2024-01-30,Mixed Negative,-0.438
+652,3693,Sushi Zen,Japanese,25-34,Amazing taste and great packaging. Five stars!,4,2025-10-16,Positive,0.8478
+653,4436,Pizza Palace,Italian,35-44,Perfectly seasoned and arrived on time. Highly recommend.,4,2023-02-28,Positive,0.7902
+654,2498,Kebab King,Middle Eastern,18-24,Expected much better quality based on the description. Not worth it.,1,2025-06-03,Mixed Positive,0.3036
+655,3330,Dessert Den,Desserts,18-24,The app experience was seamless and the food was delicious.,4,2024-01-02,Positive,0.5719
+656,1722,Kebab King,Middle Eastern,25-34,Paid premium price but got average quality food.,2,2025-06-21,Negative,0.0
+657,1587,Noodle House,Asian,55+,Best biryani in the city. Will definitely order again.,5,2024-03-07,Positive,0.7845
+658,3019,Spice Garden,Indian,18-24,Not what I expected at all. Waste of money.,2,2024-12-31,Negative,-0.4215
+659,4601,Spice Garden,Indian,45-54,Absolutely loved it! Food arrived hot and fresh.,4,2023-04-18,Positive,0.7773
+660,2911,The Taco Spot,Mexican,35-44,Absolutely loved it! Food arrived hot and fresh.,4,2023-05-02,Positive,0.7773
+661,2390,Spice Garden,Indian,25-34,Loved the freshness of ingredients. Great value for money.,4,2025-01-23,Positive,0.886
+662,2580,Spice Garden,Indian,18-24,Food was completely different from the photos. Very disappointing.,1,2024-12-15,Negative,-0.5413
+663,3247,Kebab King,Middle Eastern,35-44,"Fantastic food, prompt delivery, very happy with this order.",4,2025-07-12,Positive,0.8221
+664,4284,Biryani Box,Indian,18-24,Reasonable taste but not consistent with my last order.,4,2025-10-26,Mixed Negative,0.0
+665,1438,Spice Garden,Indian,45-54,Absolutely loved it! Food arrived hot and fresh.,4,2023-06-09,Positive,0.7773
+666,4981,Green Bowl,Healthy,25-34,Amazing taste and great packaging. Five stars!,5,2023-08-20,Positive,0.8478
+667,4047,Spice Garden,Indian,25-34,Perfectly seasoned and arrived on time. Highly recommend.,4,2023-06-27,Positive,0.7902
+668,1100,Burger Bliss,Fast Food,25-34,Amazing taste and great packaging. Five stars!,5,2025-02-24,Positive,0.8478
+669,1655,Kebab King,Middle Eastern,35-44,Super fast delivery and the portions were generous.,5,2023-11-09,Positive,0.802
+670,4906,Dessert Den,Desserts,25-34,Loved the freshness of ingredients. Great value for money.,5,2024-07-24,Positive,0.886
+671,3465,Kebab King,Middle Eastern,45-54,Best biryani in the city. Will definitely order again.,5,2025-01-28,Positive,0.7845
+672,2576,The Taco Spot,Mexican,55+,Food was completely different from the photos. Very disappointing.,1,2024-12-28,Negative,-0.5413
+673,1652,Sandwich Studio,Fast Food,35-44,Amazing taste and great packaging. Five stars!,5,2024-06-07,Positive,0.8478
+674,1685,Noodle House,Asian,45-54,Loved the freshness of ingredients. Great value for money.,4,2025-09-13,Positive,0.886
+675,2136,Noodle House,Asian,18-24,"Fantastic food, prompt delivery, very happy with this order.",4,2024-11-17,Positive,0.8221
+676,2474,Pizza Palace,Italian,25-34,Super fast delivery and the portions were generous.,4,2025-05-24,Positive,0.802
+677,3180,Wok & Roll,Chinese,25-34,Outstanding service and taste. My new go-to place.,5,2024-07-10,Positive,0.6124
+678,3845,Sushi Zen,Japanese,45-54,Loved the freshness of ingredients. Great value for money.,4,2024-08-17,Positive,0.886
+679,1444,Green Bowl,Healthy,55+,Amazing taste and great packaging. Five stars!,4,2023-09-09,Positive,0.8478
+680,1758,The Taco Spot,Mexican,45-54,Portion size was way smaller than what was shown online.,2,2023-07-16,Negative,0.0
+681,1019,Sandwich Studio,Fast Food,35-44,Super fast delivery and the portions were generous.,5,2023-02-16,Positive,0.802
+682,3882,Biryani Box,Indian,35-44,"Fantastic food, prompt delivery, very happy with this order.",4,2023-02-24,Positive,0.8221
+683,4655,Green Bowl,Healthy,55+,Perfectly seasoned and arrived on time. Highly recommend.,5,2025-10-26,Positive,0.7902
+684,3595,Biryani Box,Indian,25-34,Excellent quality! The restaurant really delivered on their promise.,5,2025-02-03,Positive,0.7424
+685,1544,Dessert Den,Desserts,45-54,"Fantastic food, prompt delivery, very happy with this order.",5,2024-08-21,Positive,0.8221
+686,1872,Pizza Palace,Italian,55+,Food tasted okay but the delivery was really slow today.,4,2023-12-10,Positive,0.1154
+687,4629,Kebab King,Middle Eastern,35-44,The app experience was seamless and the food was delicious.,5,2024-11-02,Positive,0.5719
+688,4794,Burger Bliss,Fast Food,45-54,Loved the freshness of ingredients. Great value for money.,5,2024-10-12,Positive,0.886
+689,3170,Sushi Zen,Japanese,18-24,Expected much better quality based on the description. Not worth it.,2,2025-04-07,Mixed Positive,0.3036
+690,2528,Kebab King,Middle Eastern,55+,Reasonable taste but not consistent with my last order.,4,2024-03-31,Mixed Negative,0.0
+691,1290,Biryani Box,Indian,25-34,Too expensive for the quality. Will not order again.,2,2023-11-13,Negative,0.0
+692,1083,Kebab King,Middle Eastern,35-44,"Fantastic food, prompt delivery, very happy with this order.",4,2023-10-28,Positive,0.8221
+693,1780,Sandwich Studio,Fast Food,55+,The menu description didn't match what I received at all.,2,2025-09-22,Negative,0.0
+694,1170,The Taco Spot,Mexican,45-54,Amazing taste and great packaging. Five stars!,4,2024-05-18,Positive,0.8478
+695,2181,Noodle House,Asian,18-24,Absolutely loved it! Food arrived hot and fresh.,4,2025-04-14,Positive,0.7773
+696,3908,Wok & Roll,Chinese,18-24,The food was alright but items were missing from my order.,3,2024-08-14,Neutral,-0.3182
+697,3173,Spice Garden,Indian,18-24,"Fantastic food, prompt delivery, very happy with this order.",5,2025-03-04,Positive,0.8221
+698,1163,Dessert Den,Desserts,25-34,Perfectly seasoned and arrived on time. Highly recommend.,5,2023-07-07,Positive,0.7902
+699,4889,Kebab King,Middle Eastern,18-24,Food was completely different from the photos. Very disappointing.,1,2023-02-27,Negative,-0.5413
+700,4414,Dessert Den,Desserts,45-54,The app experience was seamless and the food was delicious.,5,2023-04-27,Positive,0.5719
+701,1885,Green Bowl,Healthy,45-54,Amazing taste and great packaging. Five stars!,5,2023-08-05,Positive,0.8478
+702,3496,Noodle House,Asian,55+,Delivery was extremely late and customer support was unhelpful.,2,2024-09-25,Mixed Positive,0.4019
+703,3610,Noodle House,Asian,18-24,Absolutely loved it! Food arrived hot and fresh.,5,2025-06-25,Positive,0.7773
+704,1225,Kebab King,Middle Eastern,35-44,Outstanding service and taste. My new go-to place.,5,2024-03-17,Positive,0.6124
+705,2561,Pizza Palace,Italian,35-44,Edible but nothing special. I expected more based on ratings.,4,2023-05-27,Mixed Negative,-0.438
+706,4221,Green Bowl,Healthy,18-24,Absolutely loved it! Food arrived hot and fresh.,5,2025-07-18,Positive,0.7773
+707,1025,Burger Bliss,Fast Food,18-24,Absolutely loved it! Food arrived hot and fresh.,4,2023-10-15,Positive,0.7773
+708,4579,Pizza Palace,Italian,18-24,Loved the freshness of ingredients. Great value for money.,4,2023-03-27,Positive,0.886
+709,4779,The Taco Spot,Mexican,18-24,Food was completely different from the photos. Very disappointing.,1,2023-06-06,Negative,-0.5413
+710,4234,Green Bowl,Healthy,18-24,Reasonable taste but not consistent with my last order.,3,2023-08-18,Neutral,0.0
+711,4453,Burger Bliss,Fast Food,45-54,Too expensive for the quality. Will not order again.,2,2023-08-14,Negative,0.0
+712,1939,Wok & Roll,Chinese,55+,Best biryani in the city. Will definitely order again.,5,2023-11-03,Positive,0.7845
+713,2053,Sandwich Studio,Fast Food,25-34,Outstanding service and taste. My new go-to place.,5,2024-11-05,Positive,0.6124
+714,1444,Green Bowl,Healthy,45-54,"Fantastic food, prompt delivery, very happy with this order.",4,2025-09-19,Positive,0.8221
+715,4222,Burger Bliss,Fast Food,25-34,Paid premium price but got average quality food.,2,2025-03-10,Negative,0.0
+716,4782,The Taco Spot,Mexican,35-44,Super fast delivery and the portions were generous.,5,2023-06-21,Positive,0.802
+717,2357,Green Bowl,Healthy,25-34,Paid premium price but got average quality food.,1,2024-12-08,Negative,0.0
+718,1580,Dessert Den,Desserts,35-44,Super fast delivery and the portions were generous.,5,2023-10-11,Positive,0.802
+719,1930,Noodle House,Asian,25-34,Excellent quality! The restaurant really delivered on their promise.,4,2025-08-06,Positive,0.7424
+720,4862,Biryani Box,Indian,35-44,"Fantastic food, prompt delivery, very happy with this order.",5,2024-02-02,Positive,0.8221
+721,3827,Pizza Palace,Italian,18-24,Loved the freshness of ingredients. Great value for money.,4,2023-09-24,Positive,0.886
+722,2841,Burger Bliss,Fast Food,25-34,Perfectly seasoned and arrived on time. Highly recommend.,5,2025-08-04,Positive,0.7902
+723,3090,Wok & Roll,Chinese,35-44,Super fast delivery and the portions were generous.,4,2023-01-23,Positive,0.802
+724,3507,Kebab King,Middle Eastern,25-34,Food tasted okay but the delivery was really slow today.,4,2023-03-06,Positive,0.1154
+725,4551,Sandwich Studio,Fast Food,55+,Too expensive for the quality. Will not order again.,2,2025-06-13,Negative,0.0
+726,4872,Pizza Palace,Italian,55+,Super fast delivery and the portions were generous.,5,2023-05-24,Positive,0.802
+727,2699,Biryani Box,Indian,18-24,"Fantastic food, prompt delivery, very happy with this order.",4,2024-11-02,Positive,0.8221
+728,4724,Wok & Roll,Chinese,35-44,Decent flavour but expected more for the price I paid.,4,2025-08-16,Mixed Negative,0.0
+729,2411,Kebab King,Middle Eastern,18-24,"Fantastic food, prompt delivery, very happy with this order.",4,2023-12-09,Positive,0.8221
+730,3134,Kebab King,Middle Eastern,55+,Good taste but the packaging was damaged when it arrived.,3,2025-08-08,Neutral,-0.4404
+731,4143,Sushi Zen,Japanese,25-34,The delivery took over an hour and food was cold on arrival.,2,2024-10-18,Negative,0.0
+732,4527,Wok & Roll,Chinese,55+,Good taste but the packaging was damaged when it arrived.,4,2024-08-16,Mixed Negative,-0.4404
+733,1774,Noodle House,Asian,35-44,The app experience was seamless and the food was delicious.,4,2023-03-03,Positive,0.5719
+734,1957,Sandwich Studio,Fast Food,18-24,Best biryani in the city. Will definitely order again.,5,2024-10-30,Positive,0.7845
+735,1880,Dessert Den,Desserts,35-44,Amazing taste and great packaging. Five stars!,4,2024-05-24,Positive,0.8478
+736,2587,Wok & Roll,Chinese,35-44,Good taste but the packaging was damaged when it arrived.,4,2023-11-28,Mixed Negative,-0.4404
+737,4155,Pizza Palace,Italian,55+,Loved the freshness of ingredients. Great value for money.,5,2025-01-24,Positive,0.886
+738,4986,Wok & Roll,Chinese,55+,The delivery took over an hour and food was cold on arrival.,1,2024-03-28,Negative,0.0
+739,1953,Sandwich Studio,Fast Food,55+,Best biryani in the city. Will definitely order again.,4,2025-08-13,Positive,0.7845
+740,4687,Biryani Box,Indian,45-54,Outstanding service and taste. My new go-to place.,4,2025-07-24,Positive,0.6124
+741,1471,Kebab King,Middle Eastern,18-24,The app experience was seamless and the food was delicious.,4,2024-12-30,Positive,0.5719
+742,1867,Sandwich Studio,Fast Food,55+,Loved the freshness of ingredients. Great value for money.,4,2024-05-13,Positive,0.886
+743,2467,Dessert Den,Desserts,35-44,Best biryani in the city. Will definitely order again.,4,2025-04-09,Positive,0.7845
+744,1827,The Taco Spot,Mexican,18-24,Best biryani in the city. Will definitely order again.,5,2025-07-07,Positive,0.7845
+745,1494,Biryani Box,Indian,35-44,"Fantastic food, prompt delivery, very happy with this order.",4,2025-01-29,Positive,0.8221
+746,1254,Spice Garden,Indian,18-24,Reasonable taste but not consistent with my last order.,3,2024-06-26,Neutral,0.0
+747,2999,Wok & Roll,Chinese,25-34,Super fast delivery and the portions were generous.,5,2023-01-29,Positive,0.802
+748,1598,Biryani Box,Indian,45-54,Outstanding service and taste. My new go-to place.,5,2025-04-25,Positive,0.6124
+749,2567,Biryani Box,Indian,25-34,Perfectly seasoned and arrived on time. Highly recommend.,4,2023-12-04,Positive,0.7902
+750,1359,Noodle House,Asian,45-54,Amazing taste and great packaging. Five stars!,4,2023-06-12,Positive,0.8478
+751,1321,Sandwich Studio,Fast Food,18-24,Amazing taste and great packaging. Five stars!,5,2024-06-29,Positive,0.8478
+752,3424,Pizza Palace,Italian,45-54,Decent flavour but expected more for the price I paid.,3,2025-02-09,Neutral,0.0
+753,4852,Biryani Box,Indian,35-44,Food tasted okay but the delivery was really slow today.,4,2024-02-18,Positive,0.1154
+754,3036,Sandwich Studio,Fast Food,55+,Expected much better quality based on the description. Not worth it.,2,2023-10-03,Mixed Positive,0.3036
+755,4572,Sandwich Studio,Fast Food,55+,Decent flavour but expected more for the price I paid.,4,2025-12-26,Mixed Negative,0.0
+756,3001,Wok & Roll,Chinese,45-54,Perfectly seasoned and arrived on time. Highly recommend.,5,2023-10-01,Positive,0.7902
+757,2366,Green Bowl,Healthy,55+,Super fast delivery and the portions were generous.,5,2025-07-27,Positive,0.802
+758,1766,Dessert Den,Desserts,55+,The dish looked nothing like the pictures. Misleading descriptions.,1,2024-08-12,Negative,-0.5873
+759,1620,The Taco Spot,Mexican,35-44,Food tasted okay but the delivery was really slow today.,4,2023-01-20,Positive,0.1154
+760,1485,Spice Garden,Indian,35-44,Reasonable taste but not consistent with my last order.,4,2025-08-27,Mixed Negative,0.0
+761,1855,Kebab King,Middle Eastern,55+,The app experience was seamless and the food was delicious.,5,2023-03-06,Positive,0.5719
+762,2574,Sandwich Studio,Fast Food,35-44,Outstanding service and taste. My new go-to place.,5,2025-06-01,Positive,0.6124
+763,3320,Dessert Den,Desserts,25-34,Portion size was way smaller than what was shown online.,1,2024-05-09,Negative,0.0
+764,4023,Sandwich Studio,Fast Food,18-24,Super fast delivery and the portions were generous.,5,2024-02-05,Positive,0.802
+765,2639,Dessert Den,Desserts,35-44,The delivery took over an hour and food was cold on arrival.,2,2025-07-19,Negative,0.0
+766,2275,Kebab King,Middle Eastern,25-34,Excellent quality! The restaurant really delivered on their promise.,4,2025-09-29,Positive,0.7424
+767,1256,Burger Bliss,Fast Food,18-24,Best biryani in the city. Will definitely order again.,4,2023-09-07,Positive,0.7845
+768,2684,Kebab King,Middle Eastern,25-34,Decent flavour but expected more for the price I paid.,3,2024-08-25,Neutral,0.0
+769,2756,Dessert Den,Desserts,25-34,Best biryani in the city. Will definitely order again.,5,2024-09-29,Positive,0.7845
+770,1286,Sushi Zen,Japanese,55+,Perfectly seasoned and arrived on time. Highly recommend.,5,2023-05-21,Positive,0.7902
+771,2427,Sushi Zen,Japanese,35-44,Not what I expected at all. Waste of money.,1,2025-11-17,Negative,-0.4215
+772,4209,Biryani Box,Indian,55+,Absolutely loved it! Food arrived hot and fresh.,5,2023-12-23,Positive,0.7773
+773,3502,The Taco Spot,Mexican,45-54,"Fantastic food, prompt delivery, very happy with this order.",4,2024-07-28,Positive,0.8221
+774,4142,Sushi Zen,Japanese,25-34,Too expensive for the quality. Will not order again.,1,2023-10-17,Negative,0.0
+775,3287,Green Bowl,Healthy,45-54,Edible but nothing special. I expected more based on ratings.,4,2025-08-24,Mixed Negative,-0.438
+776,3692,Kebab King,Middle Eastern,35-44,Amazing taste and great packaging. Five stars!,5,2023-10-08,Positive,0.8478
+777,4386,Burger Bliss,Fast Food,55+,Excellent quality! The restaurant really delivered on their promise.,4,2023-08-01,Positive,0.7424
+778,4955,Biryani Box,Indian,25-34,The dish looked nothing like the pictures. Misleading descriptions.,2,2025-03-21,Negative,-0.5873
+779,1322,Green Bowl,Healthy,35-44,The app experience was seamless and the food was delicious.,5,2024-04-29,Positive,0.5719
+780,2310,Sushi Zen,Japanese,18-24,Expected much better quality based on the description. Not worth it.,1,2024-10-12,Mixed Positive,0.3036
+781,3121,Wok & Roll,Chinese,18-24,Super fast delivery and the portions were generous.,4,2023-01-21,Positive,0.802
+782,1695,Sandwich Studio,Fast Food,25-34,The food was alright but items were missing from my order.,3,2025-01-26,Neutral,-0.3182
+783,3435,Sandwich Studio,Fast Food,18-24,Super fast delivery and the portions were generous.,4,2025-05-25,Positive,0.802
+784,4009,The Taco Spot,Mexican,45-54,Absolutely loved it! Food arrived hot and fresh.,5,2025-11-21,Positive,0.7773
+785,3791,Kebab King,Middle Eastern,18-24,Decent flavour but expected more for the price I paid.,4,2024-07-08,Mixed Negative,0.0
+786,4205,Wok & Roll,Chinese,25-34,"Fantastic food, prompt delivery, very happy with this order.",5,2025-07-12,Positive,0.8221
+787,3655,Sandwich Studio,Fast Food,45-54,The app experience was seamless and the food was delicious.,4,2025-05-10,Positive,0.5719
+788,1397,Sandwich Studio,Fast Food,35-44,The dish looked nothing like the pictures. Misleading descriptions.,1,2024-02-15,Negative,-0.5873
+789,1806,Pizza Palace,Italian,35-44,Amazing taste and great packaging. Five stars!,5,2025-07-24,Positive,0.8478
+790,2654,Sandwich Studio,Fast Food,35-44,Perfectly seasoned and arrived on time. Highly recommend.,5,2025-07-17,Positive,0.7902
+791,2869,Burger Bliss,Fast Food,25-34,The menu description didn't match what I received at all.,1,2025-02-20,Negative,0.0
+792,1078,Noodle House,Asian,45-54,Loved the freshness of ingredients. Great value for money.,5,2025-01-09,Positive,0.886
+793,3100,Sandwich Studio,Fast Food,25-34,Absolutely loved it! Food arrived hot and fresh.,5,2025-02-01,Positive,0.7773
+794,2110,The Taco Spot,Mexican,25-34,The app experience was seamless and the food was delicious.,5,2024-06-15,Positive,0.5719
+795,1800,Spice Garden,Indian,25-34,Food tasted okay but the delivery was really slow today.,4,2025-12-01,Positive,0.1154
+796,1205,Wok & Roll,Chinese,55+,The menu description didn't match what I received at all.,2,2023-05-18,Negative,0.0
+797,1432,Green Bowl,Healthy,25-34,Perfectly seasoned and arrived on time. Highly recommend.,5,2024-03-19,Positive,0.7902
+798,2952,Green Bowl,Healthy,55+,Amazing taste and great packaging. Five stars!,4,2023-07-14,Positive,0.8478
+799,4905,Green Bowl,Healthy,55+,Amazing taste and great packaging. Five stars!,4,2025-09-05,Positive,0.8478
+800,1398,Dessert Den,Desserts,25-34,Excellent quality! The restaurant really delivered on their promise.,4,2023-06-01,Positive,0.7424
+801,3094,Kebab King,Middle Eastern,35-44,Absolutely loved it! Food arrived hot and fresh.,4,2025-11-30,Positive,0.7773
+802,1516,Noodle House,Asian,45-54,Decent flavour but expected more for the price I paid.,3,2024-09-19,Neutral,0.0
+803,1688,Dessert Den,Desserts,18-24,Perfectly seasoned and arrived on time. Highly recommend.,4,2025-04-06,Positive,0.7902
+804,4883,Noodle House,Asian,35-44,Expected much better quality based on the description. Not worth it.,2,2023-06-09,Mixed Positive,0.3036
+805,3332,Sushi Zen,Japanese,18-24,Delivery was extremely late and customer support was unhelpful.,2,2024-05-05,Mixed Positive,0.4019
+806,3770,The Taco Spot,Mexican,25-34,Edible but nothing special. I expected more based on ratings.,4,2024-01-09,Mixed Negative,-0.438
+807,3700,The Taco Spot,Mexican,35-44,The food was alright but items were missing from my order.,4,2023-07-10,Mixed Negative,-0.3182
+808,1451,Green Bowl,Healthy,25-34,Loved the freshness of ingredients. Great value for money.,5,2023-08-13,Positive,0.886
+809,3190,Kebab King,Middle Eastern,25-34,Excellent quality! The restaurant really delivered on their promise.,5,2025-04-26,Positive,0.7424
+810,1497,Pizza Palace,Italian,55+,Amazing taste and great packaging. Five stars!,5,2024-11-14,Positive,0.8478
+811,3922,Burger Bliss,Fast Food,25-34,Loved the freshness of ingredients. Great value for money.,4,2025-05-01,Positive,0.886
+812,3644,Biryani Box,Indian,55+,"Fantastic food, prompt delivery, very happy with this order.",5,2025-05-26,Positive,0.8221
+813,1470,Sandwich Studio,Fast Food,35-44,The app experience was seamless and the food was delicious.,4,2025-09-27,Positive,0.5719
+814,1433,Sushi Zen,Japanese,55+,Food quality has deteriorated. Portion sizes have shrunk considerably.,1,2024-11-06,Negative,0.0
+815,2144,The Taco Spot,Mexican,55+,"Fantastic food, prompt delivery, very happy with this order.",5,2024-12-20,Positive,0.8221
+816,1851,Burger Bliss,Fast Food,25-34,The menu description didn't match what I received at all.,1,2025-02-15,Negative,0.0
+817,3839,The Taco Spot,Mexican,18-24,Loved the freshness of ingredients. Great value for money.,5,2025-05-28,Positive,0.886
+818,2963,Sandwich Studio,Fast Food,25-34,The app experience was seamless and the food was delicious.,5,2023-06-10,Positive,0.5719
+819,3626,Sushi Zen,Japanese,35-44,Excellent quality! The restaurant really delivered on their promise.,4,2024-05-24,Positive,0.7424
+820,4387,Wok & Roll,Chinese,18-24,Excellent quality! The restaurant really delivered on their promise.,5,2025-07-01,Positive,0.7424
+821,4590,Noodle House,Asian,45-54,Super fast delivery and the portions were generous.,4,2025-10-18,Positive,0.802
+822,1876,Biryani Box,Indian,18-24,Not what I expected at all. Waste of money.,1,2025-06-21,Negative,-0.4215
+823,1137,Biryani Box,Indian,45-54,The app experience was seamless and the food was delicious.,4,2024-05-30,Positive,0.5719
+824,3128,Sushi Zen,Japanese,55+,Best biryani in the city. Will definitely order again.,4,2023-04-23,Positive,0.7845
+825,3548,Burger Bliss,Fast Food,25-34,Decent flavour but expected more for the price I paid.,3,2024-11-17,Neutral,0.0
+826,1811,Sandwich Studio,Fast Food,55+,Best biryani in the city. Will definitely order again.,5,2023-10-04,Positive,0.7845
+827,2627,Burger Bliss,Fast Food,25-34,Absolutely loved it! Food arrived hot and fresh.,5,2025-06-11,Positive,0.7773
+828,2945,Sandwich Studio,Fast Food,35-44,Perfectly seasoned and arrived on time. Highly recommend.,5,2025-11-06,Positive,0.7902
+829,2432,Kebab King,Middle Eastern,55+,Perfectly seasoned and arrived on time. Highly recommend.,5,2025-10-03,Positive,0.7902
+830,1349,Dessert Den,Desserts,35-44,Outstanding service and taste. My new go-to place.,5,2023-06-27,Positive,0.6124
+831,3651,Kebab King,Middle Eastern,55+,Too expensive for the quality. Will not order again.,1,2023-04-21,Negative,0.0
+832,3615,Noodle House,Asian,55+,Good taste but the packaging was damaged when it arrived.,3,2024-12-26,Neutral,-0.4404
+833,4120,Spice Garden,Indian,18-24,Amazing taste and great packaging. Five stars!,4,2025-11-24,Positive,0.8478
+834,1598,Noodle House,Asian,45-54,Loved the freshness of ingredients. Great value for money.,5,2024-04-13,Positive,0.886
+835,3627,Pizza Palace,Italian,45-54,The menu description didn't match what I received at all.,1,2023-04-12,Negative,0.0
+836,4092,The Taco Spot,Mexican,25-34,Best biryani in the city. Will definitely order again.,5,2025-06-26,Positive,0.7845
+837,2381,Noodle House,Asian,35-44,Portion size was way smaller than what was shown online.,1,2024-08-01,Negative,0.0
+838,3916,Dessert Den,Desserts,35-44,Absolutely loved it! Food arrived hot and fresh.,4,2025-05-05,Positive,0.7773
+839,4221,Sandwich Studio,Fast Food,18-24,The dish looked nothing like the pictures. Misleading descriptions.,2,2023-12-04,Negative,-0.5873
+840,1843,Sandwich Studio,Fast Food,55+,The app experience was seamless and the food was delicious.,5,2025-05-18,Positive,0.5719
+841,2684,Green Bowl,Healthy,45-54,Super fast delivery and the portions were generous.,5,2023-11-08,Positive,0.802
+842,4074,Spice Garden,Indian,25-34,Excellent quality! The restaurant really delivered on their promise.,5,2024-07-28,Positive,0.7424
+843,4035,Sandwich Studio,Fast Food,25-34,Expected much better quality based on the description. Not worth it.,2,2025-11-14,Mixed Positive,0.3036
+844,2003,Biryani Box,Indian,25-34,Decent flavour but expected more for the price I paid.,4,2023-05-16,Mixed Negative,0.0
+845,2277,Pizza Palace,Italian,18-24,Excellent quality! The restaurant really delivered on their promise.,4,2023-03-02,Positive,0.7424
+846,1880,Pizza Palace,Italian,35-44,"Fantastic food, prompt delivery, very happy with this order.",4,2024-05-30,Positive,0.8221
+847,1891,Pizza Palace,Italian,25-34,Average food at best. The price doesn't justify the quality.,1,2024-09-04,Mixed Positive,0.6369
+848,1507,Biryani Box,Indian,25-34,The app experience was seamless and the food was delicious.,5,2025-09-14,Positive,0.5719
+849,3480,Noodle House,Asian,25-34,Delivery was extremely late and customer support was unhelpful.,2,2024-08-25,Mixed Positive,0.4019
+850,1403,Sandwich Studio,Fast Food,25-34,Food quality has deteriorated. Portion sizes have shrunk considerably.,1,2023-08-01,Negative,0.0
+851,1331,Kebab King,Middle Eastern,25-34,The app experience was seamless and the food was delicious.,4,2023-06-27,Positive,0.5719
+852,3801,Kebab King,Middle Eastern,35-44,Average food at best. The price doesn't justify the quality.,2,2024-04-28,Mixed Positive,0.6369
+853,3403,Spice Garden,Indian,25-34,Absolutely loved it! Food arrived hot and fresh.,5,2023-06-14,Positive,0.7773
+854,1377,Dessert Den,Desserts,45-54,Edible but nothing special. I expected more based on ratings.,4,2025-03-14,Mixed Negative,-0.438
+855,1211,Pizza Palace,Italian,45-54,Excellent quality! The restaurant really delivered on their promise.,5,2024-10-10,Positive,0.7424
+856,1667,Sandwich Studio,Fast Food,55+,Too expensive for the quality. Will not order again.,2,2024-03-14,Negative,0.0
+857,1395,Kebab King,Middle Eastern,55+,"Fantastic food, prompt delivery, very happy with this order.",5,2025-08-06,Positive,0.8221
+858,4499,Spice Garden,Indian,25-34,Outstanding service and taste. My new go-to place.,4,2023-06-26,Positive,0.6124
+859,3727,Kebab King,Middle Eastern,45-54,The food was alright but items were missing from my order.,3,2025-09-29,Neutral,-0.3182
+860,3365,Biryani Box,Indian,18-24,Super fast delivery and the portions were generous.,5,2023-11-26,Positive,0.802
+861,3071,Sandwich Studio,Fast Food,35-44,Super fast delivery and the portions were generous.,5,2024-08-17,Positive,0.802
+862,3483,Sushi Zen,Japanese,18-24,Food tasted okay but the delivery was really slow today.,3,2025-10-22,Mixed Positive,0.1154
+863,4678,Biryani Box,Indian,18-24,The app experience was seamless and the food was delicious.,5,2024-09-21,Positive,0.5719
+864,3223,Sandwich Studio,Fast Food,55+,Perfectly seasoned and arrived on time. Highly recommend.,5,2024-09-14,Positive,0.7902
+865,3862,Dessert Den,Desserts,55+,The app experience was seamless and the food was delicious.,4,2024-03-05,Positive,0.5719
+866,3052,Sandwich Studio,Fast Food,55+,Loved the freshness of ingredients. Great value for money.,5,2024-02-28,Positive,0.886
+867,4219,Kebab King,Middle Eastern,35-44,"Fantastic food, prompt delivery, very happy with this order.",5,2024-11-02,Positive,0.8221
+868,3375,Kebab King,Middle Eastern,45-54,Portion size was way smaller than what was shown online.,1,2025-05-07,Negative,0.0
+869,1911,Wok & Roll,Chinese,25-34,Perfectly seasoned and arrived on time. Highly recommend.,4,2023-12-21,Positive,0.7902
+870,1565,The Taco Spot,Mexican,45-54,The app experience was seamless and the food was delicious.,4,2025-03-16,Positive,0.5719
+871,3342,Wok & Roll,Chinese,25-34,Decent flavour but expected more for the price I paid.,3,2024-10-07,Neutral,0.0
+872,3701,The Taco Spot,Mexican,45-54,The app experience was seamless and the food was delicious.,4,2025-05-14,Positive,0.5719
+873,2795,Pizza Palace,Italian,25-34,Paid premium price but got average quality food.,2,2024-02-17,Negative,0.0
+874,2971,Green Bowl,Healthy,25-34,The dish looked nothing like the pictures. Misleading descriptions.,1,2023-05-05,Negative,-0.5873
+875,2117,Burger Bliss,Fast Food,25-34,Perfectly seasoned and arrived on time. Highly recommend.,5,2025-07-30,Positive,0.7902
+876,3509,Biryani Box,Indian,55+,Outstanding service and taste. My new go-to place.,5,2024-05-15,Positive,0.6124
+877,2006,Biryani Box,Indian,25-34,Not what I expected at all. Waste of money.,1,2024-02-06,Negative,-0.4215
+878,3259,Green Bowl,Healthy,45-54,The dish looked nothing like the pictures. Misleading descriptions.,1,2025-03-27,Negative,-0.5873
+879,3100,Green Bowl,Healthy,55+,The delivery took over an hour and food was cold on arrival.,2,2025-07-05,Negative,0.0
+880,4731,Sushi Zen,Japanese,55+,Too expensive for the quality. Will not order again.,1,2024-12-14,Negative,0.0
+881,4310,Pizza Palace,Italian,25-34,Absolutely loved it! Food arrived hot and fresh.,5,2024-04-27,Positive,0.7773
+882,1545,Kebab King,Middle Eastern,55+,Portion size was way smaller than what was shown online.,2,2025-12-06,Negative,0.0
+883,1124,Burger Bliss,Fast Food,45-54,Paid premium price but got average quality food.,2,2024-03-03,Negative,0.0
+884,1235,Wok & Roll,Chinese,25-34,Outstanding service and taste. My new go-to place.,5,2025-08-07,Positive,0.6124
+885,3189,Pizza Palace,Italian,25-34,Loved the freshness of ingredients. Great value for money.,4,2023-04-26,Positive,0.886
+886,4939,Kebab King,Middle Eastern,45-54,"Fantastic food, prompt delivery, very happy with this order.",5,2024-04-13,Positive,0.8221
+887,3493,Sandwich Studio,Fast Food,55+,Perfectly seasoned and arrived on time. Highly recommend.,4,2025-06-15,Positive,0.7902
+888,1889,Wok & Roll,Chinese,45-54,Outstanding service and taste. My new go-to place.,4,2024-03-17,Positive,0.6124
+889,4991,Sandwich Studio,Fast Food,45-54,Loved the freshness of ingredients. Great value for money.,4,2025-03-05,Positive,0.886
+890,2145,Spice Garden,Indian,18-24,Good taste but the packaging was damaged when it arrived.,3,2025-08-25,Neutral,-0.4404
+891,4194,Kebab King,Middle Eastern,25-34,Best biryani in the city. Will definitely order again.,5,2025-04-17,Positive,0.7845
+892,1087,Noodle House,Asian,18-24,Outstanding service and taste. My new go-to place.,5,2025-01-16,Positive,0.6124
+893,3455,Kebab King,Middle Eastern,25-34,Loved the freshness of ingredients. Great value for money.,4,2025-09-01,Positive,0.886
+894,1141,Pizza Palace,Italian,45-54,Reasonable taste but not consistent with my last order.,4,2023-10-14,Mixed Negative,0.0
+895,3149,Green Bowl,Healthy,35-44,The dish looked nothing like the pictures. Misleading descriptions.,2,2023-01-17,Negative,-0.5873
+896,2776,Burger Bliss,Fast Food,55+,Reasonable taste but not consistent with my last order.,4,2023-11-26,Mixed Negative,0.0
+897,4808,Sandwich Studio,Fast Food,35-44,Decent flavour but expected more for the price I paid.,3,2024-07-01,Neutral,0.0
+898,2412,Dessert Den,Desserts,18-24,"Fantastic food, prompt delivery, very happy with this order.",4,2025-09-25,Positive,0.8221
+899,1961,The Taco Spot,Mexican,35-44,The app experience was seamless and the food was delicious.,5,2024-08-24,Positive,0.5719
+900,3045,Dessert Den,Desserts,55+,Absolutely loved it! Food arrived hot and fresh.,5,2025-06-29,Positive,0.7773
+901,2259,Kebab King,Middle Eastern,25-34,Super fast delivery and the portions were generous.,5,2025-02-14,Positive,0.802
+902,1970,Sandwich Studio,Fast Food,18-24,The menu description didn't match what I received at all.,1,2023-01-22,Negative,0.0
+903,4039,Pizza Palace,Italian,45-54,"Fantastic food, prompt delivery, very happy with this order.",5,2025-09-02,Positive,0.8221
+904,4507,Noodle House,Asian,55+,Loved the freshness of ingredients. Great value for money.,4,2023-03-21,Positive,0.886
+905,3658,The Taco Spot,Mexican,18-24,Amazing taste and great packaging. Five stars!,5,2023-01-21,Positive,0.8478
+906,4119,Spice Garden,Indian,45-54,Best biryani in the city. Will definitely order again.,4,2023-03-18,Positive,0.7845
+907,2648,Kebab King,Middle Eastern,35-44,Food was completely different from the photos. Very disappointing.,1,2023-06-15,Negative,-0.5413
+908,4549,The Taco Spot,Mexican,35-44,Excellent quality! The restaurant really delivered on their promise.,4,2023-11-18,Positive,0.7424
+909,2387,Pizza Palace,Italian,35-44,Excellent quality! The restaurant really delivered on their promise.,5,2024-01-07,Positive,0.7424
+910,2145,Pizza Palace,Italian,18-24,Perfectly seasoned and arrived on time. Highly recommend.,5,2024-01-24,Positive,0.7902
+911,2646,Dessert Den,Desserts,55+,Best biryani in the city. Will definitely order again.,5,2024-02-12,Positive,0.7845
+912,2777,Sushi Zen,Japanese,18-24,Best biryani in the city. Will definitely order again.,5,2023-03-27,Positive,0.7845
+913,3901,Kebab King,Middle Eastern,18-24,Loved the freshness of ingredients. Great value for money.,5,2025-06-02,Positive,0.886
+914,4308,Sushi Zen,Japanese,45-54,Food quality has deteriorated. Portion sizes have shrunk considerably.,1,2025-09-19,Negative,0.0
+915,1261,Wok & Roll,Chinese,18-24,Reasonable taste but not consistent with my last order.,3,2024-01-26,Neutral,0.0
+916,4411,Burger Bliss,Fast Food,45-54,Outstanding service and taste. My new go-to place.,4,2023-05-22,Positive,0.6124
+917,1552,Wok & Roll,Chinese,35-44,"Fantastic food, prompt delivery, very happy with this order.",5,2024-04-25,Positive,0.8221
+918,1591,Burger Bliss,Fast Food,25-34,Absolutely loved it! Food arrived hot and fresh.,5,2025-01-05,Positive,0.7773
+919,4047,Burger Bliss,Fast Food,35-44,Absolutely loved it! Food arrived hot and fresh.,4,2023-07-16,Positive,0.7773
+920,4048,Pizza Palace,Italian,45-54,Perfectly seasoned and arrived on time. Highly recommend.,5,2025-05-12,Positive,0.7902
+921,3244,The Taco Spot,Mexican,35-44,Reasonable taste but not consistent with my last order.,3,2024-07-11,Neutral,0.0
+922,2446,Burger Bliss,Fast Food,55+,The dish looked nothing like the pictures. Misleading descriptions.,2,2025-07-29,Negative,-0.5873
+923,3815,Spice Garden,Indian,55+,Delivery was extremely late and customer support was unhelpful.,1,2024-06-03,Mixed Positive,0.4019
+924,2377,Green Bowl,Healthy,45-54,"Fantastic food, prompt delivery, very happy with this order.",4,2023-11-10,Positive,0.8221
+925,4414,Sushi Zen,Japanese,18-24,Average food at best. The price doesn't justify the quality.,1,2023-01-14,Mixed Positive,0.6369
+926,2477,Dessert Den,Desserts,35-44,Loved the freshness of ingredients. Great value for money.,4,2023-07-19,Positive,0.886
+927,2616,Pizza Palace,Italian,25-34,Food was completely different from the photos. Very disappointing.,2,2025-02-09,Negative,-0.5413
+928,2429,Noodle House,Asian,18-24,The menu description didn't match what I received at all.,1,2025-11-13,Negative,0.0
+929,2985,The Taco Spot,Mexican,35-44,The food was alright but items were missing from my order.,4,2024-03-11,Mixed Negative,-0.3182
+930,4795,Kebab King,Middle Eastern,55+,Good taste but the packaging was damaged when it arrived.,3,2025-09-25,Neutral,-0.4404
+931,3887,Wok & Roll,Chinese,25-34,Outstanding service and taste. My new go-to place.,4,2023-11-09,Positive,0.6124
+932,3426,Spice Garden,Indian,55+,The food was alright but items were missing from my order.,3,2023-10-10,Neutral,-0.3182
+933,1291,Kebab King,Middle Eastern,45-54,Paid premium price but got average quality food.,2,2024-09-23,Negative,0.0
+934,1330,Pizza Palace,Italian,35-44,Good taste but the packaging was damaged when it arrived.,3,2023-04-11,Neutral,-0.4404
+935,1960,Pizza Palace,Italian,45-54,Edible but nothing special. I expected more based on ratings.,3,2024-01-29,Neutral,-0.438
+936,1030,Biryani Box,Indian,55+,Amazing taste and great packaging. Five stars!,4,2024-05-13,Positive,0.8478
+937,3010,Spice Garden,Indian,35-44,Super fast delivery and the portions were generous.,4,2023-01-27,Positive,0.802
+938,3109,Sushi Zen,Japanese,35-44,Amazing taste and great packaging. Five stars!,4,2023-11-11,Positive,0.8478
+939,2695,The Taco Spot,Mexican,45-54,Perfectly seasoned and arrived on time. Highly recommend.,5,2023-03-11,Positive,0.7902
+940,1203,Sandwich Studio,Fast Food,35-44,Food was completely different from the photos. Very disappointing.,1,2024-12-17,Negative,-0.5413
+941,4408,Sandwich Studio,Fast Food,25-34,Excellent quality! The restaurant really delivered on their promise.,5,2023-04-19,Positive,0.7424
+942,2859,Spice Garden,Indian,35-44,Perfectly seasoned and arrived on time. Highly recommend.,5,2023-04-12,Positive,0.7902
+943,3536,Kebab King,Middle Eastern,45-54,Edible but nothing special. I expected more based on ratings.,4,2023-08-07,Mixed Negative,-0.438
+944,3743,Wok & Roll,Chinese,55+,Expected much better quality based on the description. Not worth it.,2,2023-08-22,Mixed Positive,0.3036
+945,2034,Wok & Roll,Chinese,35-44,Best biryani in the city. Will definitely order again.,5,2023-07-10,Positive,0.7845
+946,2699,Burger Bliss,Fast Food,18-24,Too expensive for the quality. Will not order again.,2,2025-03-21,Negative,0.0
+947,4508,Noodle House,Asian,45-54,Excellent quality! The restaurant really delivered on their promise.,5,2024-11-12,Positive,0.7424
+948,2775,Sushi Zen,Japanese,45-54,"Fantastic food, prompt delivery, very happy with this order.",5,2024-12-22,Positive,0.8221
+949,2153,Dessert Den,Desserts,55+,Amazing taste and great packaging. Five stars!,5,2023-09-29,Positive,0.8478
+950,1755,Sushi Zen,Japanese,55+,Loved the freshness of ingredients. Great value for money.,4,2024-07-05,Positive,0.886
+951,1396,Green Bowl,Healthy,35-44,Food tasted okay but the delivery was really slow today.,4,2023-11-25,Positive,0.1154
+952,3201,Green Bowl,Healthy,55+,Amazing taste and great packaging. Five stars!,5,2025-02-05,Positive,0.8478
+953,3580,Sushi Zen,Japanese,25-34,Excellent quality! The restaurant really delivered on their promise.,4,2024-02-08,Positive,0.7424
+954,4672,The Taco Spot,Mexican,45-54,Best biryani in the city. Will definitely order again.,5,2025-09-20,Positive,0.7845
+955,2868,Green Bowl,Healthy,35-44,The app experience was seamless and the food was delicious.,5,2024-01-28,Positive,0.5719
+956,2976,Kebab King,Middle Eastern,25-34,Good taste but the packaging was damaged when it arrived.,3,2023-06-05,Neutral,-0.4404
+957,3139,Dessert Den,Desserts,45-54,Super fast delivery and the portions were generous.,5,2025-12-06,Positive,0.802
+958,2246,Wok & Roll,Chinese,25-34,Excellent quality! The restaurant really delivered on their promise.,5,2025-07-05,Positive,0.7424
+959,3498,Wok & Roll,Chinese,45-54,"Fantastic food, prompt delivery, very happy with this order.",4,2025-05-09,Positive,0.8221
+960,2986,Spice Garden,Indian,45-54,Excellent quality! The restaurant really delivered on their promise.,5,2023-04-24,Positive,0.7424
+961,2075,Noodle House,Asian,18-24,Amazing taste and great packaging. Five stars!,5,2023-09-12,Positive,0.8478
+962,2367,Spice Garden,Indian,55+,Excellent quality! The restaurant really delivered on their promise.,5,2023-09-16,Positive,0.7424
+963,1970,Wok & Roll,Chinese,18-24,Super fast delivery and the portions were generous.,5,2024-05-29,Positive,0.802
+964,1196,Burger Bliss,Fast Food,18-24,Expected much better quality based on the description. Not worth it.,2,2025-02-18,Mixed Positive,0.3036
+965,2332,Wok & Roll,Chinese,55+,Paid premium price but got average quality food.,2,2024-05-17,Negative,0.0
+966,4354,Kebab King,Middle Eastern,35-44,Food was completely different from the photos. Very disappointing.,1,2023-07-15,Negative,-0.5413
+967,3805,Wok & Roll,Chinese,45-54,Expected much better quality based on the description. Not worth it.,2,2023-06-06,Mixed Positive,0.3036
+968,4668,The Taco Spot,Mexican,45-54,"Fantastic food, prompt delivery, very happy with this order.",5,2024-07-07,Positive,0.8221
+969,3577,Burger Bliss,Fast Food,55+,The app experience was seamless and the food was delicious.,4,2023-05-21,Positive,0.5719
+970,2973,Burger Bliss,Fast Food,55+,Best biryani in the city. Will definitely order again.,5,2024-09-04,Positive,0.7845
+971,2145,The Taco Spot,Mexican,18-24,Excellent quality! The restaurant really delivered on their promise.,4,2025-01-05,Positive,0.7424
+972,4512,The Taco Spot,Mexican,55+,The dish looked nothing like the pictures. Misleading descriptions.,2,2023-03-16,Negative,-0.5873
+973,4460,Kebab King,Middle Eastern,25-34,Loved the freshness of ingredients. Great value for money.,4,2023-04-12,Positive,0.886
+974,2567,Green Bowl,Healthy,35-44,Perfectly seasoned and arrived on time. Highly recommend.,4,2024-09-28,Positive,0.7902
+975,1800,Green Bowl,Healthy,25-34,Average food at best. The price doesn't justify the quality.,1,2023-02-17,Mixed Positive,0.6369
+976,3963,Dessert Den,Desserts,55+,Absolutely loved it! Food arrived hot and fresh.,5,2024-07-18,Positive,0.7773
+977,2546,Wok & Roll,Chinese,35-44,Absolutely loved it! Food arrived hot and fresh.,4,2024-06-19,Positive,0.7773
+978,3095,The Taco Spot,Mexican,18-24,Reasonable taste but not consistent with my last order.,3,2025-11-17,Neutral,0.0
+979,3019,Kebab King,Middle Eastern,25-34,Absolutely loved it! Food arrived hot and fresh.,4,2025-02-12,Positive,0.7773
+980,1681,Sushi Zen,Japanese,25-34,Delivery was extremely late and customer support was unhelpful.,1,2025-10-13,Mixed Positive,0.4019
+981,2072,Sushi Zen,Japanese,45-54,Decent flavour but expected more for the price I paid.,3,2023-10-27,Neutral,0.0
+982,2066,Biryani Box,Indian,45-54,The menu description didn't match what I received at all.,1,2024-12-31,Negative,0.0
+983,4103,Sushi Zen,Japanese,35-44,The delivery took over an hour and food was cold on arrival.,2,2025-01-19,Negative,0.0
+984,4937,Wok & Roll,Chinese,55+,Excellent quality! The restaurant really delivered on their promise.,4,2025-08-16,Positive,0.7424
+985,3773,Sushi Zen,Japanese,35-44,Expected much better quality based on the description. Not worth it.,1,2025-06-08,Mixed Positive,0.3036
+986,3928,Wok & Roll,Chinese,25-34,Loved the freshness of ingredients. Great value for money.,4,2025-07-27,Positive,0.886
+987,1367,Pizza Palace,Italian,45-54,Absolutely loved it! Food arrived hot and fresh.,5,2024-05-11,Positive,0.7773
+988,3872,Spice Garden,Indian,45-54,Best biryani in the city. Will definitely order again.,4,2025-01-21,Positive,0.7845
+989,3859,Noodle House,Asian,35-44,Edible but nothing special. I expected more based on ratings.,3,2024-08-13,Neutral,-0.438
+990,3211,Pizza Palace,Italian,45-54,Loved the freshness of ingredients. Great value for money.,4,2024-01-11,Positive,0.886
+991,4485,Pizza Palace,Italian,25-34,Amazing taste and great packaging. Five stars!,5,2024-01-20,Positive,0.8478
+992,2504,Green Bowl,Healthy,55+,Outstanding service and taste. My new go-to place.,5,2023-12-09,Positive,0.6124
+993,4552,Pizza Palace,Italian,35-44,"Fantastic food, prompt delivery, very happy with this order.",5,2023-12-27,Positive,0.8221
+994,2630,Dessert Den,Desserts,35-44,The food was alright but items were missing from my order.,4,2023-07-29,Mixed Negative,-0.3182
+995,2784,Pizza Palace,Italian,55+,The dish looked nothing like the pictures. Misleading descriptions.,2,2024-01-21,Negative,-0.5873
+996,1238,Noodle House,Asian,45-54,Excellent quality! The restaurant really delivered on their promise.,5,2023-01-07,Positive,0.7424
+997,1919,Spice Garden,Indian,25-34,Best biryani in the city. Will definitely order again.,4,2025-11-22,Positive,0.7845
+998,1731,Kebab King,Middle Eastern,35-44,Food quality has deteriorated. Portion sizes have shrunk considerably.,2,2024-08-11,Negative,0.0
+999,3768,Sandwich Studio,Fast Food,55+,Excellent quality! The restaurant really delivered on their promise.,5,2024-11-10,Positive,0.7424
+1000,3533,Kebab King,Middle Eastern,35-44,Perfectly seasoned and arrived on time. Highly recommend.,4,2025-12-01,Positive,0.7902
+1001,2522,Sushi Zen,Japanese,55+,Decent flavour but expected more for the price I paid.,3,2024-03-16,Neutral,0.0
+1002,4817,Burger Bliss,Fast Food,55+,The menu description didn't match what I received at all.,1,2023-12-21,Negative,0.0
+1003,4234,Spice Garden,Indian,35-44,Amazing taste and great packaging. Five stars!,5,2023-02-13,Positive,0.8478
+1004,4981,Noodle House,Asian,55+,Edible but nothing special. I expected more based on ratings.,3,2025-08-21,Neutral,-0.438
+1005,4651,Spice Garden,Indian,35-44,Excellent quality! The restaurant really delivered on their promise.,5,2023-04-06,Positive,0.7424
+1006,1664,Biryani Box,Indian,18-24,Amazing taste and great packaging. Five stars!,4,2023-07-30,Positive,0.8478
+1007,1436,Sandwich Studio,Fast Food,25-34,Excellent quality! The restaurant really delivered on their promise.,5,2025-05-05,Positive,0.7424
+1008,3275,Dessert Den,Desserts,55+,Amazing taste and great packaging. Five stars!,4,2024-06-15,Positive,0.8478
+1009,4353,Spice Garden,Indian,35-44,The delivery took over an hour and food was cold on arrival.,2,2023-09-30,Negative,0.0
+1010,1831,Noodle House,Asian,25-34,The app experience was seamless and the food was delicious.,5,2023-08-06,Positive,0.5719
+1011,3000,The Taco Spot,Mexican,18-24,Best biryani in the city. Will definitely order again.,5,2025-06-21,Positive,0.7845
+1012,3781,Kebab King,Middle Eastern,55+,Absolutely loved it! Food arrived hot and fresh.,4,2024-12-23,Positive,0.7773
+1013,1762,Dessert Den,Desserts,18-24,Loved the freshness of ingredients. Great value for money.,5,2023-12-25,Positive,0.886
+1014,2697,Sandwich Studio,Fast Food,45-54,Excellent quality! The restaurant really delivered on their promise.,5,2023-03-25,Positive,0.7424
+1015,1354,Sushi Zen,Japanese,25-34,Edible but nothing special. I expected more based on ratings.,3,2024-11-29,Neutral,-0.438
+1016,1820,Kebab King,Middle Eastern,18-24,Amazing taste and great packaging. Five stars!,4,2023-07-25,Positive,0.8478
+1017,4960,The Taco Spot,Mexican,35-44,Super fast delivery and the portions were generous.,5,2025-08-19,Positive,0.802
+1018,4599,Noodle House,Asian,25-34,Food tasted okay but the delivery was really slow today.,3,2025-05-29,Mixed Positive,0.1154
+1019,1059,Wok & Roll,Chinese,18-24,Not what I expected at all. Waste of money.,1,2025-12-29,Negative,-0.4215
+1020,1050,Noodle House,Asian,55+,Best biryani in the city. Will definitely order again.,5,2025-06-13,Positive,0.7845
+1021,3735,Kebab King,Middle Eastern,55+,Not what I expected at all. Waste of money.,1,2023-08-10,Negative,-0.4215
+1022,3301,Dessert Den,Desserts,18-24,Food quality has deteriorated. Portion sizes have shrunk considerably.,2,2025-07-31,Negative,0.0
+1023,3451,Wok & Roll,Chinese,45-54,Amazing taste and great packaging. Five stars!,4,2023-01-18,Positive,0.8478
+1024,1463,Burger Bliss,Fast Food,25-34,Excellent quality! The restaurant really delivered on their promise.,5,2024-10-31,Positive,0.7424
+1025,2364,Green Bowl,Healthy,45-54,Delivery was extremely late and customer support was unhelpful.,1,2023-12-06,Mixed Positive,0.4019
+1026,2672,Kebab King,Middle Eastern,18-24,Outstanding service and taste. My new go-to place.,5,2025-10-24,Positive,0.6124
+1027,1870,Noodle House,Asian,55+,Perfectly seasoned and arrived on time. Highly recommend.,5,2025-02-27,Positive,0.7902
+1028,4535,Pizza Palace,Italian,18-24,Loved the freshness of ingredients. Great value for money.,5,2023-06-22,Positive,0.886
+1029,4223,Wok & Roll,Chinese,55+,"Fantastic food, prompt delivery, very happy with this order.",4,2025-04-04,Positive,0.8221
+1030,1320,Sandwich Studio,Fast Food,35-44,Decent flavour but expected more for the price I paid.,3,2024-12-25,Neutral,0.0
+1031,3786,Kebab King,Middle Eastern,45-54,Absolutely loved it! Food arrived hot and fresh.,4,2023-10-22,Positive,0.7773
+1032,3244,Kebab King,Middle Eastern,35-44,Absolutely loved it! Food arrived hot and fresh.,5,2025-07-13,Positive,0.7773
+1033,1834,Dessert Den,Desserts,25-34,The dish looked nothing like the pictures. Misleading descriptions.,2,2023-11-26,Negative,-0.5873
+1034,1684,Sushi Zen,Japanese,18-24,The app experience was seamless and the food was delicious.,5,2023-12-12,Positive,0.5719
+1035,3632,The Taco Spot,Mexican,55+,Loved the freshness of ingredients. Great value for money.,4,2023-01-11,Positive,0.886
+1036,1195,Dessert Den,Desserts,55+,Absolutely loved it! Food arrived hot and fresh.,5,2023-08-25,Positive,0.7773
+1037,2195,The Taco Spot,Mexican,18-24,Paid premium price but got average quality food.,1,2023-05-03,Negative,0.0
+1038,3762,Green Bowl,Healthy,35-44,Best biryani in the city. Will definitely order again.,4,2024-07-12,Positive,0.7845
+1039,4722,Sandwich Studio,Fast Food,25-34,Average food at best. The price doesn't justify the quality.,2,2025-04-29,Mixed Positive,0.6369
+1040,2241,Wok & Roll,Chinese,18-24,The delivery took over an hour and food was cold on arrival.,2,2024-10-17,Negative,0.0
+1041,2168,Sandwich Studio,Fast Food,35-44,Edible but nothing special. I expected more based on ratings.,3,2025-03-25,Neutral,-0.438
+1042,2857,Burger Bliss,Fast Food,35-44,Absolutely loved it! Food arrived hot and fresh.,4,2024-07-20,Positive,0.7773
+1043,3162,Pizza Palace,Italian,35-44,Reasonable taste but not consistent with my last order.,4,2024-01-16,Mixed Negative,0.0
+1044,3328,Kebab King,Middle Eastern,45-54,Super fast delivery and the portions were generous.,4,2023-07-29,Positive,0.802
+1045,1503,Pizza Palace,Italian,25-34,Loved the freshness of ingredients. Great value for money.,5,2023-11-23,Positive,0.886
+1046,1661,Green Bowl,Healthy,18-24,"Fantastic food, prompt delivery, very happy with this order.",4,2025-08-16,Positive,0.8221
+1047,4550,Dessert Den,Desserts,18-24,Amazing taste and great packaging. Five stars!,5,2024-10-13,Positive,0.8478
+1048,1965,Dessert Den,Desserts,18-24,Excellent quality! The restaurant really delivered on their promise.,4,2023-04-23,Positive,0.7424
+1049,3451,Pizza Palace,Italian,35-44,Portion size was way smaller than what was shown online.,2,2025-12-24,Negative,0.0
+1050,4126,Noodle House,Asian,18-24,Amazing taste and great packaging. Five stars!,5,2024-12-08,Positive,0.8478
+1051,2913,Green Bowl,Healthy,45-54,Excellent quality! The restaurant really delivered on their promise.,4,2023-10-11,Positive,0.7424
+1052,1101,Burger Bliss,Fast Food,18-24,Amazing taste and great packaging. Five stars!,4,2024-01-17,Positive,0.8478
+1053,2822,The Taco Spot,Mexican,45-54,Loved the freshness of ingredients. Great value for money.,5,2023-05-18,Positive,0.886
+1054,1374,Sushi Zen,Japanese,25-34,Best biryani in the city. Will definitely order again.,5,2025-10-27,Positive,0.7845
+1055,1646,Sushi Zen,Japanese,55+,Perfectly seasoned and arrived on time. Highly recommend.,5,2025-06-04,Positive,0.7902
+1056,3428,Sushi Zen,Japanese,18-24,Amazing taste and great packaging. Five stars!,4,2023-03-02,Positive,0.8478
+1057,1311,Sushi Zen,Japanese,35-44,Food tasted okay but the delivery was really slow today.,3,2025-02-19,Mixed Positive,0.1154
+1058,3032,Biryani Box,Indian,35-44,Loved the freshness of ingredients. Great value for money.,5,2025-04-01,Positive,0.886
+1059,2346,Wok & Roll,Chinese,45-54,Average food at best. The price doesn't justify the quality.,1,2024-09-09,Mixed Positive,0.6369
+1060,1570,The Taco Spot,Mexican,25-34,Super fast delivery and the portions were generous.,4,2024-03-19,Positive,0.802
+1061,4374,Wok & Roll,Chinese,55+,Edible but nothing special. I expected more based on ratings.,3,2025-07-04,Neutral,-0.438
+1062,2455,Dessert Den,Desserts,55+,The app experience was seamless and the food was delicious.,5,2025-07-23,Positive,0.5719
+1063,1722,The Taco Spot,Mexican,55+,Amazing taste and great packaging. Five stars!,5,2025-10-13,Positive,0.8478
+1064,1361,Burger Bliss,Fast Food,45-54,Loved the freshness of ingredients. Great value for money.,5,2023-06-06,Positive,0.886
+1065,2885,The Taco Spot,Mexican,35-44,The app experience was seamless and the food was delicious.,5,2023-01-18,Positive,0.5719
+1066,1580,Kebab King,Middle Eastern,35-44,Loved the freshness of ingredients. Great value for money.,4,2023-02-12,Positive,0.886
+1067,4545,Sushi Zen,Japanese,35-44,The app experience was seamless and the food was delicious.,4,2024-12-10,Positive,0.5719
+1068,1823,Pizza Palace,Italian,45-54,Food quality has deteriorated. Portion sizes have shrunk considerably.,2,2025-04-26,Negative,0.0
+1069,1767,Wok & Roll,Chinese,25-34,Super fast delivery and the portions were generous.,4,2025-04-11,Positive,0.802
+1070,2992,Wok & Roll,Chinese,35-44,Portion size was way smaller than what was shown online.,2,2025-09-12,Negative,0.0
+1071,2963,Dessert Den,Desserts,45-54,The app experience was seamless and the food was delicious.,5,2024-01-16,Positive,0.5719
+1072,4654,Noodle House,Asian,55+,Amazing taste and great packaging. Five stars!,4,2024-04-21,Positive,0.8478
+1073,4325,Sushi Zen,Japanese,25-34,Outstanding service and taste. My new go-to place.,4,2025-07-15,Positive,0.6124
+1074,1494,Burger Bliss,Fast Food,25-34,The food was alright but items were missing from my order.,4,2025-02-27,Mixed Negative,-0.3182
+1075,4510,Spice Garden,Indian,35-44,Paid premium price but got average quality food.,1,2023-09-02,Negative,0.0
+1076,4027,Wok & Roll,Chinese,45-54,Best biryani in the city. Will definitely order again.,5,2024-03-03,Positive,0.7845
+1077,2631,Green Bowl,Healthy,35-44,Excellent quality! The restaurant really delivered on their promise.,4,2025-05-07,Positive,0.7424
+1078,3319,Green Bowl,Healthy,25-34,The dish looked nothing like the pictures. Misleading descriptions.,2,2025-04-07,Negative,-0.5873
+1079,2566,Spice Garden,Indian,35-44,Food was completely different from the photos. Very disappointing.,2,2025-01-24,Negative,-0.5413
+1080,3997,Dessert Den,Desserts,25-34,Good taste but the packaging was damaged when it arrived.,3,2025-07-14,Neutral,-0.4404
+1081,4263,Green Bowl,Healthy,55+,Perfectly seasoned and arrived on time. Highly recommend.,5,2025-05-17,Positive,0.7902
+1082,4014,Dessert Den,Desserts,18-24,Amazing taste and great packaging. Five stars!,5,2025-09-15,Positive,0.8478
+1083,2920,Sandwich Studio,Fast Food,18-24,Absolutely loved it! Food arrived hot and fresh.,4,2023-10-12,Positive,0.7773
+1084,3876,Sushi Zen,Japanese,55+,Decent flavour but expected more for the price I paid.,4,2023-07-19,Mixed Negative,0.0
+1085,2903,Sandwich Studio,Fast Food,25-34,Super fast delivery and the portions were generous.,4,2024-02-08,Positive,0.802
+1086,1911,Burger Bliss,Fast Food,25-34,Perfectly seasoned and arrived on time. Highly recommend.,4,2025-01-05,Positive,0.7902
+1087,4125,Spice Garden,Indian,18-24,Good taste but the packaging was damaged when it arrived.,4,2024-05-13,Mixed Negative,-0.4404
+1088,2597,Green Bowl,Healthy,45-54,"Fantastic food, prompt delivery, very happy with this order.",5,2025-12-28,Positive,0.8221
+1089,1746,Pizza Palace,Italian,25-34,Perfectly seasoned and arrived on time. Highly recommend.,5,2025-02-23,Positive,0.7902
+1090,4261,Noodle House,Asian,35-44,The app experience was seamless and the food was delicious.,5,2024-11-24,Positive,0.5719
+1091,4358,Kebab King,Middle Eastern,35-44,Loved the freshness of ingredients. Great value for money.,4,2025-12-17,Positive,0.886
+1092,4315,Spice Garden,Indian,35-44,Reasonable taste but not consistent with my last order.,4,2023-09-10,Mixed Negative,0.0
+1093,1709,Dessert Den,Desserts,55+,Good taste but the packaging was damaged when it arrived.,3,2025-11-18,Neutral,-0.4404
+1094,1973,Spice Garden,Indian,18-24,Absolutely loved it! Food arrived hot and fresh.,5,2024-03-23,Positive,0.7773
+1095,4091,Dessert Den,Desserts,18-24,Expected much better quality based on the description. Not worth it.,1,2025-06-16,Mixed Positive,0.3036
+1096,3562,Dessert Den,Desserts,45-54,Amazing taste and great packaging. Five stars!,4,2023-01-03,Positive,0.8478
+1097,4555,Kebab King,Middle Eastern,35-44,Excellent quality! The restaurant really delivered on their promise.,4,2024-05-04,Positive,0.7424
+1098,3336,Pizza Palace,Italian,45-54,Outstanding service and taste. My new go-to place.,4,2023-01-13,Positive,0.6124
+1099,4261,Pizza Palace,Italian,55+,The app experience was seamless and the food was delicious.,4,2023-06-27,Positive,0.5719
+1100,2118,Biryani Box,Indian,45-54,Loved the freshness of ingredients. Great value for money.,4,2025-11-30,Positive,0.886
+1101,1952,Sandwich Studio,Fast Food,55+,Expected much better quality based on the description. Not worth it.,2,2025-11-02,Mixed Positive,0.3036
+1102,3916,Spice Garden,Indian,25-34,Excellent quality! The restaurant really delivered on their promise.,5,2023-06-06,Positive,0.7424
+1103,2697,Burger Bliss,Fast Food,25-34,Super fast delivery and the portions were generous.,4,2024-11-16,Positive,0.802
+1104,2475,Dessert Den,Desserts,35-44,Excellent quality! The restaurant really delivered on their promise.,4,2025-12-29,Positive,0.7424
+1105,2289,Sushi Zen,Japanese,55+,Loved the freshness of ingredients. Great value for money.,4,2023-05-31,Positive,0.886
+1106,2681,Spice Garden,Indian,45-54,The app experience was seamless and the food was delicious.,5,2024-07-16,Positive,0.5719
+1107,4245,Kebab King,Middle Eastern,18-24,The delivery took over an hour and food was cold on arrival.,1,2023-05-01,Negative,0.0
+1108,3806,Pizza Palace,Italian,55+,Decent flavour but expected more for the price I paid.,4,2023-07-21,Mixed Negative,0.0
+1109,1384,Green Bowl,Healthy,35-44,Best biryani in the city. Will definitely order again.,4,2023-04-04,Positive,0.7845
+1110,4645,Pizza Palace,Italian,25-34,The menu description didn't match what I received at all.,1,2025-03-24,Negative,0.0
+1111,4213,Green Bowl,Healthy,25-34,Absolutely loved it! Food arrived hot and fresh.,4,2023-04-09,Positive,0.7773
+1112,2378,Green Bowl,Healthy,18-24,Average food at best. The price doesn't justify the quality.,1,2023-06-17,Mixed Positive,0.6369
+1113,1585,Noodle House,Asian,45-54,Too expensive for the quality. Will not order again.,1,2025-03-24,Negative,0.0
+1114,4566,Green Bowl,Healthy,55+,Perfectly seasoned and arrived on time. Highly recommend.,5,2025-07-30,Positive,0.7902
+1115,4456,Spice Garden,Indian,55+,Outstanding service and taste. My new go-to place.,4,2024-04-15,Positive,0.6124
+1116,2425,Wok & Roll,Chinese,45-54,The food was alright but items were missing from my order.,3,2023-01-26,Neutral,-0.3182
+1117,1756,Biryani Box,Indian,35-44,Absolutely loved it! Food arrived hot and fresh.,4,2023-12-04,Positive,0.7773
+1118,4434,Spice Garden,Indian,25-34,Best biryani in the city. Will definitely order again.,5,2024-09-29,Positive,0.7845
+1119,1085,Biryani Box,Indian,18-24,Paid premium price but got average quality food.,1,2024-08-28,Negative,0.0
+1120,1600,Wok & Roll,Chinese,45-54,Perfectly seasoned and arrived on time. Highly recommend.,5,2025-04-25,Positive,0.7902
+1121,4808,Sushi Zen,Japanese,35-44,Absolutely loved it! Food arrived hot and fresh.,4,2025-07-13,Positive,0.7773
+1122,2010,Noodle House,Asian,55+,Reasonable taste but not consistent with my last order.,3,2023-01-15,Neutral,0.0
+1123,3730,Burger Bliss,Fast Food,35-44,Excellent quality! The restaurant really delivered on their promise.,4,2023-03-31,Positive,0.7424
+1124,1288,Sushi Zen,Japanese,18-24,Loved the freshness of ingredients. Great value for money.,5,2025-03-03,Positive,0.886
+1125,4501,Sandwich Studio,Fast Food,18-24,Loved the freshness of ingredients. Great value for money.,5,2023-10-05,Positive,0.886
+1126,1518,Biryani Box,Indian,18-24,The dish looked nothing like the pictures. Misleading descriptions.,2,2025-12-07,Negative,-0.5873
+1127,3475,Spice Garden,Indian,55+,Loved the freshness of ingredients. Great value for money.,5,2024-07-29,Positive,0.886
+1128,1582,Wok & Roll,Chinese,35-44,Excellent quality! The restaurant really delivered on their promise.,5,2024-09-25,Positive,0.7424
+1129,4495,Kebab King,Middle Eastern,45-54,Amazing taste and great packaging. Five stars!,5,2025-04-06,Positive,0.8478
+1130,2671,Pizza Palace,Italian,18-24,Reasonable taste but not consistent with my last order.,3,2024-07-12,Neutral,0.0
+1131,4539,Dessert Den,Desserts,35-44,Delivery was extremely late and customer support was unhelpful.,1,2023-02-28,Mixed Positive,0.4019
+1132,4374,Spice Garden,Indian,45-54,Loved the freshness of ingredients. Great value for money.,5,2025-02-08,Positive,0.886
+1133,4222,Sushi Zen,Japanese,45-54,Perfectly seasoned and arrived on time. Highly recommend.,5,2024-03-17,Positive,0.7902
+1134,4304,The Taco Spot,Mexican,55+,Average food at best. The price doesn't justify the quality.,1,2025-09-12,Mixed Positive,0.6369
+1135,4406,Burger Bliss,Fast Food,35-44,Food tasted okay but the delivery was really slow today.,3,2025-03-06,Mixed Positive,0.1154
+1136,1413,The Taco Spot,Mexican,45-54,Average food at best. The price doesn't justify the quality.,2,2024-10-08,Mixed Positive,0.6369
+1137,2877,Noodle House,Asian,45-54,Best biryani in the city. Will definitely order again.,5,2023-08-18,Positive,0.7845
+1138,1428,Spice Garden,Indian,18-24,"Fantastic food, prompt delivery, very happy with this order.",4,2023-02-06,Positive,0.8221
+1139,4134,Sandwich Studio,Fast Food,35-44,Reasonable taste but not consistent with my last order.,3,2025-05-15,Neutral,0.0
+1140,2480,Kebab King,Middle Eastern,55+,Too expensive for the quality. Will not order again.,1,2024-11-25,Negative,0.0
+1141,1115,Pizza Palace,Italian,35-44,Best biryani in the city. Will definitely order again.,5,2024-05-01,Positive,0.7845
+1142,3193,Sushi Zen,Japanese,35-44,Not what I expected at all. Waste of money.,2,2025-11-22,Negative,-0.4215
+1143,4079,Noodle House,Asian,18-24,Perfectly seasoned and arrived on time. Highly recommend.,4,2024-06-01,Positive,0.7902
+1144,3212,Sushi Zen,Japanese,35-44,The delivery took over an hour and food was cold on arrival.,2,2023-09-25,Negative,0.0
+1145,4690,Spice Garden,Indian,18-24,Amazing taste and great packaging. Five stars!,4,2024-03-20,Positive,0.8478
+1146,2012,Burger Bliss,Fast Food,55+,Absolutely loved it! Food arrived hot and fresh.,4,2025-05-10,Positive,0.7773
+1147,1434,The Taco Spot,Mexican,55+,Outstanding service and taste. My new go-to place.,4,2023-03-28,Positive,0.6124
+1148,4416,The Taco Spot,Mexican,45-54,Absolutely loved it! Food arrived hot and fresh.,4,2025-09-27,Positive,0.7773
+1149,1585,Burger Bliss,Fast Food,55+,Excellent quality! The restaurant really delivered on their promise.,4,2025-08-02,Positive,0.7424
+1150,1790,Sandwich Studio,Fast Food,55+,The app experience was seamless and the food was delicious.,5,2023-05-20,Positive,0.5719
+1151,4147,Dessert Den,Desserts,55+,The dish looked nothing like the pictures. Misleading descriptions.,1,2024-06-30,Negative,-0.5873
+1152,3403,Green Bowl,Healthy,55+,Super fast delivery and the portions were generous.,5,2025-04-29,Positive,0.802
+1153,3751,Spice Garden,Indian,45-54,The food was alright but items were missing from my order.,4,2023-05-17,Mixed Negative,-0.3182
+1154,3932,Kebab King,Middle Eastern,45-54,Outstanding service and taste. My new go-to place.,5,2024-09-04,Positive,0.6124
+1155,2464,Biryani Box,Indian,25-34,Reasonable taste but not consistent with my last order.,3,2025-08-04,Neutral,0.0
+1156,1394,Green Bowl,Healthy,55+,Edible but nothing special. I expected more based on ratings.,4,2024-06-12,Mixed Negative,-0.438
+1157,2481,The Taco Spot,Mexican,25-34,Delivery was extremely late and customer support was unhelpful.,1,2025-12-28,Mixed Positive,0.4019
+1158,2761,Kebab King,Middle Eastern,35-44,Food was completely different from the photos. Very disappointing.,2,2024-08-27,Negative,-0.5413
+1159,2810,Green Bowl,Healthy,18-24,Perfectly seasoned and arrived on time. Highly recommend.,5,2025-01-23,Positive,0.7902
+1160,4768,Burger Bliss,Fast Food,18-24,Outstanding service and taste. My new go-to place.,4,2025-12-12,Positive,0.6124
+1161,2223,Kebab King,Middle Eastern,18-24,The app experience was seamless and the food was delicious.,4,2023-02-14,Positive,0.5719
+1162,1867,Spice Garden,Indian,25-34,Outstanding service and taste. My new go-to place.,5,2023-12-24,Positive,0.6124
+1163,2199,Green Bowl,Healthy,18-24,Paid premium price but got average quality food.,1,2024-09-30,Negative,0.0
+1164,4443,Kebab King,Middle Eastern,55+,Amazing taste and great packaging. Five stars!,5,2024-01-14,Positive,0.8478
+1165,1952,Sushi Zen,Japanese,45-54,The food was alright but items were missing from my order.,3,2023-01-24,Neutral,-0.3182
+1166,2625,Sushi Zen,Japanese,35-44,The app experience was seamless and the food was delicious.,5,2024-08-03,Positive,0.5719
+1167,4544,Sushi Zen,Japanese,25-34,Average food at best. The price doesn't justify the quality.,1,2024-10-21,Mixed Positive,0.6369
+1168,2995,Wok & Roll,Chinese,55+,Loved the freshness of ingredients. Great value for money.,4,2024-01-21,Positive,0.886
+1169,3847,Burger Bliss,Fast Food,45-54,Absolutely loved it! Food arrived hot and fresh.,4,2025-10-22,Positive,0.7773
+1170,1078,Wok & Roll,Chinese,45-54,Best biryani in the city. Will definitely order again.,5,2025-02-01,Positive,0.7845
+1171,2654,Spice Garden,Indian,18-24,Good taste but the packaging was damaged when it arrived.,4,2023-11-30,Mixed Negative,-0.4404
+1172,1232,The Taco Spot,Mexican,45-54,Good taste but the packaging was damaged when it arrived.,3,2023-03-10,Neutral,-0.4404
+1173,2530,Pizza Palace,Italian,55+,"Fantastic food, prompt delivery, very happy with this order.",5,2023-04-23,Positive,0.8221
+1174,4487,Wok & Roll,Chinese,35-44,Excellent quality! The restaurant really delivered on their promise.,5,2025-02-21,Positive,0.7424
+1175,4669,Biryani Box,Indian,25-34,Excellent quality! The restaurant really delivered on their promise.,5,2025-02-02,Positive,0.7424
+1176,1670,Noodle House,Asian,25-34,The delivery took over an hour and food was cold on arrival.,1,2024-10-15,Negative,0.0
+1177,3311,Green Bowl,Healthy,55+,Perfectly seasoned and arrived on time. Highly recommend.,4,2024-10-18,Positive,0.7902
+1178,3903,Sushi Zen,Japanese,45-54,Amazing taste and great packaging. Five stars!,5,2023-03-01,Positive,0.8478
+1179,4649,Biryani Box,Indian,45-54,Amazing taste and great packaging. Five stars!,4,2025-11-29,Positive,0.8478
+1180,3654,Dessert Den,Desserts,25-34,The delivery took over an hour and food was cold on arrival.,1,2025-09-13,Negative,0.0
+1181,4831,The Taco Spot,Mexican,45-54,Outstanding service and taste. My new go-to place.,5,2024-10-27,Positive,0.6124
+1182,1639,Sushi Zen,Japanese,25-34,The app experience was seamless and the food was delicious.,5,2025-11-06,Positive,0.5719
+1183,2950,Green Bowl,Healthy,18-24,Delivery was extremely late and customer support was unhelpful.,2,2024-08-08,Mixed Positive,0.4019
+1184,2615,Noodle House,Asian,35-44,"Fantastic food, prompt delivery, very happy with this order.",5,2025-01-20,Positive,0.8221
+1185,3325,Spice Garden,Indian,55+,Super fast delivery and the portions were generous.,5,2025-03-01,Positive,0.802
+1186,1373,Green Bowl,Healthy,25-34,Not what I expected at all. Waste of money.,2,2023-10-23,Negative,-0.4215
+1187,1441,Pizza Palace,Italian,55+,Amazing taste and great packaging. Five stars!,5,2025-08-14,Positive,0.8478
+1188,2121,Kebab King,Middle Eastern,55+,The app experience was seamless and the food was delicious.,4,2025-09-06,Positive,0.5719
+1189,4184,Biryani Box,Indian,45-54,"Fantastic food, prompt delivery, very happy with this order.",5,2025-07-01,Positive,0.8221
+1190,1275,Biryani Box,Indian,18-24,Food was completely different from the photos. Very disappointing.,1,2025-06-17,Negative,-0.5413
+1191,4967,Pizza Palace,Italian,45-54,Outstanding service and taste. My new go-to place.,5,2025-04-19,Positive,0.6124
+1192,2794,Biryani Box,Indian,55+,Perfectly seasoned and arrived on time. Highly recommend.,5,2024-08-02,Positive,0.7902
+1193,3722,Sandwich Studio,Fast Food,25-34,The menu description didn't match what I received at all.,1,2024-10-26,Negative,0.0
+1194,1590,Kebab King,Middle Eastern,55+,Too expensive for the quality. Will not order again.,1,2025-04-09,Negative,0.0
+1195,3176,Sushi Zen,Japanese,35-44,The menu description didn't match what I received at all.,1,2024-10-13,Negative,0.0
+1196,2200,Spice Garden,Indian,35-44,Super fast delivery and the portions were generous.,4,2024-04-23,Positive,0.802
+1197,3553,Sandwich Studio,Fast Food,55+,Outstanding service and taste. My new go-to place.,5,2025-05-30,Positive,0.6124
+1198,2788,Biryani Box,Indian,55+,Best biryani in the city. Will definitely order again.,5,2023-04-19,Positive,0.7845
+1199,3515,Spice Garden,Indian,45-54,Excellent quality! The restaurant really delivered on their promise.,4,2023-03-17,Positive,0.7424
+1200,2587,Spice Garden,Indian,35-44,Super fast delivery and the portions were generous.,4,2023-10-01,Positive,0.802
+1201,1631,Wok & Roll,Chinese,45-54,The menu description didn't match what I received at all.,2,2025-01-09,Negative,0.0
+1202,1469,Sandwich Studio,Fast Food,45-54,Amazing taste and great packaging. Five stars!,5,2024-05-03,Positive,0.8478
+1203,4269,Pizza Palace,Italian,18-24,The delivery took over an hour and food was cold on arrival.,1,2023-09-12,Negative,0.0
+1204,1245,Spice Garden,Indian,25-34,Reasonable taste but not consistent with my last order.,3,2024-07-23,Neutral,0.0
+1205,2813,Dessert Den,Desserts,55+,Perfectly seasoned and arrived on time. Highly recommend.,5,2024-10-07,Positive,0.7902
+1206,2188,The Taco Spot,Mexican,35-44,"Fantastic food, prompt delivery, very happy with this order.",4,2024-03-19,Positive,0.8221
+1207,1771,Pizza Palace,Italian,55+,Outstanding service and taste. My new go-to place.,4,2023-05-16,Positive,0.6124
+1208,3554,Green Bowl,Healthy,25-34,Outstanding service and taste. My new go-to place.,5,2025-01-03,Positive,0.6124
+1209,2597,Dessert Den,Desserts,55+,Reasonable taste but not consistent with my last order.,4,2025-10-15,Mixed Negative,0.0
+1210,3090,Sushi Zen,Japanese,25-34,"Fantastic food, prompt delivery, very happy with this order.",5,2024-11-16,Positive,0.8221
+1211,1218,Noodle House,Asian,25-34,Amazing taste and great packaging. Five stars!,5,2024-06-15,Positive,0.8478
+1212,2424,Wok & Roll,Chinese,45-54,The dish looked nothing like the pictures. Misleading descriptions.,2,2023-03-01,Negative,-0.5873
+1213,2914,Dessert Den,Desserts,18-24,Absolutely loved it! Food arrived hot and fresh.,5,2023-04-22,Positive,0.7773
+1214,2660,Noodle House,Asian,25-34,Too expensive for the quality. Will not order again.,2,2024-11-10,Negative,0.0
+1215,1726,Green Bowl,Healthy,55+,Not what I expected at all. Waste of money.,2,2024-07-02,Negative,-0.4215
+1216,1582,Wok & Roll,Chinese,45-54,Portion size was way smaller than what was shown online.,1,2024-07-27,Negative,0.0
+1217,2252,Pizza Palace,Italian,18-24,Super fast delivery and the portions were generous.,5,2023-04-01,Positive,0.802
+1218,1566,Dessert Den,Desserts,55+,Best biryani in the city. Will definitely order again.,4,2023-06-01,Positive,0.7845
+1219,1320,The Taco Spot,Mexican,18-24,Food quality has deteriorated. Portion sizes have shrunk considerably.,2,2025-11-09,Negative,0.0
+1220,3741,Wok & Roll,Chinese,18-24,Best biryani in the city. Will definitely order again.,5,2024-04-15,Positive,0.7845
+1221,3040,Kebab King,Middle Eastern,18-24,Perfectly seasoned and arrived on time. Highly recommend.,5,2023-06-08,Positive,0.7902
+1222,1648,Dessert Den,Desserts,18-24,Good taste but the packaging was damaged when it arrived.,3,2025-06-01,Neutral,-0.4404
+1223,1982,Burger Bliss,Fast Food,45-54,"Fantastic food, prompt delivery, very happy with this order.",5,2025-08-15,Positive,0.8221
+1224,1317,Wok & Roll,Chinese,55+,The app experience was seamless and the food was delicious.,4,2024-03-03,Positive,0.5719
+1225,4321,Pizza Palace,Italian,25-34,The dish looked nothing like the pictures. Misleading descriptions.,2,2025-07-03,Negative,-0.5873
+1226,1225,Sandwich Studio,Fast Food,45-54,Delivery was extremely late and customer support was unhelpful.,1,2024-12-03,Mixed Positive,0.4019
+1227,4121,Green Bowl,Healthy,25-34,Loved the freshness of ingredients. Great value for money.,5,2025-05-09,Positive,0.886
+1228,4733,Green Bowl,Healthy,25-34,Amazing taste and great packaging. Five stars!,4,2023-06-13,Positive,0.8478
+1229,4012,Pizza Palace,Italian,35-44,The menu description didn't match what I received at all.,1,2024-02-26,Negative,0.0
+1230,1522,Burger Bliss,Fast Food,45-54,The app experience was seamless and the food was delicious.,4,2024-11-06,Positive,0.5719
+1231,2872,Kebab King,Middle Eastern,18-24,The food was alright but items were missing from my order.,3,2024-01-17,Neutral,-0.3182
+1232,4015,Wok & Roll,Chinese,35-44,The menu description didn't match what I received at all.,2,2025-08-18,Negative,0.0
+1233,1944,The Taco Spot,Mexican,55+,Expected much better quality based on the description. Not worth it.,1,2025-02-04,Mixed Positive,0.3036
+1234,1479,Sandwich Studio,Fast Food,45-54,Delivery was extremely late and customer support was unhelpful.,1,2023-09-25,Mixed Positive,0.4019
+1235,3463,Wok & Roll,Chinese,25-34,The app experience was seamless and the food was delicious.,5,2025-05-29,Positive,0.5719
+1236,2520,Sushi Zen,Japanese,55+,Too expensive for the quality. Will not order again.,2,2023-07-23,Negative,0.0
+1237,3062,Burger Bliss,Fast Food,55+,Excellent quality! The restaurant really delivered on their promise.,5,2023-10-04,Positive,0.7424
+1238,2433,Noodle House,Asian,25-34,Edible but nothing special. I expected more based on ratings.,4,2024-01-19,Mixed Negative,-0.438
+1239,1754,Kebab King,Middle Eastern,18-24,Loved the freshness of ingredients. Great value for money.,5,2023-01-14,Positive,0.886
+1240,4806,Pizza Palace,Italian,25-34,"Fantastic food, prompt delivery, very happy with this order.",4,2023-03-05,Positive,0.8221
+1241,3331,Kebab King,Middle Eastern,25-34,Loved the freshness of ingredients. Great value for money.,5,2023-03-27,Positive,0.886
+1242,3982,Noodle House,Asian,55+,Not what I expected at all. Waste of money.,1,2023-08-28,Negative,-0.4215
+1243,4052,Dessert Den,Desserts,45-54,Decent flavour but expected more for the price I paid.,3,2024-05-05,Neutral,0.0
+1244,4228,The Taco Spot,Mexican,45-54,Outstanding service and taste. My new go-to place.,5,2023-05-30,Positive,0.6124
+1245,1021,Spice Garden,Indian,18-24,The dish looked nothing like the pictures. Misleading descriptions.,2,2023-01-09,Negative,-0.5873
+1246,1225,Burger Bliss,Fast Food,55+,The delivery took over an hour and food was cold on arrival.,1,2023-09-26,Negative,0.0
+1247,3358,Sandwich Studio,Fast Food,25-34,Outstanding service and taste. My new go-to place.,4,2025-02-24,Positive,0.6124
+1248,2739,Burger Bliss,Fast Food,55+,Absolutely loved it! Food arrived hot and fresh.,5,2025-07-04,Positive,0.7773
+1249,4536,Spice Garden,Indian,18-24,Paid premium price but got average quality food.,2,2024-06-23,Negative,0.0
+1250,4149,Kebab King,Middle Eastern,35-44,Not what I expected at all. Waste of money.,1,2025-09-24,Negative,-0.4215
+1251,2327,Sushi Zen,Japanese,55+,Loved the freshness of ingredients. Great value for money.,5,2025-04-05,Positive,0.886
+1252,2892,Green Bowl,Healthy,55+,Reasonable taste but not consistent with my last order.,4,2023-03-21,Mixed Negative,0.0
+1253,2739,Pizza Palace,Italian,45-54,Portion size was way smaller than what was shown online.,1,2024-12-14,Negative,0.0
+1254,2613,Burger Bliss,Fast Food,25-34,Decent flavour but expected more for the price I paid.,3,2024-02-13,Neutral,0.0
+1255,1632,Pizza Palace,Italian,45-54,Food was completely different from the photos. Very disappointing.,2,2024-07-17,Negative,-0.5413
+1256,2766,Spice Garden,Indian,45-54,The app experience was seamless and the food was delicious.,5,2025-02-20,Positive,0.5719
+1257,2686,Green Bowl,Healthy,45-54,Loved the freshness of ingredients. Great value for money.,5,2023-09-03,Positive,0.886
+1258,1071,Wok & Roll,Chinese,25-34,Decent flavour but expected more for the price I paid.,3,2023-01-28,Neutral,0.0
+1259,1783,Sandwich Studio,Fast Food,18-24,"Fantastic food, prompt delivery, very happy with this order.",5,2024-07-09,Positive,0.8221
+1260,3079,Kebab King,Middle Eastern,18-24,"Fantastic food, prompt delivery, very happy with this order.",4,2024-01-26,Positive,0.8221
+1261,1914,Pizza Palace,Italian,25-34,Perfectly seasoned and arrived on time. Highly recommend.,4,2023-12-03,Positive,0.7902
+1262,2100,Biryani Box,Indian,25-34,Portion size was way smaller than what was shown online.,1,2023-08-25,Negative,0.0
+1263,2511,The Taco Spot,Mexican,35-44,"Fantastic food, prompt delivery, very happy with this order.",5,2025-05-13,Positive,0.8221
+1264,1077,Noodle House,Asian,18-24,Absolutely loved it! Food arrived hot and fresh.,4,2023-06-26,Positive,0.7773
+1265,3046,Spice Garden,Indian,55+,The delivery took over an hour and food was cold on arrival.,2,2024-05-03,Negative,0.0
+1266,3081,Dessert Den,Desserts,25-34,Good taste but the packaging was damaged when it arrived.,4,2023-06-24,Mixed Negative,-0.4404
+1267,4947,Wok & Roll,Chinese,18-24,Outstanding service and taste. My new go-to place.,5,2024-04-06,Positive,0.6124
+1268,3769,Spice Garden,Indian,35-44,The menu description didn't match what I received at all.,2,2023-02-08,Negative,0.0
+1269,2345,Green Bowl,Healthy,45-54,Excellent quality! The restaurant really delivered on their promise.,5,2024-03-10,Positive,0.7424
+1270,4840,Spice Garden,Indian,55+,Portion size was way smaller than what was shown online.,1,2023-04-22,Negative,0.0
+1271,3195,Biryani Box,Indian,55+,The app experience was seamless and the food was delicious.,5,2024-10-16,Positive,0.5719
+1272,2001,Burger Bliss,Fast Food,18-24,Edible but nothing special. I expected more based on ratings.,3,2024-09-02,Neutral,-0.438
+1273,1658,Spice Garden,Indian,55+,The delivery took over an hour and food was cold on arrival.,1,2024-07-27,Negative,0.0
+1274,2022,The Taco Spot,Mexican,45-54,"Fantastic food, prompt delivery, very happy with this order.",5,2025-09-24,Positive,0.8221
+1275,1788,Biryani Box,Indian,18-24,Loved the freshness of ingredients. Great value for money.,5,2024-12-09,Positive,0.886
+1276,3365,Wok & Roll,Chinese,55+,Super fast delivery and the portions were generous.,5,2023-03-19,Positive,0.802
+1277,2916,Green Bowl,Healthy,25-34,The delivery took over an hour and food was cold on arrival.,2,2023-01-01,Negative,0.0
+1278,3524,Noodle House,Asian,18-24,Perfectly seasoned and arrived on time. Highly recommend.,5,2023-01-22,Positive,0.7902
+1279,4358,Dessert Den,Desserts,35-44,Best biryani in the city. Will definitely order again.,4,2024-01-18,Positive,0.7845
+1280,2969,Green Bowl,Healthy,55+,Best biryani in the city. Will definitely order again.,4,2025-06-01,Positive,0.7845
+1281,3396,Wok & Roll,Chinese,25-34,Amazing taste and great packaging. Five stars!,4,2024-04-02,Positive,0.8478
+1282,3054,Sushi Zen,Japanese,45-54,The app experience was seamless and the food was delicious.,4,2025-04-15,Positive,0.5719
+1283,3700,Dessert Den,Desserts,18-24,Loved the freshness of ingredients. Great value for money.,4,2025-03-19,Positive,0.886
+1284,4271,Green Bowl,Healthy,45-54,Excellent quality! The restaurant really delivered on their promise.,5,2025-02-21,Positive,0.7424
+1285,2385,Wok & Roll,Chinese,25-34,Loved the freshness of ingredients. Great value for money.,4,2025-12-18,Positive,0.886
+1286,3719,Sushi Zen,Japanese,18-24,Excellent quality! The restaurant really delivered on their promise.,4,2025-07-31,Positive,0.7424
+1287,4049,The Taco Spot,Mexican,45-54,Good taste but the packaging was damaged when it arrived.,4,2023-07-18,Mixed Negative,-0.4404
+1288,2188,Sandwich Studio,Fast Food,18-24,Excellent quality! The restaurant really delivered on their promise.,4,2024-05-06,Positive,0.7424
+1289,3968,Spice Garden,Indian,55+,The delivery took over an hour and food was cold on arrival.,2,2025-07-16,Negative,0.0
+1290,3034,Kebab King,Middle Eastern,55+,Paid premium price but got average quality food.,1,2024-01-20,Negative,0.0
+1291,2581,Pizza Palace,Italian,55+,Perfectly seasoned and arrived on time. Highly recommend.,4,2023-06-26,Positive,0.7902
+1292,1925,Kebab King,Middle Eastern,45-54,Food tasted okay but the delivery was really slow today.,3,2023-12-24,Mixed Positive,0.1154
+1293,3040,Burger Bliss,Fast Food,45-54,Too expensive for the quality. Will not order again.,1,2025-07-20,Negative,0.0
+1294,3056,Wok & Roll,Chinese,18-24,Outstanding service and taste. My new go-to place.,4,2025-12-18,Positive,0.6124
+1295,4590,Burger Bliss,Fast Food,18-24,Food was completely different from the photos. Very disappointing.,1,2024-04-11,Negative,-0.5413
+1296,3955,Sushi Zen,Japanese,18-24,Food quality has deteriorated. Portion sizes have shrunk considerably.,1,2023-02-07,Negative,0.0
+1297,1446,Wok & Roll,Chinese,18-24,Amazing taste and great packaging. Five stars!,4,2023-06-09,Positive,0.8478
+1298,2091,Dessert Den,Desserts,25-34,"Fantastic food, prompt delivery, very happy with this order.",4,2025-07-07,Positive,0.8221
+1299,1309,Sandwich Studio,Fast Food,45-54,The menu description didn't match what I received at all.,2,2024-09-27,Negative,0.0
+1300,4702,Noodle House,Asian,55+,Best biryani in the city. Will definitely order again.,5,2024-02-06,Positive,0.7845
+1301,2267,Sushi Zen,Japanese,45-54,Not what I expected at all. Waste of money.,2,2023-04-02,Negative,-0.4215
+1302,4039,Biryani Box,Indian,55+,Perfectly seasoned and arrived on time. Highly recommend.,5,2023-09-01,Positive,0.7902
+1303,4545,Dessert Den,Desserts,25-34,Reasonable taste but not consistent with my last order.,3,2024-04-04,Neutral,0.0
+1304,2423,Sushi Zen,Japanese,55+,Average food at best. The price doesn't justify the quality.,2,2025-08-20,Mixed Positive,0.6369
+1305,2544,Green Bowl,Healthy,55+,Best biryani in the city. Will definitely order again.,4,2023-08-31,Positive,0.7845
+1306,4560,Noodle House,Asian,55+,The delivery took over an hour and food was cold on arrival.,2,2023-02-24,Negative,0.0
+1307,2454,Biryani Box,Indian,55+,Too expensive for the quality. Will not order again.,2,2024-08-30,Negative,0.0
+1308,2811,Green Bowl,Healthy,45-54,Outstanding service and taste. My new go-to place.,5,2024-10-16,Positive,0.6124
+1309,3833,Dessert Den,Desserts,45-54,"Fantastic food, prompt delivery, very happy with this order.",4,2025-11-04,Positive,0.8221
+1310,3999,Burger Bliss,Fast Food,18-24,The menu description didn't match what I received at all.,1,2025-12-10,Negative,0.0
+1311,1962,Pizza Palace,Italian,25-34,Good taste but the packaging was damaged when it arrived.,4,2024-04-03,Mixed Negative,-0.4404
+1312,4795,Dessert Den,Desserts,25-34,The app experience was seamless and the food was delicious.,4,2023-12-26,Positive,0.5719
+1313,2838,Noodle House,Asian,45-54,Loved the freshness of ingredients. Great value for money.,5,2024-05-18,Positive,0.886
+1314,4441,Biryani Box,Indian,55+,The menu description didn't match what I received at all.,2,2025-01-06,Negative,0.0
+1315,1273,Pizza Palace,Italian,18-24,Portion size was way smaller than what was shown online.,1,2023-01-07,Negative,0.0
+1316,4272,Biryani Box,Indian,35-44,"Fantastic food, prompt delivery, very happy with this order.",4,2025-12-11,Positive,0.8221
+1317,3410,Burger Bliss,Fast Food,25-34,Food quality has deteriorated. Portion sizes have shrunk considerably.,1,2024-12-10,Negative,0.0
+1318,3097,The Taco Spot,Mexican,45-54,Amazing taste and great packaging. Five stars!,4,2024-03-16,Positive,0.8478
+1319,4410,Kebab King,Middle Eastern,18-24,Outstanding service and taste. My new go-to place.,4,2023-01-21,Positive,0.6124
+1320,4034,Noodle House,Asian,25-34,Best biryani in the city. Will definitely order again.,5,2024-09-19,Positive,0.7845
+1321,4657,Wok & Roll,Chinese,55+,"Fantastic food, prompt delivery, very happy with this order.",5,2023-01-07,Positive,0.8221
+1322,2998,Biryani Box,Indian,55+,Paid premium price but got average quality food.,2,2025-06-19,Negative,0.0
+1323,1981,Pizza Palace,Italian,35-44,Excellent quality! The restaurant really delivered on their promise.,5,2025-05-15,Positive,0.7424
+1324,2710,The Taco Spot,Mexican,18-24,Paid premium price but got average quality food.,1,2025-03-13,Negative,0.0
+1325,1671,Kebab King,Middle Eastern,25-34,Perfectly seasoned and arrived on time. Highly recommend.,5,2025-10-05,Positive,0.7902
+1326,4470,Burger Bliss,Fast Food,18-24,Portion size was way smaller than what was shown online.,1,2025-03-26,Negative,0.0
+1327,3092,Noodle House,Asian,45-54,Outstanding service and taste. My new go-to place.,4,2025-08-09,Positive,0.6124
+1328,3934,Spice Garden,Indian,18-24,Excellent quality! The restaurant really delivered on their promise.,4,2025-09-02,Positive,0.7424
+1329,1613,Spice Garden,Indian,55+,The dish looked nothing like the pictures. Misleading descriptions.,1,2024-05-11,Negative,-0.5873
+1330,2282,Spice Garden,Indian,55+,Loved the freshness of ingredients. Great value for money.,4,2024-10-01,Positive,0.886
+1331,2940,Noodle House,Asian,18-24,Food quality has deteriorated. Portion sizes have shrunk considerably.,1,2023-07-04,Negative,0.0
+1332,4421,Kebab King,Middle Eastern,35-44,Paid premium price but got average quality food.,2,2025-01-15,Negative,0.0
+1333,4520,Wok & Roll,Chinese,35-44,Super fast delivery and the portions were generous.,4,2024-11-27,Positive,0.802
+1334,2429,The Taco Spot,Mexican,55+,The app experience was seamless and the food was delicious.,4,2025-04-11,Positive,0.5719
+1335,1953,Sushi Zen,Japanese,18-24,The food was alright but items were missing from my order.,3,2024-09-22,Neutral,-0.3182
+1336,4838,Green Bowl,Healthy,45-54,Absolutely loved it! Food arrived hot and fresh.,5,2024-03-03,Positive,0.7773
+1337,1263,The Taco Spot,Mexican,25-34,The menu description didn't match what I received at all.,1,2023-06-29,Negative,0.0
+1338,1080,Noodle House,Asian,35-44,The app experience was seamless and the food was delicious.,5,2025-06-10,Positive,0.5719
+1339,2988,Dessert Den,Desserts,45-54,Food quality has deteriorated. Portion sizes have shrunk considerably.,2,2023-07-22,Negative,0.0
+1340,2122,Sushi Zen,Japanese,35-44,Excellent quality! The restaurant really delivered on their promise.,4,2024-07-18,Positive,0.7424
+1341,3806,Green Bowl,Healthy,45-54,Outstanding service and taste. My new go-to place.,4,2024-03-18,Positive,0.6124
+1342,4946,The Taco Spot,Mexican,18-24,The app experience was seamless and the food was delicious.,4,2023-06-05,Positive,0.5719
+1343,3451,Green Bowl,Healthy,35-44,Loved the freshness of ingredients. Great value for money.,4,2024-06-11,Positive,0.886
+1344,4758,Biryani Box,Indian,45-54,Amazing taste and great packaging. Five stars!,4,2023-04-11,Positive,0.8478
+1345,4545,Burger Bliss,Fast Food,35-44,Reasonable taste but not consistent with my last order.,3,2024-07-27,Neutral,0.0
+1346,4001,Sushi Zen,Japanese,55+,"Fantastic food, prompt delivery, very happy with this order.",4,2023-07-20,Positive,0.8221
+1347,4808,Dessert Den,Desserts,25-34,Decent flavour but expected more for the price I paid.,3,2025-02-23,Neutral,0.0
+1348,4351,Sushi Zen,Japanese,25-34,Super fast delivery and the portions were generous.,4,2025-03-11,Positive,0.802
+1349,4568,Pizza Palace,Italian,35-44,Amazing taste and great packaging. Five stars!,4,2025-01-09,Positive,0.8478
+1350,3901,Kebab King,Middle Eastern,18-24,Outstanding service and taste. My new go-to place.,4,2023-08-10,Positive,0.6124
+1351,4620,Pizza Palace,Italian,55+,Portion size was way smaller than what was shown online.,1,2023-12-21,Negative,0.0
+1352,2098,Sushi Zen,Japanese,55+,Amazing taste and great packaging. Five stars!,4,2025-04-28,Positive,0.8478
+1353,1501,Kebab King,Middle Eastern,55+,"Fantastic food, prompt delivery, very happy with this order.",5,2025-06-13,Positive,0.8221
+1354,2934,Burger Bliss,Fast Food,45-54,Food tasted okay but the delivery was really slow today.,3,2023-11-02,Mixed Positive,0.1154
+1355,3314,Sushi Zen,Japanese,25-34,Average food at best. The price doesn't justify the quality.,2,2024-03-05,Mixed Positive,0.6369
+1356,2442,The Taco Spot,Mexican,25-34,Excellent quality! The restaurant really delivered on their promise.,4,2025-07-31,Positive,0.7424
+1357,4159,Sandwich Studio,Fast Food,25-34,Decent flavour but expected more for the price I paid.,3,2023-02-27,Neutral,0.0
+1358,1368,Dessert Den,Desserts,35-44,"Fantastic food, prompt delivery, very happy with this order.",5,2025-05-28,Positive,0.8221
+1359,1317,Green Bowl,Healthy,25-34,Outstanding service and taste. My new go-to place.,4,2023-09-21,Positive,0.6124
+1360,2639,Wok & Roll,Chinese,35-44,Super fast delivery and the portions were generous.,4,2023-09-24,Positive,0.802
+1361,4495,Dessert Den,Desserts,45-54,Perfectly seasoned and arrived on time. Highly recommend.,5,2025-06-18,Positive,0.7902
+1362,4711,Sushi Zen,Japanese,25-34,The delivery took over an hour and food was cold on arrival.,1,2023-10-10,Negative,0.0
+1363,4566,Wok & Roll,Chinese,25-34,Portion size was way smaller than what was shown online.,2,2024-03-15,Negative,0.0
+1364,2029,Noodle House,Asian,55+,Good taste but the packaging was damaged when it arrived.,4,2024-12-02,Mixed Negative,-0.4404
+1365,2953,Pizza Palace,Italian,55+,The dish looked nothing like the pictures. Misleading descriptions.,2,2023-01-16,Negative,-0.5873
+1366,2737,Wok & Roll,Chinese,35-44,Best biryani in the city. Will definitely order again.,5,2024-07-13,Positive,0.7845
+1367,3735,Wok & Roll,Chinese,18-24,"Fantastic food, prompt delivery, very happy with this order.",5,2025-03-02,Positive,0.8221
+1368,1723,Sandwich Studio,Fast Food,35-44,Excellent quality! The restaurant really delivered on their promise.,4,2023-09-20,Positive,0.7424
+1369,2137,Wok & Roll,Chinese,35-44,Food quality has deteriorated. Portion sizes have shrunk considerably.,1,2023-09-01,Negative,0.0
+1370,2977,Dessert Den,Desserts,55+,Absolutely loved it! Food arrived hot and fresh.,5,2024-06-24,Positive,0.7773
+1371,3739,Kebab King,Middle Eastern,25-34,Food tasted okay but the delivery was really slow today.,4,2025-05-26,Positive,0.1154
+1372,3891,Noodle House,Asian,25-34,Absolutely loved it! Food arrived hot and fresh.,4,2023-12-21,Positive,0.7773
+1373,1511,Pizza Palace,Italian,18-24,"Fantastic food, prompt delivery, very happy with this order.",5,2024-08-07,Positive,0.8221
+1374,3393,Green Bowl,Healthy,45-54,Perfectly seasoned and arrived on time. Highly recommend.,5,2025-05-29,Positive,0.7902
+1375,1023,Spice Garden,Indian,35-44,Perfectly seasoned and arrived on time. Highly recommend.,4,2025-05-20,Positive,0.7902
+1376,3083,Green Bowl,Healthy,25-34,Reasonable taste but not consistent with my last order.,3,2025-08-28,Neutral,0.0
+1377,1700,Biryani Box,Indian,55+,Not what I expected at all. Waste of money.,1,2023-09-22,Negative,-0.4215
+1378,4142,The Taco Spot,Mexican,25-34,Food tasted okay but the delivery was really slow today.,4,2024-12-08,Positive,0.1154
+1379,1203,Biryani Box,Indian,35-44,Best biryani in the city. Will definitely order again.,4,2025-09-30,Positive,0.7845
+1380,1686,Dessert Den,Desserts,25-34,Outstanding service and taste. My new go-to place.,4,2023-02-16,Positive,0.6124
+1381,4456,Burger Bliss,Fast Food,25-34,Outstanding service and taste. My new go-to place.,4,2025-08-07,Positive,0.6124
+1382,2363,Dessert Den,Desserts,55+,The dish looked nothing like the pictures. Misleading descriptions.,1,2024-05-28,Negative,-0.5873
+1383,1729,Sushi Zen,Japanese,25-34,Absolutely loved it! Food arrived hot and fresh.,4,2024-09-05,Positive,0.7773
+1384,3628,Burger Bliss,Fast Food,55+,"Fantastic food, prompt delivery, very happy with this order.",5,2024-04-22,Positive,0.8221
+1385,1201,Kebab King,Middle Eastern,55+,Best biryani in the city. Will definitely order again.,5,2024-11-02,Positive,0.7845
+1386,4366,Pizza Palace,Italian,35-44,Perfectly seasoned and arrived on time. Highly recommend.,5,2023-04-13,Positive,0.7902
+1387,4197,Green Bowl,Healthy,35-44,Excellent quality! The restaurant really delivered on their promise.,4,2025-11-10,Positive,0.7424
+1388,4959,Noodle House,Asian,45-54,Food was completely different from the photos. Very disappointing.,2,2024-07-28,Negative,-0.5413
+1389,3386,Spice Garden,Indian,18-24,Expected much better quality based on the description. Not worth it.,2,2024-04-25,Mixed Positive,0.3036
+1390,2016,Noodle House,Asian,35-44,The dish looked nothing like the pictures. Misleading descriptions.,2,2024-12-05,Negative,-0.5873
+1391,3466,Dessert Den,Desserts,18-24,Good taste but the packaging was damaged when it arrived.,4,2025-11-02,Mixed Negative,-0.4404
+1392,3861,Wok & Roll,Chinese,55+,Decent flavour but expected more for the price I paid.,3,2025-06-23,Neutral,0.0
+1393,2278,Green Bowl,Healthy,45-54,Food tasted okay but the delivery was really slow today.,4,2024-01-13,Positive,0.1154
+1394,4289,Sandwich Studio,Fast Food,55+,Decent flavour but expected more for the price I paid.,4,2024-09-10,Mixed Negative,0.0
+1395,3458,Kebab King,Middle Eastern,45-54,"Fantastic food, prompt delivery, very happy with this order.",4,2023-04-07,Positive,0.8221
+1396,4697,Sushi Zen,Japanese,35-44,Loved the freshness of ingredients. Great value for money.,4,2023-11-01,Positive,0.886
+1397,4922,Spice Garden,Indian,45-54,The app experience was seamless and the food was delicious.,4,2023-06-27,Positive,0.5719
+1398,2722,The Taco Spot,Mexican,35-44,Perfectly seasoned and arrived on time. Highly recommend.,5,2023-08-14,Positive,0.7902
+1399,1231,Biryani Box,Indian,35-44,Reasonable taste but not consistent with my last order.,4,2023-05-12,Mixed Negative,0.0
+1400,4457,The Taco Spot,Mexican,35-44,Best biryani in the city. Will definitely order again.,4,2025-12-04,Positive,0.7845

@@ -1,0 +1,348 @@
+Restaurant,ReviewText,Rating,CompoundScore,SentimentCategory
+Noodle House,The delivery took over an hour and food was cold on arrival.,1,0.0,Negative
+Biryani Box,The menu description didn't match what I received at all.,1,0.0,Negative
+Spice Garden,Edible but nothing special. I expected more based on ratings.,4,-0.438,Mixed Negative
+Sushi Zen,Portion size was way smaller than what was shown online.,2,0.0,Negative
+Green Bowl,Good taste but the packaging was damaged when it arrived.,4,-0.4404,Mixed Negative
+Biryani Box,The dish looked nothing like the pictures. Misleading descriptions.,1,-0.5873,Negative
+The Taco Spot,Not what I expected at all. Waste of money.,1,-0.4215,Negative
+Pizza Palace,Not what I expected at all. Waste of money.,2,-0.4215,Negative
+The Taco Spot,The dish looked nothing like the pictures. Misleading descriptions.,2,-0.5873,Negative
+Green Bowl,The dish looked nothing like the pictures. Misleading descriptions.,1,-0.5873,Negative
+Wok & Roll,Paid premium price but got average quality food.,2,0.0,Negative
+Burger Bliss,Too expensive for the quality. Will not order again.,1,0.0,Negative
+Biryani Box,Paid premium price but got average quality food.,2,0.0,Negative
+Kebab King,Paid premium price but got average quality food.,2,0.0,Negative
+Sushi Zen,The dish looked nothing like the pictures. Misleading descriptions.,1,-0.5873,Negative
+Dessert Den,Food quality has deteriorated. Portion sizes have shrunk considerably.,1,0.0,Negative
+Noodle House,The menu description didn't match what I received at all.,2,0.0,Negative
+Noodle House,The dish looked nothing like the pictures. Misleading descriptions.,2,-0.5873,Negative
+Noodle House,Food quality has deteriorated. Portion sizes have shrunk considerably.,1,0.0,Negative
+Dessert Den,Good taste but the packaging was damaged when it arrived.,4,-0.4404,Mixed Negative
+Wok & Roll,Reasonable taste but not consistent with my last order.,4,0.0,Mixed Negative
+Biryani Box,Too expensive for the quality. Will not order again.,1,0.0,Negative
+Noodle House,Reasonable taste but not consistent with my last order.,4,0.0,Mixed Negative
+Biryani Box,Portion size was way smaller than what was shown online.,1,0.0,Negative
+The Taco Spot,The food was alright but items were missing from my order.,4,-0.3182,Mixed Negative
+Wok & Roll,Reasonable taste but not consistent with my last order.,4,0.0,Mixed Negative
+Spice Garden,Edible but nothing special. I expected more based on ratings.,4,-0.438,Mixed Negative
+Sushi Zen,The food was alright but items were missing from my order.,4,-0.3182,Mixed Negative
+The Taco Spot,Portion size was way smaller than what was shown online.,1,0.0,Negative
+Kebab King,The delivery took over an hour and food was cold on arrival.,1,0.0,Negative
+Sushi Zen,Food was completely different from the photos. Very disappointing.,1,-0.5413,Negative
+Kebab King,The delivery took over an hour and food was cold on arrival.,1,0.0,Negative
+Burger Bliss,Not what I expected at all. Waste of money.,1,-0.4215,Negative
+Wok & Roll,The dish looked nothing like the pictures. Misleading descriptions.,2,-0.5873,Negative
+Sushi Zen,Decent flavour but expected more for the price I paid.,4,0.0,Mixed Negative
+The Taco Spot,Reasonable taste but not consistent with my last order.,4,0.0,Mixed Negative
+Sushi Zen,Good taste but the packaging was damaged when it arrived.,4,-0.4404,Mixed Negative
+Dessert Den,Food was completely different from the photos. Very disappointing.,1,-0.5413,Negative
+Wok & Roll,The delivery took over an hour and food was cold on arrival.,1,0.0,Negative
+The Taco Spot,Not what I expected at all. Waste of money.,2,-0.4215,Negative
+Wok & Roll,Decent flavour but expected more for the price I paid.,4,0.0,Mixed Negative
+Kebab King,The dish looked nothing like the pictures. Misleading descriptions.,1,-0.5873,Negative
+Wok & Roll,The menu description didn't match what I received at all.,1,0.0,Negative
+Dessert Den,Paid premium price but got average quality food.,1,0.0,Negative
+Spice Garden,The food was alright but items were missing from my order.,4,-0.3182,Mixed Negative
+The Taco Spot,Edible but nothing special. I expected more based on ratings.,4,-0.438,Mixed Negative
+Sushi Zen,Food was completely different from the photos. Very disappointing.,2,-0.5413,Negative
+Burger Bliss,Not what I expected at all. Waste of money.,1,-0.4215,Negative
+Sandwich Studio,Not what I expected at all. Waste of money.,1,-0.4215,Negative
+Dessert Den,Paid premium price but got average quality food.,1,0.0,Negative
+Biryani Box,Too expensive for the quality. Will not order again.,2,0.0,Negative
+Burger Bliss,Too expensive for the quality. Will not order again.,2,0.0,Negative
+Sushi Zen,Not what I expected at all. Waste of money.,2,-0.4215,Negative
+Wok & Roll,The menu description didn't match what I received at all.,1,0.0,Negative
+Kebab King,The menu description didn't match what I received at all.,1,0.0,Negative
+Wok & Roll,Too expensive for the quality. Will not order again.,1,0.0,Negative
+Wok & Roll,Paid premium price but got average quality food.,2,0.0,Negative
+The Taco Spot,Food was completely different from the photos. Very disappointing.,1,-0.5413,Negative
+Green Bowl,Too expensive for the quality. Will not order again.,2,0.0,Negative
+Sushi Zen,Food quality has deteriorated. Portion sizes have shrunk considerably.,1,0.0,Negative
+Pizza Palace,The menu description didn't match what I received at all.,1,0.0,Negative
+Wok & Roll,Decent flavour but expected more for the price I paid.,4,0.0,Mixed Negative
+Spice Garden,Good taste but the packaging was damaged when it arrived.,4,-0.4404,Mixed Negative
+Sushi Zen,Food quality has deteriorated. Portion sizes have shrunk considerably.,2,0.0,Negative
+Noodle House,Food quality has deteriorated. Portion sizes have shrunk considerably.,2,0.0,Negative
+Green Bowl,The delivery took over an hour and food was cold on arrival.,2,0.0,Negative
+Sushi Zen,The delivery took over an hour and food was cold on arrival.,2,0.0,Negative
+Noodle House,Portion size was way smaller than what was shown online.,2,0.0,Negative
+Sandwich Studio,Not what I expected at all. Waste of money.,1,-0.4215,Negative
+Spice Garden,The dish looked nothing like the pictures. Misleading descriptions.,1,-0.5873,Negative
+Green Bowl,The menu description didn't match what I received at all.,1,0.0,Negative
+Sushi Zen,The delivery took over an hour and food was cold on arrival.,2,0.0,Negative
+Spice Garden,Portion size was way smaller than what was shown online.,2,0.0,Negative
+Noodle House,Paid premium price but got average quality food.,2,0.0,Negative
+Burger Bliss,Portion size was way smaller than what was shown online.,1,0.0,Negative
+Wok & Roll,Not what I expected at all. Waste of money.,2,-0.4215,Negative
+Spice Garden,Good taste but the packaging was damaged when it arrived.,4,-0.4404,Mixed Negative
+Dessert Den,Reasonable taste but not consistent with my last order.,4,0.0,Mixed Negative
+Spice Garden,Food quality has deteriorated. Portion sizes have shrunk considerably.,2,0.0,Negative
+Green Bowl,Food was completely different from the photos. Very disappointing.,2,-0.5413,Negative
+Burger Bliss,Edible but nothing special. I expected more based on ratings.,4,-0.438,Mixed Negative
+Burger Bliss,Paid premium price but got average quality food.,1,0.0,Negative
+Spice Garden,Food was completely different from the photos. Very disappointing.,1,-0.5413,Negative
+Biryani Box,Reasonable taste but not consistent with my last order.,4,0.0,Mixed Negative
+Biryani Box,Food quality has deteriorated. Portion sizes have shrunk considerably.,2,0.0,Negative
+Sandwich Studio,Too expensive for the quality. Will not order again.,2,0.0,Negative
+Pizza Palace,The menu description didn't match what I received at all.,2,0.0,Negative
+Kebab King,Not what I expected at all. Waste of money.,1,-0.4215,Negative
+Green Bowl,Paid premium price but got average quality food.,1,0.0,Negative
+Spice Garden,Food was completely different from the photos. Very disappointing.,1,-0.5413,Negative
+Kebab King,The menu description didn't match what I received at all.,2,0.0,Negative
+Biryani Box,Too expensive for the quality. Will not order again.,2,0.0,Negative
+Sushi Zen,Paid premium price but got average quality food.,1,0.0,Negative
+Noodle House,Reasonable taste but not consistent with my last order.,4,0.0,Mixed Negative
+Dessert Den,Reasonable taste but not consistent with my last order.,4,0.0,Mixed Negative
+Kebab King,Not what I expected at all. Waste of money.,2,-0.4215,Negative
+Kebab King,Not what I expected at all. Waste of money.,2,-0.4215,Negative
+Noodle House,Reasonable taste but not consistent with my last order.,4,0.0,Mixed Negative
+Sandwich Studio,Good taste but the packaging was damaged when it arrived.,4,-0.4404,Mixed Negative
+Burger Bliss,Decent flavour but expected more for the price I paid.,4,0.0,Mixed Negative
+Kebab King,Too expensive for the quality. Will not order again.,2,0.0,Negative
+Biryani Box,The dish looked nothing like the pictures. Misleading descriptions.,1,-0.5873,Negative
+Wok & Roll,The menu description didn't match what I received at all.,2,0.0,Negative
+Kebab King,Decent flavour but expected more for the price I paid.,4,0.0,Mixed Negative
+Green Bowl,Food was completely different from the photos. Very disappointing.,1,-0.5413,Negative
+Spice Garden,Food was completely different from the photos. Very disappointing.,1,-0.5413,Negative
+Wok & Roll,Not what I expected at all. Waste of money.,2,-0.4215,Negative
+Sushi Zen,The dish looked nothing like the pictures. Misleading descriptions.,1,-0.5873,Negative
+The Taco Spot,The dish looked nothing like the pictures. Misleading descriptions.,1,-0.5873,Negative
+Pizza Palace,Portion size was way smaller than what was shown online.,1,0.0,Negative
+Sandwich Studio,Reasonable taste but not consistent with my last order.,4,0.0,Mixed Negative
+Spice Garden,Not what I expected at all. Waste of money.,1,-0.4215,Negative
+Wok & Roll,Good taste but the packaging was damaged when it arrived.,4,-0.4404,Mixed Negative
+Spice Garden,Portion size was way smaller than what was shown online.,1,0.0,Negative
+Noodle House,Portion size was way smaller than what was shown online.,1,0.0,Negative
+Kebab King,Food quality has deteriorated. Portion sizes have shrunk considerably.,2,0.0,Negative
+Burger Bliss,Too expensive for the quality. Will not order again.,2,0.0,Negative
+Kebab King,Decent flavour but expected more for the price I paid.,4,0.0,Mixed Negative
+Dessert Den,Too expensive for the quality. Will not order again.,2,0.0,Negative
+Sushi Zen,Edible but nothing special. I expected more based on ratings.,4,-0.438,Mixed Negative
+Sushi Zen,The delivery took over an hour and food was cold on arrival.,2,0.0,Negative
+Dessert Den,Paid premium price but got average quality food.,2,0.0,Negative
+Pizza Palace,The menu description didn't match what I received at all.,2,0.0,Negative
+Dessert Den,Food quality has deteriorated. Portion sizes have shrunk considerably.,1,0.0,Negative
+Biryani Box,The dish looked nothing like the pictures. Misleading descriptions.,2,-0.5873,Negative
+Pizza Palace,Food was completely different from the photos. Very disappointing.,2,-0.5413,Negative
+Sushi Zen,The delivery took over an hour and food was cold on arrival.,2,0.0,Negative
+Pizza Palace,Edible but nothing special. I expected more based on ratings.,4,-0.438,Mixed Negative
+Noodle House,Food quality has deteriorated. Portion sizes have shrunk considerably.,2,0.0,Negative
+Biryani Box,Food was completely different from the photos. Very disappointing.,1,-0.5413,Negative
+Noodle House,Portion size was way smaller than what was shown online.,1,0.0,Negative
+Spice Garden,Food was completely different from the photos. Very disappointing.,2,-0.5413,Negative
+The Taco Spot,Portion size was way smaller than what was shown online.,1,0.0,Negative
+The Taco Spot,Decent flavour but expected more for the price I paid.,4,0.0,Mixed Negative
+Wok & Roll,Portion size was way smaller than what was shown online.,1,0.0,Negative
+Spice Garden,Too expensive for the quality. Will not order again.,2,0.0,Negative
+Wok & Roll,Not what I expected at all. Waste of money.,1,-0.4215,Negative
+Biryani Box,Decent flavour but expected more for the price I paid.,4,0.0,Mixed Negative
+Biryani Box,Decent flavour but expected more for the price I paid.,4,0.0,Mixed Negative
+Biryani Box,Decent flavour but expected more for the price I paid.,4,0.0,Mixed Negative
+The Taco Spot,Good taste but the packaging was damaged when it arrived.,4,-0.4404,Mixed Negative
+Dessert Den,Food quality has deteriorated. Portion sizes have shrunk considerably.,1,0.0,Negative
+Noodle House,Edible but nothing special. I expected more based on ratings.,4,-0.438,Mixed Negative
+The Taco Spot,Food quality has deteriorated. Portion sizes have shrunk considerably.,1,0.0,Negative
+Wok & Roll,The delivery took over an hour and food was cold on arrival.,2,0.0,Negative
+Pizza Palace,Paid premium price but got average quality food.,2,0.0,Negative
+Spice Garden,Not what I expected at all. Waste of money.,1,-0.4215,Negative
+Burger Bliss,Decent flavour but expected more for the price I paid.,4,0.0,Mixed Negative
+Dessert Den,Paid premium price but got average quality food.,1,0.0,Negative
+Biryani Box,Food quality has deteriorated. Portion sizes have shrunk considerably.,2,0.0,Negative
+Sandwich Studio,Edible but nothing special. I expected more based on ratings.,4,-0.438,Mixed Negative
+Pizza Palace,Paid premium price but got average quality food.,2,0.0,Negative
+Kebab King,Food was completely different from the photos. Very disappointing.,2,-0.5413,Negative
+Biryani Box,Not what I expected at all. Waste of money.,2,-0.4215,Negative
+Spice Garden,The menu description didn't match what I received at all.,1,0.0,Negative
+Green Bowl,Paid premium price but got average quality food.,2,0.0,Negative
+The Taco Spot,Paid premium price but got average quality food.,2,0.0,Negative
+Green Bowl,The food was alright but items were missing from my order.,4,-0.3182,Mixed Negative
+Sandwich Studio,Decent flavour but expected more for the price I paid.,4,0.0,Mixed Negative
+Spice Garden,Food was completely different from the photos. Very disappointing.,1,-0.5413,Negative
+Burger Bliss,Portion size was way smaller than what was shown online.,1,0.0,Negative
+Wok & Roll,Food was completely different from the photos. Very disappointing.,2,-0.5413,Negative
+The Taco Spot,Portion size was way smaller than what was shown online.,1,0.0,Negative
+Burger Bliss,Edible but nothing special. I expected more based on ratings.,4,-0.438,Mixed Negative
+Kebab King,Paid premium price but got average quality food.,2,0.0,Negative
+Spice Garden,Not what I expected at all. Waste of money.,2,-0.4215,Negative
+Spice Garden,Food was completely different from the photos. Very disappointing.,1,-0.5413,Negative
+Biryani Box,Reasonable taste but not consistent with my last order.,4,0.0,Mixed Negative
+The Taco Spot,Food was completely different from the photos. Very disappointing.,1,-0.5413,Negative
+The Taco Spot,Portion size was way smaller than what was shown online.,2,0.0,Negative
+Kebab King,Reasonable taste but not consistent with my last order.,4,0.0,Mixed Negative
+Biryani Box,Too expensive for the quality. Will not order again.,2,0.0,Negative
+Sandwich Studio,The menu description didn't match what I received at all.,2,0.0,Negative
+Kebab King,Food was completely different from the photos. Very disappointing.,1,-0.5413,Negative
+Pizza Palace,Edible but nothing special. I expected more based on ratings.,4,-0.438,Mixed Negative
+The Taco Spot,Food was completely different from the photos. Very disappointing.,1,-0.5413,Negative
+Burger Bliss,Too expensive for the quality. Will not order again.,2,0.0,Negative
+Burger Bliss,Paid premium price but got average quality food.,2,0.0,Negative
+Green Bowl,Paid premium price but got average quality food.,1,0.0,Negative
+Sandwich Studio,Too expensive for the quality. Will not order again.,2,0.0,Negative
+Wok & Roll,Decent flavour but expected more for the price I paid.,4,0.0,Mixed Negative
+Sushi Zen,The delivery took over an hour and food was cold on arrival.,2,0.0,Negative
+Wok & Roll,Good taste but the packaging was damaged when it arrived.,4,-0.4404,Mixed Negative
+Wok & Roll,Good taste but the packaging was damaged when it arrived.,4,-0.4404,Mixed Negative
+Wok & Roll,The delivery took over an hour and food was cold on arrival.,1,0.0,Negative
+Sandwich Studio,Decent flavour but expected more for the price I paid.,4,0.0,Mixed Negative
+Dessert Den,The dish looked nothing like the pictures. Misleading descriptions.,1,-0.5873,Negative
+Spice Garden,Reasonable taste but not consistent with my last order.,4,0.0,Mixed Negative
+Dessert Den,Portion size was way smaller than what was shown online.,1,0.0,Negative
+Dessert Den,The delivery took over an hour and food was cold on arrival.,2,0.0,Negative
+Sushi Zen,Not what I expected at all. Waste of money.,1,-0.4215,Negative
+Sushi Zen,Too expensive for the quality. Will not order again.,1,0.0,Negative
+Green Bowl,Edible but nothing special. I expected more based on ratings.,4,-0.438,Mixed Negative
+Biryani Box,The dish looked nothing like the pictures. Misleading descriptions.,2,-0.5873,Negative
+Kebab King,Decent flavour but expected more for the price I paid.,4,0.0,Mixed Negative
+Sandwich Studio,The dish looked nothing like the pictures. Misleading descriptions.,1,-0.5873,Negative
+Burger Bliss,The menu description didn't match what I received at all.,1,0.0,Negative
+Wok & Roll,The menu description didn't match what I received at all.,2,0.0,Negative
+The Taco Spot,Edible but nothing special. I expected more based on ratings.,4,-0.438,Mixed Negative
+The Taco Spot,The food was alright but items were missing from my order.,4,-0.3182,Mixed Negative
+Sushi Zen,Food quality has deteriorated. Portion sizes have shrunk considerably.,1,0.0,Negative
+Burger Bliss,The menu description didn't match what I received at all.,1,0.0,Negative
+Biryani Box,Not what I expected at all. Waste of money.,1,-0.4215,Negative
+Kebab King,Too expensive for the quality. Will not order again.,1,0.0,Negative
+Pizza Palace,The menu description didn't match what I received at all.,1,0.0,Negative
+Noodle House,Portion size was way smaller than what was shown online.,1,0.0,Negative
+Sandwich Studio,The dish looked nothing like the pictures. Misleading descriptions.,2,-0.5873,Negative
+Biryani Box,Decent flavour but expected more for the price I paid.,4,0.0,Mixed Negative
+Sandwich Studio,Food quality has deteriorated. Portion sizes have shrunk considerably.,1,0.0,Negative
+Dessert Den,Edible but nothing special. I expected more based on ratings.,4,-0.438,Mixed Negative
+Sandwich Studio,Too expensive for the quality. Will not order again.,2,0.0,Negative
+Kebab King,Portion size was way smaller than what was shown online.,1,0.0,Negative
+Pizza Palace,Paid premium price but got average quality food.,2,0.0,Negative
+Green Bowl,The dish looked nothing like the pictures. Misleading descriptions.,1,-0.5873,Negative
+Biryani Box,Not what I expected at all. Waste of money.,1,-0.4215,Negative
+Green Bowl,The dish looked nothing like the pictures. Misleading descriptions.,1,-0.5873,Negative
+Green Bowl,The delivery took over an hour and food was cold on arrival.,2,0.0,Negative
+Sushi Zen,Too expensive for the quality. Will not order again.,1,0.0,Negative
+Kebab King,Portion size was way smaller than what was shown online.,2,0.0,Negative
+Burger Bliss,Paid premium price but got average quality food.,2,0.0,Negative
+Pizza Palace,Reasonable taste but not consistent with my last order.,4,0.0,Mixed Negative
+Green Bowl,The dish looked nothing like the pictures. Misleading descriptions.,2,-0.5873,Negative
+Burger Bliss,Reasonable taste but not consistent with my last order.,4,0.0,Mixed Negative
+Sandwich Studio,The menu description didn't match what I received at all.,1,0.0,Negative
+Kebab King,Food was completely different from the photos. Very disappointing.,1,-0.5413,Negative
+Sushi Zen,Food quality has deteriorated. Portion sizes have shrunk considerably.,1,0.0,Negative
+Burger Bliss,The dish looked nothing like the pictures. Misleading descriptions.,2,-0.5873,Negative
+Pizza Palace,Food was completely different from the photos. Very disappointing.,2,-0.5413,Negative
+Noodle House,The menu description didn't match what I received at all.,1,0.0,Negative
+The Taco Spot,The food was alright but items were missing from my order.,4,-0.3182,Mixed Negative
+Kebab King,Paid premium price but got average quality food.,2,0.0,Negative
+Sandwich Studio,Food was completely different from the photos. Very disappointing.,1,-0.5413,Negative
+Kebab King,Edible but nothing special. I expected more based on ratings.,4,-0.438,Mixed Negative
+Burger Bliss,Too expensive for the quality. Will not order again.,2,0.0,Negative
+Wok & Roll,Paid premium price but got average quality food.,2,0.0,Negative
+Kebab King,Food was completely different from the photos. Very disappointing.,1,-0.5413,Negative
+The Taco Spot,The dish looked nothing like the pictures. Misleading descriptions.,2,-0.5873,Negative
+Biryani Box,The menu description didn't match what I received at all.,1,0.0,Negative
+Sushi Zen,The delivery took over an hour and food was cold on arrival.,2,0.0,Negative
+Dessert Den,The food was alright but items were missing from my order.,4,-0.3182,Mixed Negative
+Pizza Palace,The dish looked nothing like the pictures. Misleading descriptions.,2,-0.5873,Negative
+Kebab King,Food quality has deteriorated. Portion sizes have shrunk considerably.,2,0.0,Negative
+Burger Bliss,The menu description didn't match what I received at all.,1,0.0,Negative
+Spice Garden,The delivery took over an hour and food was cold on arrival.,2,0.0,Negative
+Wok & Roll,Not what I expected at all. Waste of money.,1,-0.4215,Negative
+Kebab King,Not what I expected at all. Waste of money.,1,-0.4215,Negative
+Dessert Den,Food quality has deteriorated. Portion sizes have shrunk considerably.,2,0.0,Negative
+Dessert Den,The dish looked nothing like the pictures. Misleading descriptions.,2,-0.5873,Negative
+The Taco Spot,Paid premium price but got average quality food.,1,0.0,Negative
+Wok & Roll,The delivery took over an hour and food was cold on arrival.,2,0.0,Negative
+Pizza Palace,Reasonable taste but not consistent with my last order.,4,0.0,Mixed Negative
+Pizza Palace,Portion size was way smaller than what was shown online.,2,0.0,Negative
+Pizza Palace,Food quality has deteriorated. Portion sizes have shrunk considerably.,2,0.0,Negative
+Wok & Roll,Portion size was way smaller than what was shown online.,2,0.0,Negative
+Burger Bliss,The food was alright but items were missing from my order.,4,-0.3182,Mixed Negative
+Spice Garden,Paid premium price but got average quality food.,1,0.0,Negative
+Green Bowl,The dish looked nothing like the pictures. Misleading descriptions.,2,-0.5873,Negative
+Spice Garden,Food was completely different from the photos. Very disappointing.,2,-0.5413,Negative
+Sushi Zen,Decent flavour but expected more for the price I paid.,4,0.0,Mixed Negative
+Spice Garden,Good taste but the packaging was damaged when it arrived.,4,-0.4404,Mixed Negative
+Spice Garden,Reasonable taste but not consistent with my last order.,4,0.0,Mixed Negative
+Kebab King,The delivery took over an hour and food was cold on arrival.,1,0.0,Negative
+Pizza Palace,Decent flavour but expected more for the price I paid.,4,0.0,Mixed Negative
+Pizza Palace,The menu description didn't match what I received at all.,1,0.0,Negative
+Noodle House,Too expensive for the quality. Will not order again.,1,0.0,Negative
+Biryani Box,Paid premium price but got average quality food.,1,0.0,Negative
+Biryani Box,The dish looked nothing like the pictures. Misleading descriptions.,2,-0.5873,Negative
+Kebab King,Too expensive for the quality. Will not order again.,1,0.0,Negative
+Sushi Zen,Not what I expected at all. Waste of money.,2,-0.4215,Negative
+Sushi Zen,The delivery took over an hour and food was cold on arrival.,2,0.0,Negative
+Dessert Den,The dish looked nothing like the pictures. Misleading descriptions.,1,-0.5873,Negative
+Spice Garden,The food was alright but items were missing from my order.,4,-0.3182,Mixed Negative
+Green Bowl,Edible but nothing special. I expected more based on ratings.,4,-0.438,Mixed Negative
+Kebab King,Food was completely different from the photos. Very disappointing.,2,-0.5413,Negative
+Green Bowl,Paid premium price but got average quality food.,1,0.0,Negative
+Spice Garden,Good taste but the packaging was damaged when it arrived.,4,-0.4404,Mixed Negative
+Noodle House,The delivery took over an hour and food was cold on arrival.,1,0.0,Negative
+Dessert Den,The delivery took over an hour and food was cold on arrival.,1,0.0,Negative
+Green Bowl,Not what I expected at all. Waste of money.,2,-0.4215,Negative
+Biryani Box,Food was completely different from the photos. Very disappointing.,1,-0.5413,Negative
+Sandwich Studio,The menu description didn't match what I received at all.,1,0.0,Negative
+Kebab King,Too expensive for the quality. Will not order again.,1,0.0,Negative
+Sushi Zen,The menu description didn't match what I received at all.,1,0.0,Negative
+Wok & Roll,The menu description didn't match what I received at all.,2,0.0,Negative
+Pizza Palace,The delivery took over an hour and food was cold on arrival.,1,0.0,Negative
+Dessert Den,Reasonable taste but not consistent with my last order.,4,0.0,Mixed Negative
+Wok & Roll,The dish looked nothing like the pictures. Misleading descriptions.,2,-0.5873,Negative
+Noodle House,Too expensive for the quality. Will not order again.,2,0.0,Negative
+Green Bowl,Not what I expected at all. Waste of money.,2,-0.4215,Negative
+Wok & Roll,Portion size was way smaller than what was shown online.,1,0.0,Negative
+The Taco Spot,Food quality has deteriorated. Portion sizes have shrunk considerably.,2,0.0,Negative
+Pizza Palace,The dish looked nothing like the pictures. Misleading descriptions.,2,-0.5873,Negative
+Pizza Palace,The menu description didn't match what I received at all.,1,0.0,Negative
+Wok & Roll,The menu description didn't match what I received at all.,2,0.0,Negative
+Sushi Zen,Too expensive for the quality. Will not order again.,2,0.0,Negative
+Noodle House,Edible but nothing special. I expected more based on ratings.,4,-0.438,Mixed Negative
+Noodle House,Not what I expected at all. Waste of money.,1,-0.4215,Negative
+Spice Garden,The dish looked nothing like the pictures. Misleading descriptions.,2,-0.5873,Negative
+Burger Bliss,The delivery took over an hour and food was cold on arrival.,1,0.0,Negative
+Spice Garden,Paid premium price but got average quality food.,2,0.0,Negative
+Kebab King,Not what I expected at all. Waste of money.,1,-0.4215,Negative
+Green Bowl,Reasonable taste but not consistent with my last order.,4,0.0,Mixed Negative
+Pizza Palace,Portion size was way smaller than what was shown online.,1,0.0,Negative
+Pizza Palace,Food was completely different from the photos. Very disappointing.,2,-0.5413,Negative
+Biryani Box,Portion size was way smaller than what was shown online.,1,0.0,Negative
+Spice Garden,The delivery took over an hour and food was cold on arrival.,2,0.0,Negative
+Dessert Den,Good taste but the packaging was damaged when it arrived.,4,-0.4404,Mixed Negative
+Spice Garden,The menu description didn't match what I received at all.,2,0.0,Negative
+Spice Garden,Portion size was way smaller than what was shown online.,1,0.0,Negative
+Spice Garden,The delivery took over an hour and food was cold on arrival.,1,0.0,Negative
+Green Bowl,The delivery took over an hour and food was cold on arrival.,2,0.0,Negative
+The Taco Spot,Good taste but the packaging was damaged when it arrived.,4,-0.4404,Mixed Negative
+Spice Garden,The delivery took over an hour and food was cold on arrival.,2,0.0,Negative
+Kebab King,Paid premium price but got average quality food.,1,0.0,Negative
+Burger Bliss,Too expensive for the quality. Will not order again.,1,0.0,Negative
+Burger Bliss,Food was completely different from the photos. Very disappointing.,1,-0.5413,Negative
+Sushi Zen,Food quality has deteriorated. Portion sizes have shrunk considerably.,1,0.0,Negative
+Sandwich Studio,The menu description didn't match what I received at all.,2,0.0,Negative
+Sushi Zen,Not what I expected at all. Waste of money.,2,-0.4215,Negative
+Noodle House,The delivery took over an hour and food was cold on arrival.,2,0.0,Negative
+Biryani Box,Too expensive for the quality. Will not order again.,2,0.0,Negative
+Burger Bliss,The menu description didn't match what I received at all.,1,0.0,Negative
+Pizza Palace,Good taste but the packaging was damaged when it arrived.,4,-0.4404,Mixed Negative
+Biryani Box,The menu description didn't match what I received at all.,2,0.0,Negative
+Pizza Palace,Portion size was way smaller than what was shown online.,1,0.0,Negative
+Burger Bliss,Food quality has deteriorated. Portion sizes have shrunk considerably.,1,0.0,Negative
+Biryani Box,Paid premium price but got average quality food.,2,0.0,Negative
+The Taco Spot,Paid premium price but got average quality food.,1,0.0,Negative
+Burger Bliss,Portion size was way smaller than what was shown online.,1,0.0,Negative
+Spice Garden,The dish looked nothing like the pictures. Misleading descriptions.,1,-0.5873,Negative
+Noodle House,Food quality has deteriorated. Portion sizes have shrunk considerably.,1,0.0,Negative
+Kebab King,Paid premium price but got average quality food.,2,0.0,Negative
+The Taco Spot,The menu description didn't match what I received at all.,1,0.0,Negative
+Dessert Den,Food quality has deteriorated. Portion sizes have shrunk considerably.,2,0.0,Negative
+Pizza Palace,Portion size was way smaller than what was shown online.,1,0.0,Negative
+Sushi Zen,The delivery took over an hour and food was cold on arrival.,1,0.0,Negative
+Wok & Roll,Portion size was way smaller than what was shown online.,2,0.0,Negative
+Noodle House,Good taste but the packaging was damaged when it arrived.,4,-0.4404,Mixed Negative
+Pizza Palace,The dish looked nothing like the pictures. Misleading descriptions.,2,-0.5873,Negative
+Wok & Roll,Food quality has deteriorated. Portion sizes have shrunk considerably.,1,0.0,Negative
+Biryani Box,Not what I expected at all. Waste of money.,1,-0.4215,Negative
+Dessert Den,The dish looked nothing like the pictures. Misleading descriptions.,1,-0.5873,Negative
+Noodle House,Food was completely different from the photos. Very disappointing.,2,-0.5413,Negative
+Noodle House,The dish looked nothing like the pictures. Misleading descriptions.,2,-0.5873,Negative
+Dessert Den,Good taste but the packaging was damaged when it arrived.,4,-0.4404,Mixed Negative
+Sandwich Studio,Decent flavour but expected more for the price I paid.,4,0.0,Mixed Negative
+Biryani Box,Reasonable taste but not consistent with my last order.,4,0.0,Mixed Negative
